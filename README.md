@@ -1,4 +1,4 @@
-# KICKSPARK
+
 MACHINE LEARNING &amp; ANALYSE PRÉDICTIVE
 # KICKSPARK ML — Prédiction de Succès, Analyse des Coûts & Déploiement Web
 
