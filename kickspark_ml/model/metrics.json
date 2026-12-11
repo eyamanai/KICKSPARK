@@ -1,0 +1,203 @@
+{
+  "sources": {
+    "dataset_1": "Chargé depuis project_management_risk.csv",
+    "dataset_2": "Chargé depuis cost_monitoring.csv",
+    "dataset_3": "Chargé depuis civil_engineering_global.csv"
+  },
+  "eda_summary": {
+    "project_management_risk": {
+      "rows": 2500,
+      "columns": 18,
+      "missing_values": {
+        "Resource_Availability": 54,
+        "Team_Size": 55,
+        "Project_Budget_USD": 64,
+        "Process_Maturity": 68
+      }
+    },
+    "cost_monitoring": {
+      "rows": 2000,
+      "columns": 13,
+      "missing_values": {
+        "labor_hours": 47,
+        "material_usage": 46,
+        "efficiency_score": 37
+      }
+    },
+    "civil_engineering_global": {
+      "rows": 1500,
+      "columns": 10,
+      "missing_values": {
+        "Overtime_Hours": 27
+      }
+    }
+  },
+  "classification": {
+    "best_model": "Gradient Boosting",
+    "best_metrics": {
+      "model": "Gradient Boosting",
+      "accuracy": 0.834,
+      "precision": 0.8602,
+      "recall": 0.9157,
+      "f1_score": 0.8871,
+      "roc_auc": 0.8763,
+      "cv_f1": 0.8664
+    },
+    "confusion_matrix": [
+      [
+        91,
+        53
+      ],
+      [
+        30,
+        326
+      ]
+    ],
+    "comparison": [
+      {
+        "model": "Decision Tree",
+        "accuracy": 0.772,
+        "precision": 0.8218,
+        "recall": 0.868,
+        "f1_score": 0.8443,
+        "roc_auc": 0.7782,
+        "cv_f1": 0.8157
+      },
+      {
+        "model": "KNN (k=11)",
+        "accuracy": 0.748,
+        "precision": 0.7578,
+        "recall": 0.9494,
+        "f1_score": 0.8429,
+        "roc_auc": 0.7921,
+        "cv_f1": 0.8489
+      },
+      {
+        "model": "Logistic Regression",
+        "accuracy": 0.836,
+        "precision": 0.8764,
+        "recall": 0.8961,
+        "f1_score": 0.8861,
+        "roc_auc": 0.891,
+        "cv_f1": 0.8753
+      },
+      {
+        "model": "Random Forest",
+        "accuracy": 0.816,
+        "precision": 0.8204,
+        "recall": 0.9494,
+        "f1_score": 0.8802,
+        "roc_auc": 0.881,
+        "cv_f1": 0.8719
+      },
+      {
+        "model": "Gradient Boosting",
+        "accuracy": 0.834,
+        "precision": 0.8602,
+        "recall": 0.9157,
+        "f1_score": 0.8871,
+        "roc_auc": 0.8763,
+        "cv_f1": 0.8664
+      }
+    ],
+    "feature_importances": {
+      "Efficiency_Category": 0.1232,
+      "Resource_Availability": 0.1201,
+      "Cost_Variance_Category": 0.1063,
+      "Experience_Level": 0.1034,
+      "Human_Resources": 0.0869,
+      "Complexity": 0.0846,
+      "Team_Size": 0.0763,
+      "Process_Maturity": 0.0711,
+      "Project_Budget_USD": 0.0651,
+      "Project_Type": 0.0562,
+      "Duration_Days": 0.0348,
+      "Country": 0.0336,
+      "Launch_Month": 0.0234,
+      "Methodology": 0.0149
+    },
+    "train_size": 2000,
+    "test_size": 500,
+    "feature_columns": [
+      "Project_Budget_USD",
+      "Team_Size",
+      "Duration_Days",
+      "Process_Maturity",
+      "Launch_Month",
+      "Project_Type",
+      "Methodology",
+      "Complexity",
+      "Resource_Availability",
+      "Human_Resources",
+      "Experience_Level",
+      "Cost_Variance_Category",
+      "Efficiency_Category",
+      "Country"
+    ]
+  },
+  "regression": {
+    "best_model": "Gradient Boosting Regressor",
+    "best_metrics": {
+      "model": "Gradient Boosting Regressor",
+      "mae": 1003.55,
+      "mse": 2373157.27,
+      "rmse": 1540.51,
+      "r2": 0.9898
+    },
+    "delay_metrics": {
+      "mae_days": 2.87,
+      "rmse_days": 4.0
+    },
+    "comparison": [
+      {
+        "model": "Linear Regression",
+        "mae": 1284.41,
+        "mse": 4117119.64,
+        "rmse": 2029.07,
+        "r2": 0.9823
+      },
+      {
+        "model": "Random Forest Regressor",
+        "mae": 1116.21,
+        "mse": 3459874.64,
+        "rmse": 1860.07,
+        "r2": 0.9851
+      },
+      {
+        "model": "Gradient Boosting Regressor",
+        "mae": 1003.55,
+        "mse": 2373157.27,
+        "rmse": 1540.51,
+        "r2": 0.9898
+      }
+    ]
+  },
+  "generalization": {
+    "global_accuracy": 0.6907,
+    "global_f1": 0.7642,
+    "global_roc_auc": 0.7248,
+    "by_region": [
+      {
+        "region": "Africa",
+        "samples": 113,
+        "accuracy": 0.7434,
+        "f1_score": 0.782,
+        "roc_auc": 0.7815
+      },
+      {
+        "region": "Americas",
+        "samples": 107,
+        "accuracy": 0.6542,
+        "f1_score": 0.7376,
+        "roc_auc": 0.6974
+      },
+      {
+        "region": "Europe",
+        "samples": 155,
+        "accuracy": 0.6774,
+        "f1_score": 0.7706,
+        "roc_auc": 0.7004
+      }
+    ]
+  }
+}

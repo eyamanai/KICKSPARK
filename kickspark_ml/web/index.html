@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KICKSPARK — Predict Kickstarter Success Instantly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="bg-decorations" aria-hidden="true">
+      <svg class="decor decor-top-star" viewBox="0 0 64 64" fill="none">
+        <path
+          d="M26 4C27.5 16.5 31.5 20.5 44 22C31.5 23.5 27.5 27.5 26 40C24.5 27.5 20.5 23.5 8 22C20.5 20.5 24.5 16.5 26 4Z"
+          fill="#FACC15"
+          stroke="#0B0D17"
+          stroke-width="2.6"
+          stroke-linejoin="round"
+        />
+        <circle cx="44" cy="48" r="4.5" fill="#6D28D9" />
+      </svg>
+
+      <svg class="decor decor-left-coral" viewBox="0 0 90 220" fill="none">
+        <path
+          d="M-10 10C22 12 34 38 30 62C26 84 48 92 50 116C52 140 28 152 24 176C20 198 6 212 -10 214V10Z"
+          fill="#FF5D38"
+        />
+      </svg>
+
+      <svg class="decor decor-mid-confetti" viewBox="0 0 80 120" fill="none">
+        <circle cx="24" cy="24" r="4.5" fill="#FACC15" />
+        <circle cx="14" cy="44" r="4.5" fill="#FF5D38" />
+        <rect
+          x="32"
+          y="64"
+          width="11"
+          height="22"
+          rx="5.5"
+          transform="rotate(28 32 64)"
+          fill="#6EE7B7"
+        />
+      </svg>
+
+      <svg class="decor decor-left-purple" viewBox="0 0 100 180" fill="none">
+        <path
+          d="M-15 12C28 14 66 56 64 102C62 144 28 168 -15 172V12Z"
+          fill="#6D28D9"
+        />
+      </svg>
+
+      <svg class="decor decor-bottom-star" viewBox="0 0 110 95" fill="none">
+        <path
+          d="M46 14C47.6 27.5 51.5 31.4 65 33C51.5 34.6 47.6 38.5 46 52C44.4 38.5 40.5 34.6 27 33C40.5 31.4 44.4 27.5 46 14Z"
+          fill="#FF5D38"
+          stroke="#0B0D17"
+          stroke-width="2.6"
+          stroke-linejoin="round"
+        />
+        <circle cx="84" cy="42" r="4.5" fill="#6D28D9" />
+        <circle cx="18" cy="54" r="4.5" fill="#FF5D38" />
+        <circle cx="38" cy="76" r="4" fill="#6D28D9" />
+        <circle cx="16" cy="78" r="3.5" fill="#FACC15" />
+      </svg>
+
+      <svg class="decor decor-bottom-mint" viewBox="0 0 280 95" fill="none">
+        <path
+          d="M12 95C16 62 34 32 64 34C92 36 106 46 128 46C152 46 168 68 172 95H12Z"
+          fill="#6EE7B7"
+        />
+        <rect
+          x="194"
+          y="26"
+          width="10"
+          height="20"
+          rx="5"
+          transform="rotate(-35 194 26)"
+          fill="#FF5D38"
+        />
+        <rect
+          x="220"
+          y="42"
+          width="10"
+          height="19"
+          rx="5"
+          transform="rotate(42 220 42)"
+          fill="#FACC15"
+        />
+        <circle cx="242" cy="54" r="4.5" fill="#FF5D38" />
+        <circle cx="212" cy="74" r="4" fill="#6D28D9" />
+      </svg>
+    </div>
+
+    <header class="site-header">
+      <a href="index.html" class="brand-logo" aria-label="Kickspark Home">
+        <svg class="brand-rocket" viewBox="0 0 64 64" fill="none">
+          <path
+            d="M16 32L6 25L15 24L11 14L20 20L23 10L26 20L35 15L29 25L38 28L28 32L33 41L24 35L21 45L18 35L9 40L16 32Z"
+            fill="#FF5D38"
+          />
+          <path
+            d="M18 31L12 27L18 26L16 20L21 24L23 18L25 24L30 21L26 26L32 28L26 31L29 36L23 32L21 38L19 32L14 35L18 31Z"
+            fill="#FACC15"
+          />
+          <g transform="translate(36, 28) rotate(45)">
+            <path
+              d="M-8 6L-15 15L-6 13Z"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M8 6L15 15L6 13Z"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linejoin="round"
+            />
+            <rect
+              x="-5"
+              y="12"
+              width="10"
+              height="4"
+              rx="1.5"
+              fill="#6EE7B7"
+              stroke="#0B0D17"
+              stroke-width="2"
+            />
+            <path
+              d="M-8 12C-9 2 -8 -8 0 -17C8 -8 9 2 8 12H-8Z"
+              fill="#6D28D9"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M-5.2 -9C-3.4 -13 -1.8 -15.5 0 -17C1.8 -15.5 3.4 -13 5.2 -9H-5.2Z"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <circle
+              cx="0"
+              cy="-1"
+              r="3.8"
+              fill="#6EE7B7"
+              stroke="#0B0D17"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-kick">KICK</span><span class="brand-spark">SPARK</span>
+        </span>
+      </a>
+    </header>
+
+    <main class="hero-container">
+      <section class="hero-content">
+        <h1 class="hero-title">
+          Ignite Your Ideas:<br />
+          Predict <span class="text-coral">Kick</span><span class="text-purple">starter</span><br />
+          <span class="text-purple">Success</span> Instantly
+        </h1>
+
+        <p class="hero-subtitle">
+          Harness the power of machine learning to analyze, optimize, and launch
+          with confidence before you even hit go.
+        </p>
+
+        <div class="cta-group">
+          <a href="index2.html" id="predictBtn" class="cta-button">
+            <span>Valider &amp; Predict</span>
+            <svg class="btn-rocket" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <g transform="translate(19, 17) rotate(45)">
+                <path
+                  d="M-3.5 9C-4 13 0 16 0 16C0 16 4 13 3.5 9H-3.5Z"
+                  fill="#FACC15"
+                  stroke="#0B0D17"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M-5 4L-10 10L-4 8.5Z"
+                  fill="#FF5D38"
+                  stroke="#0B0D17"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M5 4L10 10L4 8.5Z"
+                  fill="#FF5D38"
+                  stroke="#0B0D17"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M-5.5 8C-6 1 -5 -6 0 -12C5 -6 6 1 5.5 8H-5.5Z"
+                  fill="#FFFFFF"
+                  stroke="#0B0D17"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M-3.5 -6.5C-2 -9.5 -1 -11 0 -12C1 -11 2 -9.5 3.5 -6.5H-3.5Z"
+                  fill="#FF5D38"
+                  stroke="#0B0D17"
+                  stroke-width="1.5"
+                />
+                <circle
+                  cx="0"
+                  cy="-1"
+                  r="2.4"
+                  fill="#6EE7B7"
+                  stroke="#0B0D17"
+                  stroke-width="1.5"
+                />
+              </g>
+            </svg>
+          </a>
+          <p class="cta-caption">Valider and redirect to project form</p>
+        </div>
+      </section>
+
+      <section class="hero-illustration" aria-label="Kickstarter success probability dashboard preview">
+        <svg class="dashboard-svg" viewBox="0 0 650 580" fill="none">
+          <defs>
+            <clipPath id="browserHeaderClip">
+              <rect x="118" y="168" width="490" height="38" rx="14" />
+            </clipPath>
+          </defs>
+
+          <circle cx="556" cy="182" r="92" fill="#72E5B8" />
+
+          <circle cx="176" cy="404" r="102" fill="#FF5D38" />
+          <line x1="104" y1="452" x2="118" y2="443" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="112" y1="464" x2="124" y2="452" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="123" y1="473" x2="132" y2="459" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+          <circle cx="186" cy="472" r="5" fill="#FFFFFF" />
+
+          <path
+            d="M258 95L264.5 109.5L280.5 111.2L268.5 121.8L271.8 137.5L258 129.5L244.2 137.5L247.5 121.8L235.5 111.2L251.5 109.5L258 95Z"
+            fill="#FACC15"
+            stroke="#0B0D17"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M342 66C343.6 79 347.5 82.9 360.5 84.5C347.5 86.1 343.6 90 342 103C340.4 90 336.5 86.1 323.5 84.5C336.5 82.9 340.4 79 342 66Z"
+            fill="#FACC15"
+            stroke="#0B0D17"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+
+          <circle cx="80" cy="68" r="4.5" fill="#FF5D38" />
+          <rect x="96" y="60" width="9" height="18" rx="4.5" transform="rotate(24 96 60)" fill="#FACC15" />
+          <circle cx="94" cy="96" r="4" fill="#6EE7B7" />
+          <rect x="66" y="114" width="9" height="19" rx="4.5" transform="rotate(-48 66 114)" fill="#FF5D38" />
+          <rect x="74" y="218" width="10" height="20" rx="5" transform="rotate(-24 74 218)" fill="#6EE7B7" />
+          <circle cx="152" cy="126" r="4" fill="#FACC15" />
+          <rect x="204" y="74" width="9" height="19" rx="4.5" transform="rotate(22 204 74)" fill="#6D28D9" />
+          <circle cx="216" cy="128" r="4" fill="#6EE7B7" />
+
+          <g class="browser-window" transform="rotate(-1.8 363 323)">
+            <rect
+              x="118"
+              y="168"
+              width="490"
+              height="310"
+              rx="15"
+              fill="#FFFFFF"
+              stroke="#0B0D17"
+              stroke-width="3.2"
+            />
+
+            <g clip-path="url(#browserHeaderClip)">
+              <rect x="118" y="168" width="490" height="36" fill="#6C2BD9" />
+            </g>
+            <line x1="118" y1="204" x2="608" y2="204" stroke="#0B0D17" stroke-width="3" />
+
+            <circle cx="142" cy="186" r="6.5" fill="#FF5D38" stroke="#0B0D17" stroke-width="2.2" />
+            <circle cx="163" cy="186" r="6.5" fill="#FACC15" stroke="#0B0D17" stroke-width="2.2" />
+            <circle cx="184" cy="186" r="6.5" fill="#6EE7B7" stroke="#0B0D17" stroke-width="2.2" />
+
+            <line x1="166" y1="204" x2="166" y2="478" stroke="#E2E5EE" stroke-width="2" />
+            <circle cx="142" cy="232" r="10.5" fill="#C4B5FD" />
+            <line x1="135" y1="256" x2="149" y2="256" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round" />
+            <line x1="135" y1="266" x2="145" y2="266" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round" />
+            <line x1="135" y1="362" x2="149" y2="362" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round" />
+            <line x1="135" y1="372" x2="145" y2="372" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round" />
+
+            <line x1="190" y1="228" x2="256" y2="228" stroke="#0B0D17" stroke-width="2.6" stroke-linecap="round" />
+            <line x1="190" y1="242" x2="284" y2="242" stroke="#0B0D17" stroke-width="2.6" stroke-linecap="round" />
+            <line x1="190" y1="256" x2="244" y2="256" stroke="#0B0D17" stroke-width="2.6" stroke-linecap="round" />
+
+            <line x1="190" y1="344" x2="242" y2="344" stroke="#0B0D17" stroke-width="2.6" stroke-linecap="round" />
+            <line x1="190" y1="357" x2="274" y2="357" stroke="#0B0D17" stroke-width="2.6" stroke-linecap="round" />
+            <path
+              d="M192 374V448H288"
+              stroke="#0B0D17"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <rect
+              x="204"
+              y="410"
+              width="18"
+              height="38"
+              rx="2"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2.4"
+            />
+            <rect
+              x="232"
+              y="392"
+              width="18"
+              height="56"
+              rx="2"
+              fill="#6C2BD9"
+              stroke="#0B0D17"
+              stroke-width="2.4"
+            />
+            <rect
+              x="260"
+              y="374"
+              width="18"
+              height="74"
+              rx="2"
+              fill="#6EE7B7"
+              stroke="#0B0D17"
+              stroke-width="2.4"
+            />
+
+            <g class="gauge-card">
+              <rect x="309" y="230" width="194" height="146" rx="13" fill="#0B0D17" />
+              <rect
+                x="305"
+                y="226"
+                width="194"
+                height="146"
+                rx="13"
+                fill="#FEF6D8"
+                stroke="#0B0D17"
+                stroke-width="2.8"
+              />
+              <line x1="474" y1="244" x2="482" y2="236" stroke="#0B0D17" stroke-width="2.2" stroke-linecap="round" />
+              <line x1="481" y1="249" x2="489" y2="241" stroke="#0B0D17" stroke-width="2.2" stroke-linecap="round" />
+
+              <path
+                d="M 339.2 329.1 A 66 66 0 1 1 468.0 300.3 L 446.3 304.2 A 44 44 0 1 0 360.5 323.4 Z"
+                fill="#6C2BD9"
+                stroke="#0B0D17"
+                stroke-width="2.6"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M 468.0 300.3 A 66 66 0 0 1 466.8 329.1 L 445.5 323.4 A 44 44 0 0 0 446.3 304.2 Z"
+                fill="#FACC15"
+                stroke="#0B0D17"
+                stroke-width="2.6"
+                stroke-linejoin="round"
+              />
+
+              <text
+                x="402"
+                y="323"
+                text-anchor="middle"
+                fill="#0B0D17"
+                font-family="'Plus Jakarta Sans', sans-serif"
+                font-size="30"
+                font-weight="800"
+              >
+                88%
+              </text>
+              <text
+                x="402"
+                y="345"
+                text-anchor="middle"
+                fill="#0B0D17"
+                font-family="'Plus Jakarta Sans', sans-serif"
+                font-size="12.5"
+                font-weight="700"
+              >
+                Success Probability
+              </text>
+            </g>
+
+            <circle cx="315" cy="407" r="8.5" fill="#FACC15" stroke="#0B0D17" stroke-width="2.3" />
+            <line x1="331" y1="403" x2="356" y2="403" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+            <line x1="331" y1="412" x2="349" y2="412" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+
+            <circle cx="315" cy="436" r="8.5" fill="#6C2BD9" stroke="#0B0D17" stroke-width="2.3" />
+            <line x1="331" y1="432" x2="356" y2="432" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+            <line x1="331" y1="441" x2="349" y2="441" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+
+            <g class="sliders-group">
+              <line x1="382" y1="391" x2="382" y2="453" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+              <circle cx="382" cy="435" r="6.5" fill="#6EE7B7" stroke="#0B0D17" stroke-width="2.3" />
+
+              <line x1="404" y1="391" x2="404" y2="453" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+              <circle cx="404" cy="407" r="6.5" fill="#FF5D38" stroke="#0B0D17" stroke-width="2.3" />
+
+              <line x1="426" y1="391" x2="426" y2="453" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+              <circle cx="426" cy="422" r="6.5" fill="#6C2BD9" stroke="#0B0D17" stroke-width="2.3" />
+
+              <line x1="448" y1="391" x2="448" y2="453" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+              <circle cx="448" cy="441" r="6.5" fill="#FF5D38" stroke="#0B0D17" stroke-width="2.3" />
+
+              <line x1="470" y1="391" x2="470" y2="453" stroke="#0B0D17" stroke-width="2.4" stroke-linecap="round" />
+              <circle cx="470" cy="413" r="6.5" fill="#6C2BD9" stroke="#0B0D17" stroke-width="2.3" />
+
+              <circle cx="486" cy="434" r="5" fill="#FACC15" stroke="#0B0D17" stroke-width="2.1" />
+            </g>
+
+            <path
+              d="M542 224C526 216 510 218 498 225"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <path
+              d="M504 218L496 226L506 229"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              fill="none"
+            />
+
+            <circle cx="527" cy="249" r="7.5" fill="#6C2BD9" stroke="#0B0D17" stroke-width="2.2" />
+            <line x1="542" y1="245" x2="574" y2="245" stroke="#0B0D17" stroke-width="2.3" stroke-linecap="round" />
+            <line x1="542" y1="254" x2="564" y2="254" stroke="#0B0D17" stroke-width="2.3" stroke-linecap="round" />
+
+            <circle cx="527" cy="283" r="7.5" fill="#FF5D38" stroke="#0B0D17" stroke-width="2.2" />
+            <line x1="542" y1="279" x2="574" y2="279" stroke="#0B0D17" stroke-width="2.3" stroke-linecap="round" />
+            <line x1="542" y1="288" x2="564" y2="288" stroke="#0B0D17" stroke-width="2.3" stroke-linecap="round" />
+
+            <circle cx="527" cy="317" r="7.5" fill="#6EE7B7" stroke="#0B0D17" stroke-width="2.2" />
+            <line x1="542" y1="313" x2="574" y2="313" stroke="#0B0D17" stroke-width="2.3" stroke-linecap="round" />
+            <line x1="542" y1="322" x2="564" y2="322" stroke="#0B0D17" stroke-width="2.3" stroke-linecap="round" />
+
+            <rect
+              x="518"
+              y="344"
+              width="38"
+              height="32"
+              rx="7"
+              fill="#FACC15"
+              stroke="#0B0D17"
+              stroke-width="2.3"
+            />
+            <path
+              d="M526 365L533 358L539 362L547 353"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              fill="none"
+            />
+            <circle cx="533" cy="358" r="2" fill="#0B0D17" />
+            <circle cx="547" cy="353" r="2" fill="#0B0D17" />
+
+            <path
+              d="M546 392C536 408 522 416 508 420"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <path
+              d="M513 414L506 420L515 424"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              fill="none"
+            />
+          </g>
+
+          <g transform="translate(106, 174)">
+            <path
+              d="M0 -34L8 -12L30 -24L17 -4L38 4L15 10L24 31L4 17L-4 37L-10 15L-31 23L-17 3L-36 -6L-14 -11L-21 -32L-3 -17L0 -34Z"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M0 -18L5 -6L17 -12L10 -2L21 2L9 6L14 17L2 10L-2 20L-6 8L-17 13L-10 2L-20 -3L-8 -6L-12 -18L-2 -10L0 -18Z"
+              fill="#FACC15"
+            />
+          </g>
+
+          <g transform="translate(104, 344)">
+            <circle cx="24" cy="14" r="6" fill="#6EE7B7" stroke="#0B0D17" stroke-width="2.3" />
+            <circle cx="40" cy="21" r="2.5" fill="#0B0D17" />
+            <path
+              d="M6 46L24 30L17 24L45 25L41 52L34 45L16 61L6 46Z"
+              fill="#6EE7B7"
+              stroke="#0B0D17"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+          </g>
+
+          <g class="hero-rocket" transform="translate(464, 128) rotate(42)">
+            <path
+              d="M-13 36C-18 52 -6 66 0 74C6 66 18 52 13 36H-13Z"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2.8"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M-7 36C-10 46 -3 55 0 60C3 55 10 46 7 36H-7Z"
+              fill="#FACC15"
+              stroke="#0B0D17"
+              stroke-width="2.2"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M-21 14L-37 36L-17 31Z"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2.8"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M21 14L37 36L17 31Z"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2.8"
+              stroke-linejoin="round"
+            />
+            <rect
+              x="-14"
+              y="28"
+              width="28"
+              height="9"
+              rx="3"
+              fill="#6EE7B7"
+              stroke="#0B0D17"
+              stroke-width="2.8"
+            />
+            <path
+              d="M-21 28C-24 2 -20 -24 0 -46C20 -24 24 2 21 28H-21Z"
+              fill="#6C2BD9"
+              stroke="#0B0D17"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M-13.5 -25C-9 -35 -4.5 -41.5 0 -46C4.5 -41.5 9 -35 13.5 -25H-13.5Z"
+              fill="#FF5D38"
+              stroke="#0B0D17"
+              stroke-width="2.8"
+              stroke-linejoin="round"
+            />
+            <circle
+              cx="0"
+              cy="-2"
+              r="10.5"
+              fill="#6EE7B7"
+              stroke="#0B0D17"
+              stroke-width="2.8"
+            />
+          </g>
+
+          <circle cx="348" cy="502" r="4.5" fill="#6D28D9" />
+          <circle cx="426" cy="512" r="4.5" fill="#FACC15" />
+          <rect x="444" y="492" width="10" height="20" rx="5" transform="rotate(-24 444 492)" fill="#6EE7B7" />
+          <rect x="466" y="544" width="10" height="21" rx="5" transform="rotate(56 466 544)" fill="#6D28D9" />
+          <circle cx="516" cy="522" r="4.5" fill="#FACC15" />
+          <rect x="542" y="514" width="10" height="20" rx="5" transform="rotate(-46 542 514)" fill="#FF5D38" />
+          <circle cx="576" cy="482" r="4.5" fill="#6EE7B7" />
+        </svg>
+      </section>
+    </main>
+  </div>
+
+  <script src="conf.js"></script>
+</body>
+</html>

@@ -1,0 +1,1501 @@
+Project_ID,Region,Country,Project_Cost_USD,Years_Experience,Overtime_Hours,Team_Size,Complexity,Resource_Availability,is_good
+GLB-3000,Europe,FR,6307.51,3.9,39.7,11,Medium,Low,0
+GLB-3001,Europe,ES,30736.08,11.2,1.3,24,High,High,1
+GLB-3002,Africa,TN,5123.74,9.1,108.8,35,Medium,High,1
+GLB-3003,Americas,US,9142.98,10.8,90.7,37,Medium,High,1
+GLB-3004,Europe,IT,22726.7,11.2,30.3,23,Low,Low,1
+GLB-3005,Americas,US,98790.7,11.3,289.9,21,Medium,Low,0
+GLB-3006,Europe,FR,13192.52,9.8,195.7,25,Low,Low,1
+GLB-3007,Europe,GB,10168.96,15.3,240.7,36,High,Medium,0
+GLB-3008,Africa,EG,31987.98,4.5,153.6,10,Medium,Medium,0
+GLB-3009,Africa,TN,36606.0,10.0,24.5,16,Medium,Medium,1
+GLB-3010,Americas,US,8725.0,6.7,130.5,24,Very High,High,0
+GLB-3011,Africa,MA,23687.04,8.2,7.2,23,High,Medium,1
+GLB-3012,Americas,US,11985.12,6.4,48.9,40,Very High,Low,1
+GLB-3013,Americas,US,36192.86,6.6,163.7,23,Low,Medium,0
+GLB-3014,Africa,MA,29037.59,9.0,13.6,42,Medium,Medium,1
+GLB-3015,Europe,ES,23611.28,7.4,19.8,22,Medium,Low,0
+GLB-3016,Americas,US,19709.76,14.2,100.3,27,Low,Medium,1
+GLB-3017,Americas,CA,29814.4,5.3,28.1,28,Low,Low,0
+GLB-3018,Africa,TN,11340.71,4.8,143.4,19,Low,Medium,0
+GLB-3019,Europe,DE,78093.03,6.3,14.8,50,Low,High,1
+GLB-3020,Europe,FR,105600.98,8.8,73.4,32,Low,Medium,1
+GLB-3021,Americas,CA,43733.89,19.4,36.0,13,Medium,High,1
+GLB-3022,Europe,DE,10315.99,8.1,5.9,14,High,Medium,0
+GLB-3023,Africa,MA,86403.26,8.3,195.5,6,High,High,0
+GLB-3024,Europe,GB,8070.8,15.0,131.8,10,High,Medium,1
+GLB-3025,Europe,IT,40604.02,4.5,4.4,43,High,Low,1
+GLB-3026,Americas,US,42424.0,13.2,274.0,44,Low,Medium,0
+GLB-3027,Europe,DE,28321.18,5.1,153.6,38,Low,High,1
+GLB-3028,Africa,EG,50468.72,9.8,45.5,22,Low,Low,1
+GLB-3029,Americas,CA,73945.92,7.7,85.0,5,Medium,High,1
+GLB-3030,Europe,GB,9781.44,2.9,88.3,21,Medium,Low,0
+GLB-3031,Europe,ES,56943.94,2.4,171.1,16,High,High,0
+GLB-3032,Americas,CA,14181.1,8.1,8.3,53,High,High,1
+GLB-3033,Africa,DZ,23864.23,6.5,197.7,35,High,Low,1
+GLB-3034,Europe,DE,10820.53,5.4,35.2,14,High,Medium,0
+GLB-3035,Europe,DE,18171.87,4.4,34.6,21,High,High,1
+GLB-3036,Americas,US,24345.24,9.2,88.6,48,Medium,Medium,1
+GLB-3037,Africa,EG,16981.68,2.4,126.5,22,Medium,Medium,0
+GLB-3038,Africa,MA,27510.57,7.3,402.1,43,Very High,Medium,0
+GLB-3039,Europe,ES,18859.06,5.2,48.3,7,High,Low,0
+GLB-3040,Americas,CA,18903.23,5.4,19.1,42,Medium,Low,0
+GLB-3041,Europe,FR,20554.77,10.4,105.2,14,High,Medium,1
+GLB-3042,Americas,CA,15989.55,8.7,109.2,30,Medium,Medium,1
+GLB-3043,Americas,US,71886.99,9.9,141.6,6,High,Medium,1
+GLB-3044,Europe,FR,9662.68,3.7,9.5,17,Medium,High,1
+GLB-3045,Americas,CA,83913.92,7.0,145.4,32,High,Medium,1
+GLB-3046,Americas,CA,18173.79,6.9,21.6,39,Medium,Medium,1
+GLB-3047,Africa,TN,9160.55,13.5,13.0,30,Low,High,1
+GLB-3048,Americas,CA,7684.07,6.9,103.3,49,Very High,High,1
+GLB-3049,Europe,IT,15714.36,4.9,90.4,38,Very High,Medium,0
+GLB-3050,Americas,US,21534.63,8.6,84.0,51,Medium,High,1
+GLB-3051,Africa,TN,30561.39,7.5,191.7,16,Medium,High,0
+GLB-3052,Europe,IT,89338.96,9.9,9.7,25,High,Low,1
+GLB-3053,Africa,DZ,8808.55,1.9,32.3,42,High,Medium,0
+GLB-3054,Africa,DZ,40350.95,3.6,139.5,23,Low,Medium,0
+GLB-3055,Africa,DZ,42488.31,2.4,126.3,23,Low,Low,0
+GLB-3056,Americas,CA,11450.15,4.1,94.1,47,High,High,0
+GLB-3057,Europe,DE,34013.38,9.7,139.0,15,Low,Medium,1
+GLB-3058,Europe,DE,77374.87,11.7,,36,Medium,High,1
+GLB-3059,Europe,FR,58832.0,14.5,27.4,39,Low,High,0
+GLB-3060,Africa,DZ,14688.53,2.5,84.6,16,Very High,High,0
+GLB-3061,Americas,CA,70093.63,9.9,37.4,35,High,Low,0
+GLB-3062,Africa,TN,27426.92,10.0,93.2,32,High,Low,0
+GLB-3063,Africa,DZ,21153.23,11.1,1.4,19,Low,Medium,1
+GLB-3064,Americas,US,18071.37,10.3,122.5,46,Low,Medium,1
+GLB-3065,Europe,FR,44109.66,13.5,50.5,10,Medium,Medium,1
+GLB-3066,Americas,US,24211.0,7.8,50.4,33,Low,High,1
+GLB-3067,Africa,DZ,36906.94,6.1,19.3,49,Medium,Low,1
+GLB-3068,Africa,EG,19355.21,5.9,57.4,25,Low,Medium,0
+GLB-3069,Africa,EG,22497.84,8.6,1.5,14,High,Medium,1
+GLB-3070,Europe,GB,32465.16,9.7,23.9,36,Low,High,0
+GLB-3071,Europe,GB,31626.04,12.0,100.8,39,Very High,Medium,1
+GLB-3072,Europe,GB,18633.71,11.3,20.7,42,Medium,Medium,1
+GLB-3073,Africa,DZ,24268.3,7.5,19.2,38,Medium,High,1
+GLB-3074,Europe,IT,17909.73,8.5,66.8,23,Medium,High,1
+GLB-3075,Europe,IT,26007.24,4.8,6.8,6,High,Medium,0
+GLB-3076,Europe,IT,8544.72,5.2,54.9,50,Medium,Medium,0
+GLB-3077,Americas,CA,15308.56,9.3,168.0,25,Low,Medium,0
+GLB-3078,Africa,EG,54440.44,5.6,320.2,53,Very High,High,1
+GLB-3079,Americas,CA,28719.05,2.4,48.6,27,Low,Medium,1
+GLB-3080,Africa,TN,23951.54,10.7,38.2,24,Medium,High,1
+GLB-3081,Europe,ES,9854.04,10.5,62.0,10,Very High,Low,1
+GLB-3082,Africa,MA,26441.77,7.0,9.8,17,Low,Low,0
+GLB-3083,Africa,EG,19898.71,4.6,77.2,7,High,High,1
+GLB-3084,Americas,US,16113.7,11.0,7.6,13,Low,High,1
+GLB-3085,Europe,DE,72594.5,14.8,334.3,26,Medium,Low,0
+GLB-3086,Europe,ES,5940.03,2.5,70.3,5,Medium,High,0
+GLB-3087,Americas,CA,26924.36,7.9,18.7,7,Medium,Medium,1
+GLB-3088,Africa,EG,54188.1,1.2,10.0,18,Low,Medium,1
+GLB-3089,Africa,MA,54139.68,8.9,0.4,8,Low,Medium,1
+GLB-3090,Africa,TN,36881.69,3.3,,10,High,Medium,0
+GLB-3091,Europe,ES,28314.99,6.9,21.0,24,Medium,High,1
+GLB-3092,Africa,EG,21049.97,14.7,201.4,25,High,High,1
+GLB-3093,Americas,US,30885.05,6.0,87.0,38,High,High,1
+GLB-3094,Africa,TN,24401.05,9.4,305.7,4,Low,High,0
+GLB-3095,Americas,US,23158.09,2.5,39.6,12,High,Low,0
+GLB-3096,Americas,CA,25389.1,4.9,105.7,39,Medium,Low,1
+GLB-3097,Europe,IT,55836.55,5.5,28.7,31,Medium,High,1
+GLB-3098,Americas,US,24219.17,11.0,12.8,36,Medium,High,1
+GLB-3099,Africa,DZ,14334.93,15.9,69.9,8,High,High,1
+GLB-3100,Europe,DE,10525.54,5.4,15.8,45,Medium,High,0
+GLB-3101,Europe,FR,28946.09,1.8,30.3,30,Medium,High,1
+GLB-3102,Americas,US,5811.22,3.1,65.4,43,Very High,Medium,1
+GLB-3103,Americas,US,54762.61,5.9,87.5,53,Low,Medium,0
+GLB-3104,Europe,ES,12782.13,10.3,,39,High,High,1
+GLB-3105,Africa,EG,32954.51,8.8,114.9,52,High,High,1
+GLB-3106,Europe,ES,67574.2,10.8,,5,High,Medium,1
+GLB-3107,Europe,GB,39631.57,15.4,80.9,22,Medium,Medium,1
+GLB-3108,Europe,GB,73343.11,12.4,37.3,47,Low,Medium,1
+GLB-3109,Europe,GB,151779.04,4.2,34.1,18,Low,Medium,1
+GLB-3110,Africa,MA,46685.16,3.8,140.5,4,Medium,High,1
+GLB-3111,Europe,ES,10216.67,8.9,20.5,38,Medium,Low,0
+GLB-3112,Africa,EG,75314.85,5.8,35.6,44,Medium,Medium,1
+GLB-3113,Americas,US,34081.3,7.4,0.6,50,Medium,High,1
+GLB-3114,Africa,TN,61086.78,14.1,14.4,42,High,High,1
+GLB-3115,Africa,EG,56027.34,5.9,55.9,38,Low,High,1
+GLB-3116,Americas,US,10908.23,1.2,37.7,49,High,High,0
+GLB-3117,Americas,CA,63735.02,11.1,29.8,46,Medium,Medium,1
+GLB-3118,Europe,DE,12056.9,8.9,86.4,47,Medium,High,1
+GLB-3119,Africa,MA,19461.27,7.1,33.9,40,Low,Medium,1
+GLB-3120,Africa,DZ,7873.05,15.4,59.4,38,High,Medium,1
+GLB-3121,Europe,DE,71007.64,4.0,16.8,30,High,High,1
+GLB-3122,Europe,FR,19866.43,12.1,5.8,41,High,Medium,0
+GLB-3123,Europe,GB,30855.88,8.6,184.7,23,Medium,Medium,0
+GLB-3124,Europe,DE,5638.5,9.1,396.4,51,Medium,Low,0
+GLB-3125,Americas,US,11973.88,10.1,72.3,36,High,Medium,0
+GLB-3126,Americas,CA,39763.05,8.3,73.8,12,High,Low,0
+GLB-3127,Americas,CA,58881.59,6.5,195.4,4,Medium,Medium,1
+GLB-3128,Americas,CA,21169.39,4.0,12.0,13,Low,High,0
+GLB-3129,Americas,CA,11713.68,20.1,107.2,27,Low,Medium,1
+GLB-3130,Europe,GB,19984.09,6.2,40.3,6,Medium,High,1
+GLB-3131,Africa,TN,24228.5,11.8,88.6,47,Medium,High,1
+GLB-3132,Europe,GB,29090.57,11.8,113.3,39,High,Medium,1
+GLB-3133,Europe,DE,20900.65,2.2,194.0,22,High,Medium,0
+GLB-3134,Europe,IT,61216.99,10.8,16.6,32,Very High,High,0
+GLB-3135,Americas,CA,12385.39,2.0,116.1,4,Medium,Medium,1
+GLB-3136,Africa,EG,34606.85,2.7,26.0,37,Medium,Medium,0
+GLB-3137,Africa,EG,29433.98,11.6,299.6,43,Low,Medium,0
+GLB-3138,Americas,US,47277.9,15.4,109.8,12,Low,High,1
+GLB-3139,Europe,GB,8273.22,3.7,82.6,18,Very High,Medium,0
+GLB-3140,Americas,US,19616.2,6.6,188.9,13,Medium,Medium,1
+GLB-3141,Africa,EG,29348.13,5.0,248.6,39,Medium,Medium,0
+GLB-3142,Europe,FR,45793.86,4.3,34.8,27,Medium,Low,0
+GLB-3143,Americas,US,26420.54,4.1,65.0,37,Medium,Medium,0
+GLB-3144,Europe,ES,45470.36,4.9,16.7,54,Low,High,1
+GLB-3145,Americas,US,22850.76,14.2,6.8,27,Medium,Medium,1
+GLB-3146,Europe,DE,17673.18,2.1,31.7,4,Low,High,1
+GLB-3147,Africa,DZ,8723.01,10.1,106.8,13,Very High,High,1
+GLB-3148,Africa,TN,49429.8,5.1,65.0,53,Medium,Medium,0
+GLB-3149,Europe,GB,272963.47,23.6,43.5,7,Medium,Medium,1
+GLB-3150,Africa,EG,7046.24,11.0,5.3,31,Medium,Medium,1
+GLB-3151,Americas,US,17243.48,23.1,425.0,30,Low,Medium,1
+GLB-3152,Europe,GB,11529.5,3.7,67.1,17,Medium,High,0
+GLB-3153,Europe,FR,27962.1,4.9,81.6,20,High,Low,0
+GLB-3154,Africa,DZ,103511.82,2.5,172.4,6,High,High,0
+GLB-3155,Europe,DE,17820.91,12.0,5.2,36,Very High,Medium,1
+GLB-3156,Africa,TN,59653.41,13.7,7.5,51,High,Medium,1
+GLB-3157,Americas,US,25601.48,3.4,60.7,22,Low,Medium,1
+GLB-3158,Europe,FR,10789.93,2.6,18.6,34,Medium,High,1
+GLB-3159,Americas,CA,11411.06,12.1,63.0,54,Low,Low,1
+GLB-3160,Africa,TN,52335.87,6.0,193.0,35,Medium,High,1
+GLB-3161,Africa,MA,18986.62,25.0,215.7,46,High,Medium,1
+GLB-3162,Europe,FR,70656.33,12.4,170.8,6,Medium,Medium,0
+GLB-3163,Europe,DE,33000.47,5.3,149.5,6,Medium,High,1
+GLB-3164,Africa,TN,31467.99,4.7,8.3,34,Very High,Medium,0
+GLB-3165,Americas,US,10083.58,9.1,33.8,19,High,Low,1
+GLB-3166,Europe,ES,18191.17,4.7,43.8,30,High,High,1
+GLB-3167,Africa,TN,5970.03,7.7,67.4,33,High,High,1
+GLB-3168,Europe,GB,35209.98,4.2,311.0,23,High,Medium,0
+GLB-3169,Africa,EG,21411.62,9.0,174.6,21,Medium,Low,0
+GLB-3170,Europe,FR,70746.53,3.8,47.2,30,Medium,Medium,1
+GLB-3171,Americas,US,15199.11,8.3,,13,High,High,0
+GLB-3172,Europe,ES,29116.32,9.8,31.0,4,Very High,Medium,1
+GLB-3173,Americas,US,16463.01,9.9,78.1,44,Very High,Medium,0
+GLB-3174,Americas,CA,48054.85,5.8,199.2,34,High,High,1
+GLB-3175,Americas,US,9721.23,15.3,149.2,5,Low,High,1
+GLB-3176,Africa,EG,24734.32,12.5,16.3,43,High,Low,0
+GLB-3177,Europe,IT,17223.52,5.4,8.6,52,Low,Medium,0
+GLB-3178,Americas,CA,4539.19,5.7,244.3,54,High,High,1
+GLB-3179,Africa,TN,12064.77,9.8,6.5,47,Low,Medium,1
+GLB-3180,Europe,GB,64077.56,8.2,20.9,54,Low,High,1
+GLB-3181,Europe,ES,53446.43,6.9,80.9,6,High,Low,0
+GLB-3182,Europe,DE,21583.87,13.9,30.2,20,High,High,1
+GLB-3183,Africa,DZ,74238.78,3.3,62.2,22,Medium,High,1
+GLB-3184,Americas,CA,33691.32,7.2,48.3,19,High,High,0
+GLB-3185,Europe,DE,41378.81,10.3,74.7,33,Low,High,1
+GLB-3186,Africa,MA,24114.13,10.6,161.3,11,Medium,High,1
+GLB-3187,Africa,MA,13284.49,5.8,46.3,18,Very High,Medium,1
+GLB-3188,Americas,CA,22288.41,12.2,50.7,46,Low,Low,0
+GLB-3189,Americas,US,68534.1,18.1,70.7,5,High,Medium,0
+GLB-3190,Africa,DZ,19612.51,8.1,50.9,47,Medium,Medium,1
+GLB-3191,Europe,GB,4000.0,13.5,39.0,28,Medium,High,1
+GLB-3192,Europe,IT,31180.55,9.0,89.3,12,Low,Medium,1
+GLB-3193,Africa,DZ,16157.97,7.4,64.4,14,Low,High,1
+GLB-3194,Africa,EG,4000.0,13.9,63.1,7,Very High,Medium,0
+GLB-3195,Europe,ES,19053.83,12.9,51.7,54,High,Medium,0
+GLB-3196,Americas,US,18938.07,21.9,24.1,4,Very High,Medium,1
+GLB-3197,Africa,EG,22475.06,15.4,31.9,6,Low,Low,1
+GLB-3198,Americas,US,34023.01,5.5,145.6,27,Very High,High,1
+GLB-3199,Europe,ES,18608.14,11.2,29.4,21,Very High,High,0
+GLB-3200,Africa,EG,25279.34,21.8,67.7,43,High,Low,0
+GLB-3201,Europe,FR,12162.95,6.7,26.1,37,Medium,Medium,0
+GLB-3202,Europe,DE,9883.66,5.1,44.0,24,High,Medium,0
+GLB-3203,Americas,CA,24187.5,8.4,99.3,28,Medium,Low,1
+GLB-3204,Americas,US,15981.9,11.0,54.6,32,Very High,High,0
+GLB-3205,Africa,TN,14922.47,8.4,529.4,23,Low,High,1
+GLB-3206,Europe,ES,11914.98,10.2,67.5,51,Medium,Low,1
+GLB-3207,Europe,FR,23209.97,5.1,111.1,12,Medium,Low,0
+GLB-3208,Europe,ES,7927.32,6.7,4.8,23,Medium,High,1
+GLB-3209,Africa,DZ,13409.11,23.9,,50,Medium,Low,1
+GLB-3210,Europe,FR,11938.37,2.3,315.8,42,High,High,0
+GLB-3211,Africa,EG,71469.94,4.8,34.0,37,High,Medium,1
+GLB-3212,Americas,US,32715.85,10.3,8.6,43,Medium,Medium,1
+GLB-3213,Europe,GB,25661.29,3.2,293.4,51,Very High,Low,0
+GLB-3214,Africa,DZ,86886.72,5.9,44.4,25,High,Medium,1
+GLB-3215,Africa,DZ,7935.58,15.2,176.7,9,High,High,1
+GLB-3216,Europe,GB,31631.2,3.9,87.1,20,High,Medium,0
+GLB-3217,Americas,US,56096.07,5.9,56.0,16,Medium,Medium,1
+GLB-3218,Europe,GB,20867.94,15.5,18.8,18,Very High,Low,1
+GLB-3219,Africa,EG,17129.42,12.1,74.2,21,Medium,High,1
+GLB-3220,Europe,GB,17264.58,6.0,8.5,10,Medium,Low,0
+GLB-3221,Europe,GB,29796.83,10.8,21.4,7,Medium,High,1
+GLB-3222,Americas,CA,28038.06,6.5,56.2,36,Low,Medium,0
+GLB-3223,Africa,EG,17471.87,12.9,336.7,48,High,Medium,1
+GLB-3224,Americas,US,56347.06,6.0,260.2,36,Medium,High,1
+GLB-3225,Africa,EG,58299.04,10.3,6.5,52,Low,Medium,1
+GLB-3226,Europe,IT,39247.18,11.7,3.8,13,Medium,High,1
+GLB-3227,Africa,MA,6193.48,7.5,8.4,27,Medium,Medium,1
+GLB-3228,Europe,IT,25193.5,15.8,270.2,45,High,Medium,1
+GLB-3229,Africa,EG,20934.45,7.8,79.6,26,High,High,1
+GLB-3230,Europe,FR,9671.29,14.6,4.4,51,Medium,High,1
+GLB-3231,Europe,ES,32890.6,6.0,48.9,38,Medium,High,1
+GLB-3232,Americas,US,10186.24,15.9,11.3,23,High,Low,1
+GLB-3233,Europe,FR,43305.8,25.0,116.2,33,Low,Low,1
+GLB-3234,Europe,ES,48144.64,3.2,27.4,13,Medium,High,1
+GLB-3235,Africa,TN,21879.66,11.9,18.3,47,Low,Low,1
+GLB-3236,Africa,MA,79259.15,11.1,115.8,52,Very High,Medium,0
+GLB-3237,Europe,ES,9467.37,6.6,281.7,27,Medium,Medium,0
+GLB-3238,Africa,DZ,81804.76,9.4,18.5,13,Low,Low,1
+GLB-3239,Europe,IT,28514.15,15.1,56.4,24,Medium,Medium,1
+GLB-3240,Americas,CA,20851.21,6.6,67.5,52,High,Low,0
+GLB-3241,Africa,MA,20504.38,4.5,15.5,36,High,Low,0
+GLB-3242,Europe,GB,79909.64,4.3,44.5,31,Very High,Low,1
+GLB-3243,Europe,DE,25284.07,13.7,42.3,9,High,Medium,0
+GLB-3244,Americas,US,19027.53,8.9,57.0,37,High,Medium,1
+GLB-3245,Africa,EG,135021.19,4.5,105.0,20,Low,Medium,0
+GLB-3246,Europe,GB,27298.19,10.3,1.8,48,Medium,High,1
+GLB-3247,Europe,GB,133400.69,4.6,71.5,34,Medium,Medium,1
+GLB-3248,Africa,DZ,21525.65,1.2,125.3,29,Medium,Low,0
+GLB-3249,Africa,DZ,35756.96,13.2,,39,High,Medium,1
+GLB-3250,Africa,TN,11839.1,3.8,169.1,53,High,Low,0
+GLB-3251,Europe,DE,13420.89,8.6,20.2,5,High,High,1
+GLB-3252,Europe,ES,21565.11,4.7,81.5,31,Very High,Low,0
+GLB-3253,Europe,IT,7408.59,4.1,80.1,7,Very High,High,0
+GLB-3254,Europe,IT,15879.13,10.8,45.3,26,Low,Low,1
+GLB-3255,Europe,GB,11427.59,9.9,95.2,49,High,High,1
+GLB-3256,Americas,CA,16424.44,2.4,6.7,4,Low,Low,0
+GLB-3257,Europe,GB,51539.8,6.4,10.5,42,Low,Medium,1
+GLB-3258,Americas,CA,20177.92,9.4,90.3,52,Very High,Medium,0
+GLB-3259,Europe,IT,18141.55,10.8,70.0,9,High,High,1
+GLB-3260,Africa,DZ,11794.89,8.8,217.4,43,Medium,Low,0
+GLB-3261,Americas,CA,33678.36,5.8,93.4,49,Low,High,0
+GLB-3262,Africa,MA,28309.23,13.9,61.9,25,Medium,Medium,1
+GLB-3263,Africa,TN,70942.82,14.5,3.2,12,Medium,High,1
+GLB-3264,Europe,GB,33171.61,14.2,78.1,44,High,Low,1
+GLB-3265,Europe,IT,47306.09,9.8,143.2,29,Very High,Medium,0
+GLB-3266,Americas,US,29983.2,8.4,69.6,8,Low,Medium,0
+GLB-3267,Americas,US,75483.91,3.6,43.1,31,High,Medium,1
+GLB-3268,Europe,ES,8330.39,4.0,21.2,16,High,Medium,0
+GLB-3269,Europe,GB,32745.93,2.4,66.1,21,High,High,0
+GLB-3270,Americas,US,11573.2,4.3,72.1,7,Medium,Medium,1
+GLB-3271,Europe,DE,7547.11,17.4,18.5,21,Medium,Low,0
+GLB-3272,Europe,DE,21539.83,6.8,181.3,5,Medium,High,1
+GLB-3273,Americas,US,11375.88,6.3,24.4,32,Low,High,1
+GLB-3274,Africa,EG,44235.23,9.2,101.3,26,Medium,Low,0
+GLB-3275,Europe,GB,27809.38,7.4,141.5,11,Medium,High,1
+GLB-3276,Europe,FR,13430.94,4.4,126.2,41,Low,Medium,1
+GLB-3277,Europe,IT,13614.46,6.2,24.7,51,Medium,High,1
+GLB-3278,Africa,TN,41294.93,6.4,278.1,53,High,High,1
+GLB-3279,Europe,FR,26236.35,7.6,4.2,19,Low,Medium,1
+GLB-3280,Americas,US,60600.69,3.8,9.1,20,Medium,High,1
+GLB-3281,Americas,CA,14280.51,3.0,28.8,25,High,Medium,0
+GLB-3282,Americas,CA,134554.66,5.6,7.5,31,Medium,Low,0
+GLB-3283,Europe,GB,14319.14,5.5,43.3,13,Low,Medium,1
+GLB-3284,Americas,US,4726.69,13.1,42.7,50,High,Low,1
+GLB-3285,Americas,CA,26522.85,11.7,28.1,16,Low,Medium,1
+GLB-3286,Europe,DE,83974.63,2.4,29.1,21,Low,Medium,0
+GLB-3287,Africa,MA,13926.21,11.4,9.0,45,Medium,Medium,1
+GLB-3288,Europe,GB,8834.2,6.0,12.3,11,Medium,Medium,1
+GLB-3289,Africa,TN,4365.04,7.5,6.7,47,Medium,Medium,0
+GLB-3290,Europe,IT,9771.06,5.6,4.7,20,High,Medium,0
+GLB-3291,Europe,FR,19732.57,22.3,50.8,15,Medium,Low,1
+GLB-3292,Europe,ES,23610.11,2.0,537.2,14,Low,Low,0
+GLB-3293,Europe,ES,30390.77,6.3,32.6,50,Low,Medium,1
+GLB-3294,Africa,TN,67786.15,5.0,77.4,25,Medium,High,1
+GLB-3295,Africa,TN,11459.45,4.0,44.0,13,High,High,0
+GLB-3296,Americas,CA,42744.44,8.0,187.3,52,Medium,High,0
+GLB-3297,Europe,DE,21401.43,15.8,10.9,37,High,High,1
+GLB-3298,Europe,GB,73920.18,6.3,6.5,5,Low,Low,1
+GLB-3299,Africa,EG,29863.89,1.2,38.3,40,Medium,Medium,1
+GLB-3300,Europe,IT,31684.26,7.5,168.7,26,Medium,Low,1
+GLB-3301,Africa,TN,31070.66,5.6,123.5,17,Low,Low,1
+GLB-3302,Europe,IT,14116.48,1.4,181.7,37,High,Medium,0
+GLB-3303,Europe,FR,11672.29,9.7,41.4,20,Very High,High,0
+GLB-3304,Africa,MA,23515.52,21.4,207.1,42,Very High,Low,1
+GLB-3305,Americas,US,11122.25,3.3,42.8,30,Medium,High,1
+GLB-3306,Europe,FR,74880.83,12.3,96.6,17,Medium,Low,1
+GLB-3307,Africa,TN,8466.35,11.9,95.3,37,High,Medium,1
+GLB-3308,Europe,DE,27925.32,11.9,28.7,20,Medium,Medium,1
+GLB-3309,Europe,IT,28826.28,4.7,236.0,12,Very High,Low,0
+GLB-3310,Americas,US,16160.01,2.2,85.0,43,Low,Low,0
+GLB-3311,Americas,CA,18301.73,12.2,139.3,51,Very High,Low,0
+GLB-3312,Europe,IT,27418.06,1.2,34.4,48,Low,High,1
+GLB-3313,Americas,CA,47368.66,12.6,16.5,30,Very High,Low,1
+GLB-3314,Africa,EG,26866.2,14.4,17.8,21,Medium,Medium,1
+GLB-3315,Africa,DZ,31028.82,23.9,36.2,8,Medium,Medium,0
+GLB-3316,Americas,CA,24845.42,8.0,94.2,16,High,Medium,0
+GLB-3317,Africa,DZ,178525.81,6.2,53.4,32,High,Low,0
+GLB-3318,Africa,TN,9832.3,1.0,31.6,10,Medium,High,1
+GLB-3319,Africa,MA,4193.71,3.0,77.7,21,High,Low,0
+GLB-3320,Americas,US,68695.92,11.4,149.7,34,Medium,Low,0
+GLB-3321,Africa,DZ,59983.81,9.9,1.1,23,High,Medium,0
+GLB-3322,Europe,DE,30921.08,6.4,154.7,30,High,Low,0
+GLB-3323,Africa,TN,8505.67,19.3,95.4,18,Very High,High,0
+GLB-3324,Europe,ES,67143.86,5.4,141.4,49,Low,Medium,1
+GLB-3325,Africa,MA,45800.69,13.5,100.8,52,Medium,Low,0
+GLB-3326,Americas,CA,41230.44,18.6,94.0,19,Low,Medium,1
+GLB-3327,Europe,FR,65090.52,6.8,45.0,48,Very High,Medium,0
+GLB-3328,Europe,ES,15907.53,4.1,30.7,8,Low,Medium,1
+GLB-3329,Americas,CA,10802.1,9.7,100.5,6,Medium,Medium,1
+GLB-3330,Europe,DE,27047.63,13.3,63.6,29,Medium,Medium,1
+GLB-3331,Europe,DE,22054.4,15.9,22.9,4,High,High,0
+GLB-3332,Africa,DZ,14638.49,8.3,64.9,44,Very High,High,1
+GLB-3333,Africa,DZ,25929.77,7.5,45.2,8,High,Medium,1
+GLB-3334,Europe,FR,9694.8,5.2,79.6,8,Medium,Low,1
+GLB-3335,Europe,DE,21613.2,5.9,18.5,10,High,Medium,1
+GLB-3336,Americas,US,48175.77,10.7,7.6,21,Low,Low,1
+GLB-3337,Africa,DZ,8214.87,3.7,95.0,31,Very High,Medium,0
+GLB-3338,Europe,FR,12509.22,5.9,100.8,31,Medium,Medium,1
+GLB-3339,Europe,GB,11089.02,7.7,125.3,19,Very High,Low,0
+GLB-3340,Africa,MA,6500.01,3.9,81.5,38,Medium,Medium,1
+GLB-3341,Africa,EG,28075.53,8.0,1.1,4,High,High,1
+GLB-3342,Africa,TN,20341.22,5.5,86.5,28,High,Medium,1
+GLB-3343,Africa,MA,10779.47,5.8,41.4,54,High,Medium,1
+GLB-3344,Africa,MA,33904.17,6.2,47.8,42,High,Medium,0
+GLB-3345,Africa,EG,14899.27,6.8,225.7,9,Very High,Medium,0
+GLB-3346,Europe,DE,24914.8,6.2,36.3,7,Medium,High,1
+GLB-3347,Europe,IT,15524.0,8.9,7.4,45,Low,Medium,1
+GLB-3348,Americas,US,29010.59,5.3,38.9,43,Very High,High,0
+GLB-3349,Europe,IT,49189.79,4.2,65.1,11,Low,High,1
+GLB-3350,Africa,DZ,8780.76,2.4,29.8,36,Low,Medium,0
+GLB-3351,Europe,GB,24264.01,5.2,16.8,46,Medium,High,1
+GLB-3352,Africa,TN,17790.16,2.9,67.6,45,High,Medium,1
+GLB-3353,Americas,CA,15207.13,5.5,125.0,13,Low,High,1
+GLB-3354,Americas,CA,20207.67,19.2,139.9,17,Medium,Medium,1
+GLB-3355,Europe,ES,15194.85,11.1,5.2,45,High,Medium,1
+GLB-3356,Europe,DE,53042.85,10.9,60.1,22,Medium,Low,0
+GLB-3357,Americas,CA,19617.52,9.7,10.0,23,Medium,Medium,1
+GLB-3358,Africa,TN,18797.9,1.8,101.3,11,Medium,Medium,0
+GLB-3359,Americas,US,76547.25,4.0,33.9,45,Low,Medium,0
+GLB-3360,Americas,CA,37266.91,14.6,185.5,24,Medium,Low,1
+GLB-3361,Africa,EG,14924.48,6.3,134.5,35,Medium,Low,0
+GLB-3362,Africa,DZ,17768.44,10.2,60.9,20,Very High,Low,0
+GLB-3363,Europe,GB,25917.39,4.5,87.9,18,High,Low,1
+GLB-3364,Europe,FR,18716.73,4.5,70.5,13,High,Medium,1
+GLB-3365,Africa,DZ,14694.74,9.3,47.2,12,High,High,1
+GLB-3366,Americas,CA,20448.87,13.1,2.5,53,Medium,Medium,0
+GLB-3367,Africa,MA,12451.34,10.8,,10,Low,High,0
+GLB-3368,Europe,ES,69376.59,17.8,31.1,7,Medium,Low,1
+GLB-3369,Africa,TN,57564.51,8.0,37.8,24,Medium,High,1
+GLB-3370,Europe,ES,12713.51,6.2,124.1,16,Low,Medium,0
+GLB-3371,Africa,EG,43307.33,8.6,57.0,15,Medium,High,1
+GLB-3372,Africa,MA,17766.4,12.7,43.8,45,Low,High,1
+GLB-3373,Africa,DZ,9997.21,9.9,78.2,28,Very High,Medium,0
+GLB-3374,Americas,CA,20801.98,7.9,11.9,49,Medium,Medium,1
+GLB-3375,Europe,ES,40561.25,10.9,63.6,32,Medium,High,1
+GLB-3376,Americas,US,59706.55,7.9,3.6,11,High,High,1
+GLB-3377,Americas,CA,20969.14,5.9,140.7,36,High,Low,0
+GLB-3378,Americas,CA,21639.36,5.3,16.8,15,Low,High,1
+GLB-3379,Americas,CA,42137.54,3.0,33.7,45,Very High,Medium,0
+GLB-3380,Americas,CA,51173.27,7.7,126.1,23,High,Low,0
+GLB-3381,Europe,DE,6859.12,13.5,97.6,19,Medium,High,0
+GLB-3382,Africa,TN,55483.87,4.2,21.3,29,High,Medium,1
+GLB-3383,Africa,EG,10224.96,10.0,,39,High,Low,0
+GLB-3384,Europe,GB,51452.38,4.8,124.4,7,High,High,0
+GLB-3385,Africa,MA,72210.4,13.4,21.8,20,Low,Medium,1
+GLB-3386,Americas,CA,24796.8,8.8,40.5,20,Medium,Medium,1
+GLB-3387,Europe,GB,13704.15,4.5,55.5,24,High,Medium,1
+GLB-3388,Americas,US,18655.81,7.0,46.5,37,Medium,Medium,1
+GLB-3389,Americas,US,55750.3,14.6,90.8,13,Medium,Low,0
+GLB-3390,Europe,DE,12893.79,4.1,143.9,20,Very High,Low,0
+GLB-3391,Africa,EG,6683.37,1.9,163.1,13,High,Medium,0
+GLB-3392,Americas,US,33703.03,13.5,74.0,14,High,Low,0
+GLB-3393,Europe,ES,23507.59,3.6,61.2,33,Medium,Medium,1
+GLB-3394,Africa,DZ,14704.31,3.7,16.8,53,High,Medium,0
+GLB-3395,Africa,DZ,46735.98,4.9,125.9,40,High,High,1
+GLB-3396,Americas,US,44278.96,4.5,49.2,38,High,High,1
+GLB-3397,Africa,DZ,25006.33,15.7,11.9,40,High,Medium,1
+GLB-3398,Africa,MA,20549.17,9.9,111.5,10,High,Medium,1
+GLB-3399,Africa,DZ,13625.77,4.6,145.8,11,Very High,High,0
+GLB-3400,Africa,TN,20769.8,3.7,10.1,26,Low,High,0
+GLB-3401,Americas,CA,4519.1,2.3,90.9,31,Medium,Medium,1
+GLB-3402,Africa,TN,7944.14,6.3,10.2,38,High,High,0
+GLB-3403,Europe,IT,13537.76,9.2,186.8,24,High,Medium,1
+GLB-3404,Africa,MA,30950.55,5.5,60.6,19,Medium,High,1
+GLB-3405,Europe,ES,4847.62,5.0,68.8,49,Very High,Medium,1
+GLB-3406,Europe,DE,17871.13,14.5,4.2,22,Medium,Medium,1
+GLB-3407,Americas,US,42188.36,12.2,19.0,17,High,Low,1
+GLB-3408,Europe,DE,22965.33,8.8,235.1,25,High,Medium,0
+GLB-3409,Americas,US,12617.06,7.1,16.5,45,Medium,Low,1
+GLB-3410,Europe,DE,57138.79,6.5,49.8,33,Medium,High,1
+GLB-3411,Europe,GB,48323.55,7.5,144.1,18,Medium,High,1
+GLB-3412,Europe,IT,54272.31,9.4,9.6,18,High,Medium,1
+GLB-3413,Americas,CA,21711.98,2.4,0.7,31,Very High,Medium,1
+GLB-3414,Americas,CA,15830.41,18.5,40.4,51,Medium,High,1
+GLB-3415,Americas,US,9124.42,5.7,65.5,8,High,Medium,0
+GLB-3416,Europe,ES,16726.01,5.3,49.3,23,Low,Low,0
+GLB-3417,Americas,CA,18923.69,15.9,297.3,47,High,Low,0
+GLB-3418,Africa,MA,23463.77,8.8,45.1,40,Medium,Medium,1
+GLB-3419,Europe,DE,53976.46,4.5,38.2,43,High,Low,1
+GLB-3420,Africa,TN,27242.06,15.1,30.4,9,Low,Medium,1
+GLB-3421,Europe,ES,25070.61,6.4,4.5,15,Low,Low,1
+GLB-3422,Africa,MA,11034.49,5.2,26.5,52,Very High,High,0
+GLB-3423,Africa,TN,11938.33,3.5,53.5,24,High,Low,1
+GLB-3424,Europe,GB,21443.38,12.9,14.0,18,Low,Low,0
+GLB-3425,Europe,IT,32811.56,12.2,15.4,8,Low,Medium,1
+GLB-3426,Americas,CA,32577.16,6.4,77.9,25,Low,Low,0
+GLB-3427,Africa,DZ,18521.5,14.0,392.0,17,Low,Medium,1
+GLB-3428,Africa,MA,18486.82,3.6,46.2,17,Low,High,1
+GLB-3429,Americas,CA,4833.27,3.5,57.4,8,Very High,High,0
+GLB-3430,Europe,DE,110144.73,17.6,164.7,54,Medium,Medium,0
+GLB-3431,Americas,CA,21547.86,12.3,199.7,23,Medium,Medium,1
+GLB-3432,Africa,DZ,9566.03,16.5,60.1,42,Medium,Medium,1
+GLB-3433,Europe,ES,9897.56,3.4,57.2,37,Low,Medium,0
+GLB-3434,Americas,CA,23361.13,2.6,52.2,53,Medium,Low,0
+GLB-3435,Africa,TN,14965.02,12.1,539.2,54,Low,High,0
+GLB-3436,Africa,EG,25614.76,10.7,600.0,15,Medium,Low,0
+GLB-3437,Africa,TN,7958.66,1.5,73.0,23,Medium,Medium,0
+GLB-3438,Africa,TN,21201.5,15.9,44.9,27,High,Medium,1
+GLB-3439,Americas,CA,59759.83,8.9,11.0,13,Very High,Medium,1
+GLB-3440,Europe,GB,14859.74,6.5,16.4,11,Medium,Medium,0
+GLB-3441,Europe,IT,11189.15,11.7,60.9,49,Medium,High,1
+GLB-3442,Europe,FR,10651.92,9.2,54.4,11,Medium,High,1
+GLB-3443,Africa,DZ,12796.99,17.8,34.8,39,High,High,1
+GLB-3444,Europe,DE,18540.03,7.8,207.9,45,Medium,High,1
+GLB-3445,Americas,US,56097.17,4.1,311.3,24,Medium,High,1
+GLB-3446,Europe,DE,50817.15,2.6,286.7,24,High,Low,1
+GLB-3447,Africa,MA,7311.26,15.3,133.8,27,Medium,Low,1
+GLB-3448,Europe,GB,19712.32,7.6,0.8,33,High,Low,1
+GLB-3449,Africa,DZ,9558.86,8.3,25.9,23,Low,Medium,1
+GLB-3450,Americas,US,19710.67,3.1,2.0,37,Very High,Low,0
+GLB-3451,Africa,TN,12697.84,15.1,148.0,8,Medium,High,1
+GLB-3452,Europe,IT,35993.77,3.9,87.5,51,Low,Low,1
+GLB-3453,Africa,MA,20824.12,8.7,109.2,25,Low,Low,0
+GLB-3454,Americas,CA,58525.98,0.9,6.3,17,High,High,1
+GLB-3455,Africa,EG,27342.53,3.0,7.2,26,Medium,Medium,0
+GLB-3456,Europe,GB,77632.97,7.3,7.0,30,High,Medium,0
+GLB-3457,Africa,MA,25574.15,8.5,2.9,50,Medium,Low,0
+GLB-3458,Americas,CA,12339.3,9.7,110.2,16,Medium,High,0
+GLB-3459,Africa,EG,74602.17,1.9,153.1,23,High,High,0
+GLB-3460,Europe,DE,20388.43,2.2,183.7,49,Medium,Medium,0
+GLB-3461,Americas,US,5521.1,7.6,83.3,30,High,Medium,1
+GLB-3462,Africa,MA,32640.23,2.0,42.6,45,Medium,Medium,1
+GLB-3463,Africa,DZ,55966.5,10.2,54.3,36,Low,Medium,1
+GLB-3464,Europe,IT,12892.94,4.5,,6,Medium,Medium,0
+GLB-3465,Africa,EG,19699.03,14.0,25.6,11,Very High,Medium,1
+GLB-3466,Africa,MA,38407.38,7.2,2.2,11,Medium,Medium,0
+GLB-3467,Americas,CA,24316.54,13.1,154.1,45,High,High,1
+GLB-3468,Europe,GB,23868.6,10.2,38.8,4,High,High,1
+GLB-3469,Europe,DE,7115.63,9.5,19.0,6,Medium,High,1
+GLB-3470,Europe,DE,10022.54,5.3,42.7,33,Medium,Medium,1
+GLB-3471,Europe,FR,8366.96,7.8,7.4,23,High,High,1
+GLB-3472,Europe,GB,45594.0,11.8,11.2,11,Medium,High,1
+GLB-3473,Africa,TN,28654.57,5.8,55.0,46,Low,High,1
+GLB-3474,Europe,DE,21639.39,15.5,2.6,8,Medium,Low,1
+GLB-3475,Americas,CA,50193.74,9.5,150.7,20,Medium,Medium,0
+GLB-3476,Europe,GB,80602.46,8.2,51.8,16,Low,Low,1
+GLB-3477,Europe,FR,27298.17,9.7,1.2,10,High,High,1
+GLB-3478,Americas,US,9661.58,3.7,15.6,4,Medium,Medium,0
+GLB-3479,Americas,US,20977.76,9.0,132.2,7,Low,Medium,1
+GLB-3480,Europe,ES,4668.83,13.2,15.7,48,High,Medium,1
+GLB-3481,Africa,EG,14266.95,11.8,28.3,47,High,High,1
+GLB-3482,Europe,IT,21988.24,8.5,82.5,6,Medium,Medium,1
+GLB-3483,Americas,CA,6853.03,8.9,135.3,32,High,Medium,1
+GLB-3484,Americas,CA,27523.22,5.1,407.0,15,High,High,0
+GLB-3485,Africa,MA,42868.59,2.8,146.5,33,Medium,Low,0
+GLB-3486,Europe,GB,14624.8,7.3,53.1,23,Medium,High,1
+GLB-3487,Americas,CA,15205.11,2.8,108.5,44,High,High,1
+GLB-3488,Europe,GB,44230.74,2.1,21.4,9,High,High,1
+GLB-3489,Europe,FR,34025.64,3.9,4.0,13,High,Medium,0
+GLB-3490,Americas,US,62484.97,3.8,83.2,46,Medium,High,1
+GLB-3491,Americas,US,56602.96,12.4,60.4,27,Medium,Medium,1
+GLB-3492,Americas,CA,8669.03,18.4,101.0,20,Medium,Low,0
+GLB-3493,Europe,DE,14794.09,10.0,35.2,49,Medium,Medium,1
+GLB-3494,Americas,US,10633.54,2.4,75.7,32,Very High,High,0
+GLB-3495,Africa,EG,19244.43,10.9,41.8,54,Very High,Medium,1
+GLB-3496,Europe,ES,7182.71,11.2,59.2,36,Very High,Low,0
+GLB-3497,Europe,FR,21394.66,5.0,93.8,32,Medium,Low,0
+GLB-3498,Europe,FR,19152.25,4.6,187.9,9,Medium,High,1
+GLB-3499,Europe,ES,39246.46,8.5,23.1,48,High,High,1
+GLB-3500,Americas,CA,73210.21,11.3,21.8,22,High,High,1
+GLB-3501,Americas,CA,82424.92,3.9,43.4,4,High,Medium,0
+GLB-3502,Americas,CA,4417.54,8.8,10.6,45,Medium,Medium,1
+GLB-3503,Americas,US,28501.53,12.4,167.7,15,High,High,1
+GLB-3504,Africa,MA,24139.33,12.5,63.5,46,Low,Medium,0
+GLB-3505,Europe,IT,8186.31,11.8,142.3,5,Medium,Medium,1
+GLB-3506,Europe,DE,75469.39,5.1,36.3,49,Medium,Low,0
+GLB-3507,Europe,FR,17469.9,8.0,92.5,22,High,Medium,0
+GLB-3508,Africa,MA,37844.51,15.0,1.8,31,Medium,Medium,1
+GLB-3509,Africa,DZ,53450.12,5.8,44.0,31,Low,Medium,1
+GLB-3510,Americas,CA,20608.1,9.6,158.9,32,Medium,Medium,1
+GLB-3511,Africa,DZ,83301.06,9.8,82.4,12,Low,High,1
+GLB-3512,Europe,IT,5217.16,7.3,214.3,16,Low,Medium,0
+GLB-3513,Europe,GB,59857.95,4.1,40.8,15,Low,Medium,1
+GLB-3514,Americas,CA,9114.93,7.4,31.7,50,Low,Medium,1
+GLB-3515,Africa,DZ,46894.91,10.4,143.3,45,High,High,1
+GLB-3516,Europe,ES,11623.21,10.5,142.2,39,Medium,High,1
+GLB-3517,Americas,CA,18722.5,12.2,79.8,35,Low,High,1
+GLB-3518,Africa,TN,44950.92,4.7,21.0,38,Low,High,1
+GLB-3519,Africa,EG,47638.77,4.4,8.4,30,Low,Medium,1
+GLB-3520,Americas,US,95423.6,3.5,256.6,13,Medium,Low,0
+GLB-3521,Europe,ES,80289.83,7.8,110.1,34,Low,Low,0
+GLB-3522,Americas,CA,12042.31,7.0,147.3,52,Medium,High,0
+GLB-3523,Americas,CA,19729.83,8.3,105.1,23,Low,High,1
+GLB-3524,Europe,ES,46257.06,2.0,113.2,36,High,High,0
+GLB-3525,Africa,DZ,28216.31,1.6,35.7,9,Very High,Medium,1
+GLB-3526,Africa,DZ,14867.15,9.9,3.5,19,High,High,1
+GLB-3527,Europe,ES,28733.01,6.2,71.3,40,Very High,Medium,1
+GLB-3528,Africa,MA,44137.44,2.0,19.4,5,Medium,High,1
+GLB-3529,Americas,CA,48683.09,3.0,61.8,20,Medium,Medium,1
+GLB-3530,Europe,ES,76682.41,8.9,48.2,10,Medium,High,0
+GLB-3531,Europe,ES,13652.52,8.3,120.8,45,Very High,Low,0
+GLB-3532,Africa,TN,24046.96,11.9,89.8,23,Medium,Low,0
+GLB-3533,Europe,ES,35373.15,3.1,45.4,25,Medium,Medium,0
+GLB-3534,Europe,ES,8877.46,3.3,176.8,15,High,High,0
+GLB-3535,Africa,DZ,15571.72,3.3,80.6,5,Low,Medium,1
+GLB-3536,Americas,CA,18651.43,13.8,1.9,35,Medium,High,1
+GLB-3537,Europe,FR,10080.13,9.7,5.8,6,Medium,Medium,1
+GLB-3538,Europe,ES,8530.06,6.1,51.1,37,High,Low,1
+GLB-3539,Europe,DE,63168.19,16.2,47.2,33,High,Medium,1
+GLB-3540,Americas,US,7938.86,7.3,38.1,50,Low,Medium,1
+GLB-3541,Americas,US,53878.86,7.4,123.0,21,Medium,High,1
+GLB-3542,Europe,FR,40230.34,18.0,53.4,11,Low,Medium,0
+GLB-3543,Africa,TN,13199.85,8.9,11.3,18,Low,Medium,0
+GLB-3544,Africa,DZ,43583.87,1.5,105.4,12,High,Medium,0
+GLB-3545,Americas,US,14524.31,6.1,44.9,45,High,High,0
+GLB-3546,Europe,IT,18649.62,11.1,77.4,37,Medium,High,1
+GLB-3547,Europe,IT,16186.26,2.3,72.0,25,Medium,High,1
+GLB-3548,Americas,US,14862.69,7.4,27.4,49,Very High,Low,0
+GLB-3549,Africa,MA,52406.73,4.3,40.1,6,Medium,High,1
+GLB-3550,Africa,TN,27854.0,5.4,166.7,37,Medium,Medium,0
+GLB-3551,Americas,CA,38473.84,13.6,71.9,9,Low,High,1
+GLB-3552,Africa,DZ,30706.52,10.4,41.6,9,High,Medium,1
+GLB-3553,Africa,EG,252759.92,14.1,,45,Medium,Low,1
+GLB-3554,Europe,FR,11187.85,8.0,7.3,32,Medium,Low,0
+GLB-3555,Europe,ES,37438.52,9.4,,22,Low,Low,0
+GLB-3556,Africa,TN,83614.53,2.2,1.0,51,Very High,Medium,0
+GLB-3557,Africa,TN,15203.95,6.2,182.8,4,Very High,Medium,0
+GLB-3558,Africa,TN,24775.49,12.0,51.7,40,High,High,1
+GLB-3559,Europe,FR,87160.87,5.9,2.8,16,Low,Medium,1
+GLB-3560,Europe,FR,121593.55,21.3,7.7,38,High,Medium,1
+GLB-3561,Americas,US,80204.51,3.7,312.8,50,High,High,0
+GLB-3562,Americas,US,144046.73,7.1,45.6,40,Medium,Low,0
+GLB-3563,Europe,IT,36462.57,5.8,68.5,33,Low,Medium,1
+GLB-3564,Europe,IT,30006.69,10.0,16.3,8,High,Low,0
+GLB-3565,Europe,FR,65408.44,8.5,14.3,5,Medium,Low,1
+GLB-3566,Africa,DZ,97131.49,3.8,296.4,21,Low,Medium,1
+GLB-3567,Europe,FR,15664.33,4.1,3.8,48,Medium,Low,1
+GLB-3568,Africa,EG,129087.51,11.0,97.7,53,Medium,High,1
+GLB-3569,Europe,GB,33064.27,15.2,146.7,27,Medium,Medium,1
+GLB-3570,Europe,IT,13020.31,4.4,49.5,30,Low,Low,1
+GLB-3571,Europe,ES,90306.05,11.0,40.1,15,High,Medium,0
+GLB-3572,Africa,EG,23111.66,6.4,49.3,24,Low,Medium,1
+GLB-3573,Africa,MA,14144.11,4.4,67.6,49,High,Medium,1
+GLB-3574,Americas,US,50134.3,1.4,52.9,8,Medium,Medium,1
+GLB-3575,Europe,ES,18227.12,6.5,247.1,52,Low,Low,0
+GLB-3576,Africa,DZ,12753.47,11.2,42.0,35,High,High,1
+GLB-3577,Africa,EG,76504.63,4.1,105.6,8,Low,High,1
+GLB-3578,Americas,CA,9669.62,2.7,11.1,51,Very High,High,0
+GLB-3579,Europe,FR,25967.75,11.8,,29,High,High,1
+GLB-3580,Europe,FR,63063.36,5.7,86.2,30,High,High,0
+GLB-3581,Americas,US,36230.47,9.1,74.0,31,Medium,High,1
+GLB-3582,Americas,US,11165.12,6.9,33.7,24,Low,High,1
+GLB-3583,Americas,CA,17339.89,7.5,14.3,38,High,Medium,0
+GLB-3584,Europe,ES,15459.46,8.2,101.0,27,Medium,High,1
+GLB-3585,Europe,FR,48482.3,8.2,156.5,11,Low,Medium,0
+GLB-3586,Europe,GB,10205.34,7.6,7.9,33,High,High,1
+GLB-3587,Europe,FR,146280.06,5.3,14.2,33,Very High,Medium,1
+GLB-3588,Europe,DE,20145.66,15.5,31.2,49,Low,Medium,1
+GLB-3589,Europe,FR,23187.08,16.8,103.9,33,Medium,Medium,1
+GLB-3590,Europe,DE,9289.57,1.7,313.9,19,Medium,Medium,0
+GLB-3591,Africa,MA,30911.32,4.5,123.4,26,Very High,Medium,0
+GLB-3592,Africa,MA,17907.77,5.1,107.1,36,High,High,0
+GLB-3593,Americas,US,15936.11,3.9,1.6,41,Medium,High,1
+GLB-3594,Africa,MA,6989.37,5.8,11.1,17,High,Medium,0
+GLB-3595,Africa,EG,74635.26,5.3,277.2,40,Medium,Medium,0
+GLB-3596,Americas,US,26300.55,7.3,62.7,24,High,Low,0
+GLB-3597,Europe,GB,9980.65,5.2,376.6,9,Low,High,0
+GLB-3598,Americas,US,15071.83,5.9,48.2,17,Medium,Medium,1
+GLB-3599,Africa,TN,44895.0,9.8,17.2,21,Medium,Medium,1
+GLB-3600,Europe,DE,23246.85,11.4,9.6,28,Low,Medium,1
+GLB-3601,Americas,CA,34278.69,17.2,110.6,28,Medium,High,1
+GLB-3602,Africa,MA,10464.54,13.5,17.8,43,High,Medium,0
+GLB-3603,Europe,ES,53035.67,2.6,2.4,48,High,Medium,1
+GLB-3604,Europe,ES,7372.0,5.8,62.7,42,Medium,High,0
+GLB-3605,Americas,CA,22229.26,14.1,350.8,21,Low,Medium,1
+GLB-3606,Europe,DE,5925.93,15.9,67.1,47,High,High,1
+GLB-3607,Americas,US,33047.17,6.3,154.0,16,High,Medium,0
+GLB-3608,Americas,US,34584.25,3.0,187.2,5,Medium,Low,0
+GLB-3609,Americas,CA,23733.8,14.0,27.1,15,Medium,Medium,1
+GLB-3610,Africa,TN,35936.98,5.2,39.8,28,Medium,Medium,1
+GLB-3611,Europe,FR,46982.76,4.3,94.2,54,Medium,Medium,1
+GLB-3612,Europe,GB,10697.62,4.5,32.9,38,Medium,Low,0
+GLB-3613,Europe,FR,17386.61,2.4,35.0,25,Medium,Medium,0
+GLB-3614,Americas,CA,11343.39,8.8,29.5,16,Medium,Medium,1
+GLB-3615,Americas,US,56667.29,20.1,58.4,17,Very High,Medium,1
+GLB-3616,Americas,CA,5160.61,23.0,38.8,28,Medium,Medium,1
+GLB-3617,Europe,DE,9821.48,18.8,47.0,12,Medium,High,1
+GLB-3618,Africa,MA,13587.7,6.9,234.7,49,Medium,High,1
+GLB-3619,Europe,IT,17011.7,2.9,44.9,23,Medium,High,0
+GLB-3620,Europe,FR,69405.71,10.7,111.2,43,High,High,1
+GLB-3621,Africa,EG,10807.0,2.9,113.2,7,Very High,Low,0
+GLB-3622,Europe,IT,19692.81,9.3,24.5,15,Very High,Medium,0
+GLB-3623,Americas,US,24712.68,25.0,110.4,50,Low,Medium,1
+GLB-3624,Americas,US,39855.72,15.1,1.2,40,Low,Medium,1
+GLB-3625,Africa,EG,22623.69,3.5,247.9,47,Very High,Medium,0
+GLB-3626,Europe,ES,28872.94,22.2,20.7,18,Medium,High,1
+GLB-3627,Americas,CA,24801.82,8.0,50.2,52,Very High,Low,0
+GLB-3628,Europe,GB,29564.44,9.1,161.4,36,Medium,High,1
+GLB-3629,Americas,CA,27647.3,8.8,156.3,47,Medium,Medium,0
+GLB-3630,Europe,DE,6953.19,8.5,155.4,15,Low,Medium,1
+GLB-3631,Europe,GB,28468.85,4.6,81.7,54,Medium,High,1
+GLB-3632,Americas,CA,21573.78,9.7,29.6,15,High,Medium,0
+GLB-3633,Europe,ES,20056.61,8.4,44.3,8,High,High,1
+GLB-3634,Africa,TN,35668.97,3.9,51.7,35,Low,High,0
+GLB-3635,Africa,EG,50132.4,6.2,116.5,28,Very High,High,0
+GLB-3636,Europe,GB,68724.73,3.1,9.6,53,Medium,Medium,0
+GLB-3637,Africa,EG,28682.33,2.8,119.5,31,High,Low,0
+GLB-3638,Africa,MA,23482.25,9.8,84.7,29,Low,High,1
+GLB-3639,Africa,EG,29653.75,5.3,42.1,49,Very High,High,1
+GLB-3640,Europe,IT,8431.52,11.4,24.6,50,Medium,High,1
+GLB-3641,Europe,GB,18652.42,3.2,139.4,36,Medium,High,1
+GLB-3642,Americas,US,10417.6,11.6,16.9,37,High,High,1
+GLB-3643,Europe,DE,116946.22,4.4,147.0,51,High,Medium,0
+GLB-3644,Americas,CA,49609.4,8.9,45.0,34,High,Medium,0
+GLB-3645,Europe,ES,31748.4,13.4,2.9,11,Medium,Medium,1
+GLB-3646,Americas,CA,68987.16,11.1,5.9,21,Low,Medium,1
+GLB-3647,Europe,IT,64382.03,4.8,4.0,48,High,Medium,1
+GLB-3648,Americas,US,31908.29,3.6,4.1,14,High,High,1
+GLB-3649,Africa,EG,54615.56,6.9,200.0,41,High,Medium,1
+GLB-3650,Americas,CA,33658.75,9.8,30.3,53,Medium,Low,1
+GLB-3651,Europe,ES,62623.77,5.5,30.9,34,Medium,Low,0
+GLB-3652,Americas,US,19937.59,8.4,139.3,28,Low,High,1
+GLB-3653,Africa,DZ,27550.62,8.6,12.6,32,Very High,Medium,0
+GLB-3654,Europe,IT,33747.94,6.5,96.7,38,High,High,1
+GLB-3655,Americas,CA,47104.57,7.3,23.1,30,Very High,Low,0
+GLB-3656,Africa,MA,14587.12,8.1,46.7,54,Low,Medium,1
+GLB-3657,Americas,US,31784.28,3.0,163.2,31,High,High,1
+GLB-3658,Europe,ES,14275.0,9.3,10.5,7,Medium,Medium,1
+GLB-3659,Europe,FR,25887.47,4.3,14.3,37,Medium,Medium,0
+GLB-3660,Europe,ES,6161.18,9.2,169.8,41,Medium,High,1
+GLB-3661,Africa,TN,4567.28,4.2,41.0,19,Low,High,1
+GLB-3662,Africa,MA,16935.71,4.1,38.9,6,Medium,High,1
+GLB-3663,Africa,EG,24811.2,3.9,36.9,4,Very High,High,0
+GLB-3664,Americas,CA,10605.94,8.8,83.1,38,Low,Low,1
+GLB-3665,Africa,TN,128154.35,8.2,15.7,42,Low,Medium,1
+GLB-3666,Africa,DZ,10800.57,1.1,109.7,54,Medium,Medium,1
+GLB-3667,Europe,GB,10746.38,6.0,22.6,46,High,Low,0
+GLB-3668,Americas,US,22380.98,10.1,138.9,7,Medium,Medium,0
+GLB-3669,Europe,ES,15572.04,4.9,20.9,48,High,Medium,1
+GLB-3670,Americas,US,30325.07,9.7,126.9,51,High,Low,0
+GLB-3671,Americas,US,10893.88,5.0,88.0,18,Medium,Medium,0
+GLB-3672,Americas,US,42443.26,6.6,41.8,41,Medium,Medium,1
+GLB-3673,Europe,GB,8270.55,7.8,275.0,37,Low,Medium,1
+GLB-3674,Americas,CA,13465.6,11.6,33.3,42,Low,Medium,1
+GLB-3675,Africa,DZ,18646.62,6.2,271.2,16,Medium,Medium,0
+GLB-3676,Africa,DZ,10578.54,3.2,6.6,49,Low,High,1
+GLB-3677,Europe,ES,31668.3,17.7,18.8,39,Very High,High,1
+GLB-3678,Americas,CA,23453.47,5.8,72.5,25,Medium,High,1
+GLB-3679,Americas,CA,38578.87,6.0,3.3,5,Medium,Medium,1
+GLB-3680,Africa,DZ,10097.41,6.8,52.4,11,Very High,Low,0
+GLB-3681,Europe,GB,18163.42,10.2,22.3,32,Medium,Low,0
+GLB-3682,Europe,ES,20830.33,1.3,59.1,5,Medium,High,1
+GLB-3683,Americas,CA,42136.28,6.3,58.4,6,Very High,High,0
+GLB-3684,Europe,IT,25064.56,5.3,242.3,25,Medium,Medium,0
+GLB-3685,Africa,EG,34287.29,4.5,85.9,29,High,High,1
+GLB-3686,Africa,TN,36325.49,9.0,18.9,25,High,Low,0
+GLB-3687,Europe,ES,60169.77,4.6,43.7,50,Medium,Medium,1
+GLB-3688,Africa,EG,27966.76,6.3,99.5,29,High,High,1
+GLB-3689,Africa,TN,6273.73,4.2,66.0,30,Low,Medium,0
+GLB-3690,Africa,TN,16486.97,12.0,57.3,46,High,Medium,1
+GLB-3691,Europe,DE,84361.75,5.3,107.8,39,Low,High,0
+GLB-3692,Europe,DE,18233.13,5.2,75.5,30,Medium,Medium,0
+GLB-3693,Africa,EG,39782.23,2.7,37.4,37,Medium,Medium,1
+GLB-3694,Africa,MA,99611.86,3.3,73.3,44,High,Low,0
+GLB-3695,Africa,DZ,20160.14,18.7,22.3,39,Low,High,1
+GLB-3696,Europe,ES,22024.75,7.1,31.8,41,High,High,1
+GLB-3697,Americas,CA,16569.12,14.9,,6,Very High,Low,1
+GLB-3698,Europe,FR,61501.27,8.6,209.4,49,Very High,High,0
+GLB-3699,Europe,GB,26470.75,9.2,45.5,42,Medium,High,1
+GLB-3700,Africa,EG,13005.2,11.0,2.0,52,High,High,1
+GLB-3701,Americas,US,17028.67,2.3,2.3,49,Medium,Medium,1
+GLB-3702,Europe,FR,14522.8,10.8,361.6,49,Medium,Medium,1
+GLB-3703,Europe,DE,8776.27,3.2,93.6,17,Low,High,1
+GLB-3704,Africa,DZ,41782.64,3.4,168.5,42,High,Low,0
+GLB-3705,Africa,TN,56232.46,5.0,153.0,27,Medium,High,0
+GLB-3706,Americas,US,92730.17,8.4,127.3,6,Medium,High,1
+GLB-3707,Europe,IT,17605.76,8.8,56.9,47,High,High,1
+GLB-3708,Africa,MA,53126.25,6.2,121.7,53,Medium,Low,0
+GLB-3709,Americas,CA,158190.84,11.9,12.9,40,Very High,High,1
+GLB-3710,Americas,US,5260.93,9.8,166.8,41,High,High,1
+GLB-3711,Europe,FR,11364.4,12.0,57.1,35,Medium,High,0
+GLB-3712,Europe,ES,12258.37,8.8,11.9,23,Medium,Medium,1
+GLB-3713,Europe,DE,113156.87,10.3,72.6,27,Low,Medium,0
+GLB-3714,Europe,GB,35970.47,8.7,83.5,14,Medium,High,1
+GLB-3715,Europe,DE,25291.74,7.6,,37,Low,High,0
+GLB-3716,Americas,CA,21158.51,1.1,64.4,22,Very High,High,0
+GLB-3717,Europe,IT,16377.46,6.1,77.7,22,Medium,High,1
+GLB-3718,Americas,US,10921.35,5.9,210.7,16,Medium,High,0
+GLB-3719,Europe,GB,19525.53,14.5,81.4,45,Low,High,1
+GLB-3720,Europe,FR,9353.93,11.7,420.3,13,Very High,Medium,1
+GLB-3721,Europe,FR,39914.63,6.6,86.4,37,High,High,1
+GLB-3722,Europe,GB,28416.45,4.2,12.1,9,Medium,Low,0
+GLB-3723,Africa,TN,31666.93,3.0,11.4,46,Medium,Low,0
+GLB-3724,Americas,US,104421.04,2.9,0.3,20,Medium,Medium,1
+GLB-3725,Americas,CA,61290.17,5.0,42.3,23,High,High,1
+GLB-3726,Africa,EG,44202.61,2.2,2.2,53,High,Low,0
+GLB-3727,Americas,CA,41825.79,7.0,80.6,20,Medium,High,1
+GLB-3728,Africa,DZ,22118.86,6.7,158.8,12,Medium,Medium,0
+GLB-3729,Europe,IT,62547.06,2.6,124.6,14,Medium,Low,0
+GLB-3730,Europe,DE,33209.11,12.6,77.7,17,High,Low,0
+GLB-3731,Americas,CA,20150.75,6.6,17.2,31,Medium,Medium,1
+GLB-3732,Europe,GB,24820.61,12.3,3.0,24,Medium,High,1
+GLB-3733,Europe,DE,33641.66,8.0,264.0,14,High,Medium,1
+GLB-3734,Europe,IT,16158.98,12.6,55.6,26,Medium,Medium,1
+GLB-3735,Europe,GB,50544.06,12.7,110.2,43,High,Medium,1
+GLB-3736,Africa,DZ,195109.25,8.6,26.6,12,Very High,Low,0
+GLB-3737,Europe,DE,10876.34,0.8,230.0,6,High,High,0
+GLB-3738,Europe,IT,15814.74,8.8,42.1,15,High,High,0
+GLB-3739,Europe,ES,21201.82,3.4,27.8,49,Medium,Low,1
+GLB-3740,Americas,CA,28150.46,7.6,32.7,54,Medium,Medium,1
+GLB-3741,Europe,IT,14632.58,12.4,28.2,5,Medium,High,1
+GLB-3742,Europe,IT,58863.49,4.4,32.9,37,Medium,Low,0
+GLB-3743,Americas,US,22466.23,11.9,1.2,14,High,Low,0
+GLB-3744,Americas,US,55624.94,10.3,54.0,17,Medium,Medium,1
+GLB-3745,Africa,TN,46228.3,15.8,3.4,4,High,Medium,1
+GLB-3746,Europe,FR,19211.48,5.0,56.8,5,Medium,Medium,1
+GLB-3747,Africa,MA,37519.99,4.4,5.1,46,Low,Low,0
+GLB-3748,Europe,FR,149805.61,8.9,89.4,29,Medium,Medium,1
+GLB-3749,Africa,DZ,19169.65,2.8,49.1,43,Medium,High,1
+GLB-3750,Europe,GB,14481.9,23.2,,18,High,Medium,1
+GLB-3751,Europe,ES,130135.68,4.4,50.2,20,Medium,Medium,1
+GLB-3752,Europe,DE,21853.36,10.5,75.7,38,High,Medium,0
+GLB-3753,Americas,CA,12211.74,3.2,274.5,39,Medium,Medium,0
+GLB-3754,Americas,US,5493.16,10.3,19.8,16,High,Medium,1
+GLB-3755,Europe,FR,39295.25,3.4,102.5,33,Medium,Medium,0
+GLB-3756,Americas,US,29901.09,1.5,4.7,7,Medium,High,1
+GLB-3757,Americas,CA,6547.06,5.2,128.5,48,Medium,High,1
+GLB-3758,Americas,CA,28986.21,10.1,1.2,53,Medium,Medium,1
+GLB-3759,Europe,IT,6177.61,7.4,65.2,35,Low,Low,0
+GLB-3760,Europe,GB,39617.39,12.1,10.2,48,Medium,Medium,1
+GLB-3761,Africa,DZ,63364.88,13.1,6.1,32,High,High,0
+GLB-3762,Europe,IT,27175.56,11.6,54.9,19,High,Medium,1
+GLB-3763,Africa,DZ,73760.8,13.6,164.9,27,Medium,Medium,0
+GLB-3764,Americas,US,6871.17,7.8,27.1,31,Medium,High,1
+GLB-3765,Europe,GB,5158.67,3.0,34.7,17,Very High,Medium,0
+GLB-3766,Americas,US,51039.51,10.9,,45,Medium,High,0
+GLB-3767,Africa,EG,7688.95,4.4,80.0,28,Low,Low,0
+GLB-3768,Americas,US,21254.11,10.6,103.1,47,High,High,1
+GLB-3769,Africa,DZ,93355.61,12.8,105.9,54,Medium,Medium,1
+GLB-3770,Africa,MA,39692.93,6.0,4.3,23,Very High,High,1
+GLB-3771,Americas,US,20247.68,5.2,152.8,9,Low,Medium,0
+GLB-3772,Americas,CA,20800.22,12.1,24.7,41,Medium,Medium,1
+GLB-3773,Europe,IT,56739.96,2.2,146.6,51,Medium,Medium,0
+GLB-3774,Americas,US,12648.09,8.5,12.0,34,Low,High,1
+GLB-3775,Europe,ES,30570.78,7.4,68.1,48,Low,High,1
+GLB-3776,Americas,CA,26791.36,10.5,129.4,48,Medium,Medium,0
+GLB-3777,Europe,IT,29107.3,9.0,2.7,21,Very High,High,1
+GLB-3778,Africa,TN,20551.6,14.1,18.1,22,Low,Medium,1
+GLB-3779,Africa,MA,13287.83,8.5,214.7,25,Medium,Low,1
+GLB-3780,Europe,FR,7833.91,7.9,55.7,42,Medium,Low,0
+GLB-3781,Africa,MA,51850.52,12.4,12.1,27,Medium,High,1
+GLB-3782,Europe,GB,18965.03,2.5,69.2,45,Very High,Medium,1
+GLB-3783,Africa,EG,53653.77,9.5,91.6,15,High,High,1
+GLB-3784,Africa,MA,37461.63,8.4,33.3,40,High,Medium,0
+GLB-3785,Europe,DE,4610.3,6.2,4.4,53,Medium,High,1
+GLB-3786,Americas,US,37312.99,9.1,176.8,29,Very High,Medium,0
+GLB-3787,Americas,CA,19061.13,7.0,14.0,10,Very High,Low,0
+GLB-3788,Europe,IT,43536.58,3.9,280.5,23,Medium,High,0
+GLB-3789,Africa,TN,11062.19,11.2,88.3,36,Medium,High,0
+GLB-3790,Americas,US,45754.62,16.6,44.4,4,Medium,Medium,1
+GLB-3791,Europe,GB,96776.93,6.1,4.6,30,High,Medium,1
+GLB-3792,Europe,ES,5618.78,3.7,63.4,46,Low,Low,1
+GLB-3793,Europe,FR,20726.13,9.2,154.5,31,Medium,Medium,1
+GLB-3794,Europe,FR,27296.75,11.0,73.9,19,High,Low,1
+GLB-3795,Europe,GB,45272.64,8.6,42.5,41,Medium,Medium,1
+GLB-3796,Africa,MA,44449.97,6.2,1.6,26,Medium,Low,0
+GLB-3797,Africa,EG,14089.91,6.9,91.4,31,Medium,High,1
+GLB-3798,Europe,ES,27436.44,8.7,129.8,15,Low,Low,1
+GLB-3799,Europe,IT,46961.86,9.3,34.3,5,Medium,Medium,1
+GLB-3800,Europe,DE,13283.09,11.8,5.9,51,Low,High,1
+GLB-3801,Americas,CA,25607.34,7.0,195.9,41,High,Low,0
+GLB-3802,Americas,US,19822.85,6.1,111.5,5,Low,Low,0
+GLB-3803,Americas,CA,24290.31,6.3,15.7,42,Medium,High,1
+GLB-3804,Europe,FR,5544.89,3.7,113.4,4,Low,Low,0
+GLB-3805,Africa,EG,40222.42,9.4,31.0,35,High,High,1
+GLB-3806,Africa,EG,22133.14,3.2,76.8,12,High,Medium,0
+GLB-3807,Africa,TN,44053.16,4.2,43.1,17,Medium,Low,0
+GLB-3808,Africa,DZ,49287.12,14.9,57.3,26,High,Medium,0
+GLB-3809,Africa,TN,45136.22,8.0,19.1,46,Low,Medium,1
+GLB-3810,Europe,ES,46261.08,4.7,46.0,20,Medium,Medium,1
+GLB-3811,Americas,US,47132.05,3.5,24.2,6,Medium,Medium,1
+GLB-3812,Africa,TN,76997.02,12.2,42.7,12,High,High,1
+GLB-3813,Europe,DE,18203.67,4.4,167.0,47,Very High,Low,0
+GLB-3814,Europe,GB,6300.8,7.8,24.6,37,Medium,High,0
+GLB-3815,Americas,US,24157.94,2.9,198.4,54,Low,High,1
+GLB-3816,Africa,EG,26348.7,7.4,23.0,8,High,Medium,1
+GLB-3817,Europe,DE,44355.87,9.9,15.7,28,High,High,1
+GLB-3818,Africa,MA,30849.62,16.0,4.6,18,Very High,Medium,1
+GLB-3819,Africa,EG,19707.98,7.7,1.7,31,Medium,Medium,1
+GLB-3820,Africa,EG,54519.53,5.8,15.2,9,Medium,Low,0
+GLB-3821,Americas,CA,21751.78,7.4,,22,High,Low,0
+GLB-3822,Europe,FR,8922.63,9.6,32.5,27,Medium,Medium,1
+GLB-3823,Americas,CA,5170.18,15.7,2.5,28,Low,Medium,1
+GLB-3824,Africa,TN,15819.72,6.2,122.9,9,Medium,Medium,1
+GLB-3825,Europe,FR,125399.15,5.8,232.5,7,Very High,Medium,1
+GLB-3826,Americas,CA,23834.37,6.3,332.9,29,Medium,High,1
+GLB-3827,Africa,DZ,16625.54,7.9,2.8,51,High,Medium,1
+GLB-3828,Europe,IT,26483.19,11.4,233.7,46,High,Medium,1
+GLB-3829,Americas,CA,7187.55,11.2,124.0,44,High,High,0
+GLB-3830,Americas,US,83902.58,5.5,138.7,43,Very High,Medium,0
+GLB-3831,Americas,CA,10182.41,15.8,5.5,6,Very High,Low,1
+GLB-3832,Americas,US,11265.3,10.7,148.9,19,Low,Medium,1
+GLB-3833,Europe,ES,17057.56,5.2,123.8,15,High,High,1
+GLB-3834,Europe,GB,66793.54,5.7,183.4,12,High,Medium,0
+GLB-3835,Africa,TN,55066.82,3.5,175.0,44,Low,Medium,1
+GLB-3836,Africa,DZ,40635.75,2.9,18.1,49,Very High,Low,0
+GLB-3837,Europe,ES,36782.86,3.4,38.3,28,High,Medium,0
+GLB-3838,Africa,EG,5727.21,7.0,84.0,13,Low,High,0
+GLB-3839,Africa,EG,76464.36,4.9,88.4,17,High,High,1
+GLB-3840,Americas,CA,34424.08,4.0,54.4,48,Medium,Low,1
+GLB-3841,Africa,DZ,16740.62,8.7,10.8,53,Medium,High,1
+GLB-3842,Americas,US,11422.06,4.0,15.1,24,High,High,1
+GLB-3843,Africa,DZ,36462.15,11.7,27.2,9,Low,High,1
+GLB-3844,Americas,US,10177.6,9.1,64.8,11,High,Low,0
+GLB-3845,Europe,FR,18139.51,17.5,99.1,37,High,Medium,1
+GLB-3846,Americas,US,104304.36,14.8,15.4,19,Medium,Medium,1
+GLB-3847,Europe,DE,16825.24,7.5,3.3,13,Very High,Medium,0
+GLB-3848,Europe,FR,29195.6,16.0,1.7,31,Medium,High,1
+GLB-3849,Africa,EG,22908.43,11.1,31.6,27,High,Medium,0
+GLB-3850,Africa,MA,67613.28,3.8,5.7,27,Medium,Medium,1
+GLB-3851,Africa,MA,16317.74,0.6,1.0,11,Low,Medium,1
+GLB-3852,Africa,TN,52700.86,4.3,83.9,37,Medium,High,1
+GLB-3853,Europe,GB,58175.44,21.7,18.5,29,Very High,High,1
+GLB-3854,Africa,MA,39824.95,4.9,0.6,53,High,High,1
+GLB-3855,Americas,CA,20970.17,3.4,70.0,4,Medium,Medium,1
+GLB-3856,Africa,MA,48141.4,6.7,38.3,31,Low,Medium,1
+GLB-3857,Africa,EG,14274.91,10.9,125.0,53,High,Low,0
+GLB-3858,Africa,TN,4644.86,11.7,29.5,25,Medium,Low,0
+GLB-3859,Americas,CA,40790.05,1.8,81.2,16,Low,Low,1
+GLB-3860,Americas,US,12720.88,5.1,56.3,32,Very High,High,1
+GLB-3861,Africa,DZ,24530.11,8.9,108.5,38,High,Medium,1
+GLB-3862,Africa,TN,30849.66,7.7,36.4,41,High,High,1
+GLB-3863,Africa,MA,73038.51,16.9,,41,Medium,Medium,1
+GLB-3864,Europe,GB,9506.15,10.3,270.3,12,Low,Medium,1
+GLB-3865,Americas,US,62546.57,11.0,219.8,17,Very High,High,0
+GLB-3866,Europe,IT,32715.9,19.2,1.2,5,Medium,Low,1
+GLB-3867,Europe,DE,18865.49,8.4,94.9,45,Medium,Medium,1
+GLB-3868,Europe,DE,20140.69,2.5,240.8,21,Low,Medium,0
+GLB-3869,Americas,CA,26228.31,3.4,11.5,48,Very High,High,0
+GLB-3870,Europe,GB,52557.83,10.1,61.4,18,Medium,Medium,1
+GLB-3871,Europe,FR,34150.81,5.0,47.9,38,High,Medium,0
+GLB-3872,Europe,DE,12815.88,7.0,211.3,51,Low,Medium,1
+GLB-3873,Africa,EG,12705.0,10.9,4.0,16,High,High,1
+GLB-3874,Africa,MA,24551.61,6.9,7.1,13,High,High,1
+GLB-3875,Europe,ES,9019.36,8.4,55.5,48,Medium,Medium,0
+GLB-3876,Europe,DE,114580.0,15.1,104.7,52,Low,Medium,1
+GLB-3877,Europe,IT,94816.99,4.9,50.5,6,Medium,Medium,0
+GLB-3878,Europe,GB,22460.09,12.1,174.1,44,Medium,Low,1
+GLB-3879,Europe,FR,43588.06,12.5,70.7,9,Low,Low,1
+GLB-3880,Europe,DE,6428.95,8.7,78.5,50,Low,Medium,1
+GLB-3881,Europe,GB,200640.61,6.5,127.4,38,High,High,0
+GLB-3882,Africa,MA,10705.11,9.4,12.0,17,Medium,Medium,0
+GLB-3883,Africa,EG,9167.93,15.6,380.8,21,Very High,High,1
+GLB-3884,Americas,CA,222585.26,7.1,65.8,7,High,Low,0
+GLB-3885,Africa,DZ,20392.22,18.2,20.6,7,Medium,High,1
+GLB-3886,Africa,MA,49753.98,13.5,125.3,19,Medium,Medium,0
+GLB-3887,Americas,US,12631.35,7.0,36.0,38,Very High,Medium,0
+GLB-3888,Europe,IT,28086.49,10.4,44.4,36,Low,Low,0
+GLB-3889,Africa,DZ,46332.55,17.0,162.0,15,Medium,High,1
+GLB-3890,Europe,DE,39547.54,2.7,55.5,27,Medium,High,1
+GLB-3891,Europe,IT,29600.56,1.8,146.9,43,Low,Medium,0
+GLB-3892,Europe,ES,30311.01,14.3,24.1,16,Medium,Low,1
+GLB-3893,Africa,DZ,34275.09,7.2,20.8,40,Medium,High,1
+GLB-3894,Africa,TN,45423.92,18.8,8.3,39,Very High,Medium,0
+GLB-3895,Africa,DZ,87653.29,12.0,105.0,39,Low,Low,0
+GLB-3896,Americas,CA,19193.63,12.1,7.1,26,High,Medium,1
+GLB-3897,Africa,DZ,22890.15,14.1,52.0,43,Medium,Low,1
+GLB-3898,Africa,TN,16856.33,4.5,16.8,14,Very High,Medium,0
+GLB-3899,Americas,CA,22345.32,13.6,149.7,8,High,High,1
+GLB-3900,Americas,CA,23225.11,3.6,43.7,12,Very High,Low,0
+GLB-3901,Europe,IT,34792.79,1.4,164.0,23,Medium,Medium,1
+GLB-3902,Europe,DE,20872.49,3.3,52.6,44,Very High,High,0
+GLB-3903,Africa,EG,129145.26,3.8,29.8,37,Medium,Low,0
+GLB-3904,Europe,DE,45443.05,2.8,57.2,40,Medium,Medium,1
+GLB-3905,Europe,FR,37228.04,12.0,8.3,21,High,Medium,0
+GLB-3906,Americas,US,51325.38,9.8,82.6,33,High,Medium,0
+GLB-3907,Africa,MA,24038.51,11.1,57.4,20,Very High,High,0
+GLB-3908,Africa,EG,87377.27,11.5,40.6,48,High,Low,0
+GLB-3909,Africa,EG,12589.36,1.9,206.7,36,Medium,Medium,1
+GLB-3910,Europe,GB,12043.96,10.5,183.5,12,Low,Medium,1
+GLB-3911,Africa,DZ,38536.04,4.0,11.1,32,High,Medium,0
+GLB-3912,Europe,DE,30871.26,1.8,37.2,40,High,Low,1
+GLB-3913,Americas,US,21222.18,9.4,77.1,38,Medium,Low,1
+GLB-3914,Europe,DE,15107.45,10.3,102.8,7,Very High,Medium,0
+GLB-3915,Europe,IT,16472.92,4.0,24.7,46,Medium,Medium,1
+GLB-3916,Africa,DZ,127070.42,8.7,40.1,13,Medium,High,1
+GLB-3917,Europe,ES,46946.28,6.0,34.8,37,Low,High,1
+GLB-3918,Americas,CA,4061.21,14.2,13.7,41,Medium,High,1
+GLB-3919,Europe,GB,43199.24,7.6,23.2,21,Medium,High,1
+GLB-3920,Americas,US,51939.2,25.0,57.8,19,Low,Medium,1
+GLB-3921,Americas,US,51965.39,7.9,76.1,37,Medium,High,1
+GLB-3922,Europe,FR,16947.79,5.4,19.5,49,High,Medium,1
+GLB-3923,Africa,EG,35882.89,5.2,50.4,32,Very High,High,0
+GLB-3924,Europe,IT,68698.05,6.7,81.3,34,Low,Medium,0
+GLB-3925,Europe,DE,30952.53,5.7,61.0,39,Very High,High,0
+GLB-3926,Europe,IT,18440.31,9.9,198.5,6,Medium,High,1
+GLB-3927,Americas,CA,24459.74,10.6,61.0,29,Medium,High,1
+GLB-3928,Europe,DE,47629.85,6.6,48.5,7,Medium,Low,1
+GLB-3929,Africa,MA,11607.4,5.5,6.2,52,High,Medium,0
+GLB-3930,Africa,TN,46928.18,4.7,179.6,14,High,Medium,0
+GLB-3931,Africa,TN,13336.05,10.2,89.0,25,High,Medium,1
+GLB-3932,Africa,DZ,26630.74,13.9,71.6,49,Low,High,1
+GLB-3933,Americas,CA,16930.55,13.5,2.2,15,High,High,0
+GLB-3934,Africa,EG,27647.36,4.0,94.6,35,High,High,0
+GLB-3935,Europe,GB,11405.44,5.6,48.1,17,High,High,0
+GLB-3936,Europe,DE,17890.41,17.1,41.0,40,Low,High,1
+GLB-3937,Africa,EG,24267.49,7.1,193.9,28,High,Low,0
+GLB-3938,Africa,DZ,10507.73,15.6,112.0,26,Medium,Medium,1
+GLB-3939,Africa,MA,11314.92,6.8,26.7,48,High,Medium,0
+GLB-3940,Americas,CA,70054.43,6.8,63.1,31,Medium,Medium,1
+GLB-3941,Africa,DZ,37318.58,7.6,27.9,32,Low,Medium,1
+GLB-3942,Americas,US,25050.95,6.9,81.8,33,High,High,1
+GLB-3943,Europe,DE,27675.65,15.0,23.4,44,Medium,High,1
+GLB-3944,Europe,FR,18511.45,12.5,162.5,50,Low,Low,0
+GLB-3945,Americas,US,39438.77,8.3,13.7,29,Medium,High,1
+GLB-3946,Africa,EG,31097.89,2.0,0.7,7,Medium,Low,1
+GLB-3947,Europe,ES,13965.27,14.1,95.0,28,Very High,High,1
+GLB-3948,Europe,FR,21575.1,9.0,152.3,45,Medium,Low,0
+GLB-3949,Europe,GB,24988.28,3.6,106.5,51,High,Medium,0
+GLB-3950,Africa,MA,28677.98,9.9,10.8,54,High,Medium,1
+GLB-3951,Africa,MA,8792.45,16.7,42.4,11,Medium,Medium,1
+GLB-3952,Africa,MA,41863.92,7.3,31.1,12,High,Medium,0
+GLB-3953,Europe,FR,22082.03,21.0,89.4,4,High,Low,0
+GLB-3954,Europe,IT,38085.64,14.5,212.0,18,Very High,High,0
+GLB-3955,Americas,CA,17577.7,9.4,131.9,32,Low,Low,0
+GLB-3956,Africa,TN,9530.24,14.6,95.2,42,Very High,High,1
+GLB-3957,Africa,MA,7525.63,3.3,216.6,23,Very High,High,0
+GLB-3958,Africa,EG,5158.27,9.6,293.5,11,High,Medium,1
+GLB-3959,Africa,EG,12752.34,10.1,134.0,33,Medium,High,1
+GLB-3960,Europe,ES,33467.39,12.7,8.4,12,High,Low,1
+GLB-3961,Africa,EG,83779.55,6.0,67.7,46,Very High,High,1
+GLB-3962,Americas,US,21927.25,3.9,28.6,41,High,High,0
+GLB-3963,Americas,US,9411.56,25.0,164.2,22,High,Low,1
+GLB-3964,Europe,ES,28384.9,7.3,58.8,36,Low,High,1
+GLB-3965,Africa,DZ,22416.81,20.8,192.7,25,Very High,Medium,0
+GLB-3966,Africa,TN,35494.27,14.4,347.5,29,Medium,High,1
+GLB-3967,Africa,EG,9923.54,5.1,417.5,25,High,Medium,0
+GLB-3968,Americas,CA,28095.25,10.0,26.8,19,Medium,Low,0
+GLB-3969,Europe,FR,14775.88,1.0,112.7,6,High,Medium,0
+GLB-3970,Americas,CA,48488.05,19.6,38.5,8,High,High,1
+GLB-3971,Africa,MA,15331.27,7.4,143.9,27,High,Low,0
+GLB-3972,Europe,IT,30080.21,7.7,22.6,31,Medium,Medium,0
+GLB-3973,Africa,MA,33650.16,1.5,37.0,48,Medium,Medium,1
+GLB-3974,Americas,US,68364.99,13.0,206.4,7,High,Medium,1
+GLB-3975,Africa,TN,19918.85,3.5,27.3,43,Medium,Medium,0
+GLB-3976,Africa,MA,17673.74,3.8,0.9,23,Low,Medium,1
+GLB-3977,Europe,GB,11256.06,5.4,27.4,26,Medium,Medium,1
+GLB-3978,Americas,CA,6935.16,17.9,8.3,37,Very High,Medium,1
+GLB-3979,Africa,DZ,29370.97,15.8,97.9,11,High,Medium,1
+GLB-3980,Europe,GB,40418.17,4.5,16.8,54,Very High,Low,0
+GLB-3981,Americas,US,52543.93,14.5,210.6,13,Low,Medium,0
+GLB-3982,Europe,ES,34619.76,5.7,0.4,19,Very High,Low,0
+GLB-3983,Americas,US,187693.03,13.6,85.8,4,Medium,Medium,0
+GLB-3984,Europe,ES,80485.64,16.3,0.3,29,Medium,Medium,1
+GLB-3985,Americas,US,43145.37,9.9,28.8,19,High,High,1
+GLB-3986,Europe,DE,37888.12,4.6,49.3,42,Medium,Medium,0
+GLB-3987,Africa,TN,45453.53,7.4,30.5,6,Low,Low,0
+GLB-3988,Europe,FR,10664.81,4.7,128.9,38,Very High,Medium,1
+GLB-3989,Europe,DE,31120.43,20.6,335.6,28,High,High,0
+GLB-3990,Europe,FR,19207.69,20.8,95.2,54,High,Medium,1
+GLB-3991,Europe,GB,22219.73,1.7,114.8,17,High,Medium,0
+GLB-3992,Europe,ES,24114.7,1.8,11.4,40,Medium,High,1
+GLB-3993,Europe,ES,31345.44,12.6,85.3,7,Medium,High,1
+GLB-3994,Europe,IT,13712.53,14.0,5.7,20,Medium,Low,1
+GLB-3995,Europe,DE,12601.83,13.9,8.8,19,Very High,High,0
+GLB-3996,Africa,MA,13157.01,8.1,50.7,26,Medium,Medium,1
+GLB-3997,Africa,MA,52777.25,1.9,13.8,9,Medium,Medium,0
+GLB-3998,Europe,DE,18766.38,12.7,86.7,30,Low,High,1
+GLB-3999,Europe,DE,12404.8,4.7,42.7,39,Medium,High,1
+GLB-4000,Americas,US,55069.66,11.0,38.6,11,Medium,Medium,0
+GLB-4001,Africa,DZ,30514.8,3.6,9.8,38,High,Medium,0
+GLB-4002,Europe,DE,27231.26,15.1,30.7,13,Low,Medium,1
+GLB-4003,Europe,GB,27316.85,7.0,13.4,10,Medium,Medium,0
+GLB-4004,Americas,CA,6883.45,5.5,22.2,28,Medium,Medium,0
+GLB-4005,Europe,ES,13628.68,8.2,28.5,29,High,Low,0
+GLB-4006,Europe,FR,9931.01,4.8,14.5,13,High,High,1
+GLB-4007,Europe,ES,11686.82,3.1,66.5,12,Low,High,0
+GLB-4008,Africa,EG,28797.0,5.6,35.5,9,Very High,Medium,1
+GLB-4009,Africa,EG,171793.78,3.2,83.2,38,High,Low,0
+GLB-4010,Americas,CA,64667.93,8.0,37.0,5,Medium,High,1
+GLB-4011,Africa,TN,75522.16,9.1,79.1,44,Medium,Low,0
+GLB-4012,Europe,DE,10134.16,5.2,1.5,13,High,Medium,0
+GLB-4013,Americas,CA,54863.73,6.6,112.0,29,Very High,Medium,0
+GLB-4014,Europe,FR,25036.87,10.5,52.0,29,Medium,Medium,1
+GLB-4015,Americas,CA,11389.21,1.6,551.8,34,Low,High,0
+GLB-4016,Americas,CA,15140.98,7.0,64.0,27,High,Medium,0
+GLB-4017,Europe,ES,42879.0,2.7,326.8,30,Medium,Medium,1
+GLB-4018,Africa,EG,265679.07,3.5,36.9,23,Low,High,1
+GLB-4019,Europe,GB,24430.75,4.8,40.1,27,Low,High,1
+GLB-4020,Europe,FR,22610.11,5.8,258.9,49,Low,High,1
+GLB-4021,Africa,MA,55212.06,4.9,69.4,7,High,High,1
+GLB-4022,Americas,CA,15014.84,2.7,109.5,40,Very High,High,0
+GLB-4023,Europe,FR,51564.37,4.3,244.4,8,High,High,1
+GLB-4024,Americas,US,58271.08,10.7,38.4,41,Medium,High,1
+GLB-4025,Europe,GB,77989.64,13.6,37.5,46,Medium,High,1
+GLB-4026,Americas,CA,27459.97,4.7,78.8,36,High,High,1
+GLB-4027,Europe,FR,18813.08,5.7,,39,High,Medium,1
+GLB-4028,Europe,GB,8383.27,10.5,92.8,22,High,High,1
+GLB-4029,Europe,IT,105965.06,13.8,37.4,24,Low,High,1
+GLB-4030,Americas,CA,4123.46,5.1,29.9,53,Medium,High,1
+GLB-4031,Americas,US,31718.78,6.7,17.3,9,Medium,Low,0
+GLB-4032,Africa,TN,31796.73,3.1,143.0,8,Medium,Medium,0
+GLB-4033,Africa,MA,22383.88,9.4,111.0,12,Medium,High,1
+GLB-4034,Americas,CA,63142.16,4.9,2.0,13,Medium,Low,0
+GLB-4035,Americas,US,144062.14,11.3,17.1,14,Medium,High,1
+GLB-4036,Europe,ES,27329.42,8.7,103.1,37,Medium,Medium,1
+GLB-4037,Americas,CA,49631.93,8.1,109.8,47,High,Medium,1
+GLB-4038,Europe,DE,50120.97,4.5,255.1,49,Medium,High,1
+GLB-4039,Africa,MA,24122.22,8.2,10.3,17,Medium,High,0
+GLB-4040,Americas,CA,29795.61,10.8,60.8,32,High,High,1
+GLB-4041,Africa,EG,30746.23,5.2,118.4,51,Medium,Low,0
+GLB-4042,Europe,GB,15782.19,1.4,,39,High,High,0
+GLB-4043,Africa,DZ,45073.52,4.1,213.7,54,Medium,High,0
+GLB-4044,Europe,FR,48230.53,5.6,114.4,12,Low,High,1
+GLB-4045,Europe,DE,22856.85,6.0,28.9,49,Low,Medium,1
+GLB-4046,Europe,IT,66294.89,5.0,98.6,32,High,Low,0
+GLB-4047,Europe,IT,8936.61,9.5,245.8,29,Low,Medium,1
+GLB-4048,Americas,US,9850.44,8.2,68.2,11,Medium,Medium,1
+GLB-4049,Americas,US,85749.39,6.1,140.0,23,Low,Low,1
+GLB-4050,Europe,GB,10842.27,20.5,262.1,12,High,Medium,1
+GLB-4051,Americas,US,58138.98,5.5,2.2,43,Low,Medium,0
+GLB-4052,Africa,DZ,11915.41,8.7,222.3,11,Very High,Low,0
+GLB-4053,Europe,IT,40259.72,1.6,11.5,21,High,Medium,1
+GLB-4054,Africa,EG,31539.05,13.3,4.9,35,High,High,1
+GLB-4055,Europe,IT,21554.06,6.8,43.2,32,Very High,High,0
+GLB-4056,Africa,TN,25717.67,1.6,208.5,52,Medium,Medium,0
+GLB-4057,Americas,CA,21164.34,13.5,5.7,22,High,Medium,1
+GLB-4058,Africa,DZ,7107.94,10.7,81.3,27,High,High,1
+GLB-4059,Africa,TN,40977.27,9.9,14.5,45,Low,Low,0
+GLB-4060,Europe,DE,12414.02,13.4,183.2,52,High,Medium,1
+GLB-4061,Europe,ES,70475.86,5.9,17.5,17,Medium,Low,1
+GLB-4062,Europe,GB,50549.15,7.0,42.4,29,Medium,Low,1
+GLB-4063,Europe,DE,12476.41,10.0,66.2,25,High,Low,0
+GLB-4064,Europe,FR,57844.17,4.6,19.3,33,Very High,High,1
+GLB-4065,Europe,DE,23520.45,5.2,21.6,5,Medium,High,0
+GLB-4066,Africa,DZ,4882.49,3.6,33.8,18,High,Medium,0
+GLB-4067,Europe,ES,43181.37,8.0,55.5,20,Low,Medium,0
+GLB-4068,Europe,FR,18282.62,11.5,9.6,4,High,Medium,0
+GLB-4069,Europe,ES,15743.05,9.4,289.7,14,Medium,High,1
+GLB-4070,Europe,IT,33585.71,4.7,8.2,53,Medium,High,1
+GLB-4071,Africa,DZ,50752.2,7.4,166.7,27,High,Low,0
+GLB-4072,Europe,IT,23188.39,17.1,117.4,7,Low,High,1
+GLB-4073,Europe,FR,28374.36,11.8,66.2,46,High,Medium,0
+GLB-4074,Europe,IT,6015.7,9.9,9.6,4,Low,Low,1
+GLB-4075,Americas,CA,22312.89,9.7,120.1,42,Medium,High,1
+GLB-4076,Europe,IT,17148.09,2.7,41.2,34,Low,Low,0
+GLB-4077,Africa,MA,21665.33,8.9,104.6,39,Low,High,0
+GLB-4078,Europe,GB,49437.5,9.0,277.6,26,High,High,1
+GLB-4079,Europe,ES,37832.11,4.4,51.1,10,Medium,Low,0
+GLB-4080,Americas,US,55902.91,11.8,35.2,7,Medium,Medium,1
+GLB-4081,Europe,FR,11651.46,6.4,168.5,8,Medium,Medium,1
+GLB-4082,Europe,ES,10863.47,9.0,52.3,48,High,Medium,0
+GLB-4083,Americas,CA,41746.04,2.8,68.4,8,Medium,High,1
+GLB-4084,Americas,US,14302.85,8.4,15.2,50,High,High,1
+GLB-4085,Europe,GB,59924.65,3.3,94.8,40,Low,Medium,1
+GLB-4086,Americas,CA,9497.19,9.5,156.8,15,Medium,High,1
+GLB-4087,Americas,CA,31074.35,2.2,98.0,52,Medium,Medium,1
+GLB-4088,Europe,GB,29172.34,15.6,7.4,53,Medium,Medium,1
+GLB-4089,Europe,DE,4000.0,8.2,81.5,34,Medium,High,1
+GLB-4090,Europe,FR,25544.07,14.4,15.2,46,High,Medium,1
+GLB-4091,Europe,DE,59186.55,9.3,65.7,48,High,Low,0
+GLB-4092,Americas,US,27505.52,5.4,4.4,39,High,Low,1
+GLB-4093,Africa,DZ,30620.03,15.0,65.0,10,High,Medium,1
+GLB-4094,Europe,DE,30466.92,1.7,32.9,32,High,Low,0
+GLB-4095,Europe,ES,22541.33,1.2,22.3,6,Very High,High,1
+GLB-4096,Americas,US,28015.04,8.1,40.9,19,Low,High,0
+GLB-4097,Americas,US,12630.56,3.3,168.6,52,High,High,0
+GLB-4098,Americas,CA,40558.2,4.3,,27,Medium,Low,0
+GLB-4099,Europe,IT,26133.4,5.4,148.3,22,Medium,Medium,1
+GLB-4100,Africa,EG,15680.65,8.9,68.2,11,High,Medium,1
+GLB-4101,Americas,CA,13743.71,5.5,27.0,15,High,High,0
+GLB-4102,Americas,US,21543.91,9.9,22.6,54,Medium,High,1
+GLB-4103,Africa,TN,24274.77,6.1,18.6,17,High,High,1
+GLB-4104,Africa,DZ,9450.4,3.7,113.6,9,Medium,High,1
+GLB-4105,Europe,ES,15443.1,8.8,112.1,21,Low,High,1
+GLB-4106,Americas,CA,183088.21,8.9,153.7,33,Medium,Medium,1
+GLB-4107,Americas,CA,37815.65,8.7,56.0,34,High,Medium,1
+GLB-4108,Africa,MA,16337.77,2.6,65.2,4,Medium,High,1
+GLB-4109,Europe,IT,14699.98,7.8,131.2,44,High,Medium,0
+GLB-4110,Africa,MA,11779.09,3.4,150.6,4,High,Low,1
+GLB-4111,Europe,IT,18903.3,9.2,104.0,53,Medium,Low,0
+GLB-4112,Africa,DZ,26119.63,12.6,4.0,39,Medium,High,1
+GLB-4113,Europe,DE,35765.55,3.0,101.9,25,Medium,Medium,0
+GLB-4114,Europe,FR,80974.33,5.9,5.1,20,Low,Medium,1
+GLB-4115,Europe,ES,41047.08,7.3,46.0,23,Low,Medium,1
+GLB-4116,Africa,DZ,5043.22,8.7,24.4,4,High,High,1
+GLB-4117,Americas,US,7394.93,6.5,27.8,47,High,High,0
+GLB-4118,Africa,DZ,5757.95,2.7,5.8,40,Low,High,1
+GLB-4119,Africa,MA,15453.63,12.8,21.6,54,Low,Medium,1
+GLB-4120,Africa,MA,28299.99,4.4,73.1,30,High,Medium,1
+GLB-4121,Europe,ES,25673.76,1.7,42.3,45,Low,Medium,0
+GLB-4122,Africa,MA,4829.86,16.4,106.4,12,Medium,Medium,0
+GLB-4123,Europe,FR,27777.64,7.0,132.4,8,Medium,Low,0
+GLB-4124,Africa,EG,4648.26,12.1,76.1,8,High,Low,0
+GLB-4125,Americas,CA,25132.99,12.0,89.8,30,High,High,0
+GLB-4126,Europe,DE,38392.2,15.6,283.7,9,High,High,0
+GLB-4127,Americas,US,28825.72,3.6,24.0,34,Medium,Medium,1
+GLB-4128,Americas,CA,47872.66,15.5,,31,Very High,Low,1
+GLB-4129,Africa,EG,13501.37,5.5,8.9,8,Very High,Low,1
+GLB-4130,Europe,IT,15825.42,19.0,110.6,52,Very High,Low,0
+GLB-4131,Africa,TN,15922.31,7.4,82.7,51,Medium,High,0
+GLB-4132,Africa,TN,21582.07,2.1,8.0,33,Medium,High,0
+GLB-4133,Africa,DZ,7242.82,7.2,39.4,31,Medium,High,0
+GLB-4134,Europe,IT,37132.9,10.6,71.2,27,Very High,High,1
+GLB-4135,Americas,CA,73895.23,6.5,91.0,43,Very High,Low,0
+GLB-4136,Europe,GB,26188.98,2.4,2.1,7,Medium,High,1
+GLB-4137,Africa,EG,12335.01,11.7,17.1,51,High,Medium,0
+GLB-4138,Americas,CA,19884.62,3.0,49.7,42,High,Medium,0
+GLB-4139,Europe,IT,10145.99,10.0,34.2,52,High,Medium,1
+GLB-4140,Europe,ES,23524.99,14.3,208.4,4,Medium,Low,1
+GLB-4141,Africa,TN,8931.48,1.5,62.4,25,Medium,Low,0
+GLB-4142,Africa,EG,19821.23,17.4,111.7,35,High,Low,1
+GLB-4143,Africa,TN,19049.53,5.9,37.6,36,Medium,High,0
+GLB-4144,Europe,ES,4000.0,11.7,61.2,25,Low,Low,1
+GLB-4145,Americas,CA,82503.0,5.2,73.1,37,High,High,1
+GLB-4146,Americas,CA,89155.48,9.0,208.2,40,Medium,High,0
+GLB-4147,Europe,GB,19204.39,7.3,19.0,35,Medium,Low,1
+GLB-4148,Africa,MA,67786.67,3.1,16.9,14,Medium,Medium,1
+GLB-4149,Africa,DZ,30926.97,6.6,140.3,29,Very High,Low,0
+GLB-4150,Europe,GB,38407.47,6.9,330.9,17,Very High,Medium,0
+GLB-4151,Africa,MA,40665.3,6.6,18.1,44,Medium,Medium,1
+GLB-4152,Americas,CA,7190.8,2.3,230.2,34,Medium,High,1
+GLB-4153,Africa,DZ,35051.88,8.0,85.4,16,Low,High,1
+GLB-4154,Africa,MA,24300.87,14.0,37.1,31,High,Low,0
+GLB-4155,Americas,CA,52786.08,7.3,0.3,51,Low,Medium,1
+GLB-4156,Europe,FR,73095.79,17.8,17.9,38,Medium,High,0
+GLB-4157,Americas,CA,15960.59,12.1,123.8,42,Low,High,1
+GLB-4158,Europe,ES,5901.26,10.3,15.0,26,High,Low,0
+GLB-4159,Africa,EG,17932.26,19.9,138.5,48,High,Medium,1
+GLB-4160,Americas,CA,5778.64,5.1,0.0,20,Medium,Medium,1
+GLB-4161,Europe,ES,42963.83,7.5,6.7,39,Medium,Medium,1
+GLB-4162,Americas,US,18976.06,8.2,7.3,24,High,High,1
+GLB-4163,Europe,FR,63295.94,8.4,232.2,36,Low,High,1
+GLB-4164,Africa,DZ,17589.62,9.8,126.5,18,Low,Medium,1
+GLB-4165,Africa,MA,95741.56,20.9,17.7,12,Very High,High,0
+GLB-4166,Europe,ES,4848.93,6.9,137.3,53,High,Medium,0
+GLB-4167,Europe,ES,31709.35,14.5,11.8,51,Medium,Low,0
+GLB-4168,Africa,EG,14264.03,1.7,67.2,23,Very High,Low,0
+GLB-4169,Africa,EG,20485.86,11.7,88.8,54,Medium,Medium,1
+GLB-4170,Europe,GB,93002.43,5.7,192.5,37,Low,Low,0
+GLB-4171,Europe,DE,14206.0,11.3,78.9,15,Medium,High,0
+GLB-4172,Europe,ES,25832.92,2.5,16.3,12,Medium,High,0
+GLB-4173,Africa,EG,24319.58,10.8,31.5,17,High,High,1
+GLB-4174,Europe,GB,53223.94,8.2,2.9,27,High,High,1
+GLB-4175,Africa,DZ,16109.81,5.6,10.6,8,Medium,Low,0
+GLB-4176,Africa,TN,15489.98,5.9,239.6,24,High,Low,0
+GLB-4177,Americas,US,9047.09,1.4,34.2,32,Medium,Medium,1
+GLB-4178,Americas,US,34864.58,7.7,14.6,51,Medium,Medium,0
+GLB-4179,Africa,MA,37802.76,13.9,61.9,28,Very High,Medium,0
+GLB-4180,Africa,TN,4000.0,4.2,273.6,32,High,Medium,0
+GLB-4181,Europe,DE,15262.81,13.2,142.5,50,Medium,Medium,1
+GLB-4182,Europe,ES,31762.55,10.8,71.3,22,Low,Medium,1
+GLB-4183,Africa,TN,18297.72,6.1,63.9,25,Medium,Medium,1
+GLB-4184,Africa,MA,20453.02,3.4,23.3,10,Medium,Low,0
+GLB-4185,Africa,EG,12470.92,18.9,40.1,33,Medium,Medium,1
+GLB-4186,Europe,DE,49442.34,6.1,105.9,14,Medium,Low,0
+GLB-4187,Africa,MA,237927.01,3.9,2.2,44,Low,High,1
+GLB-4188,Americas,US,13913.11,13.4,95.4,33,High,High,0
+GLB-4189,Americas,US,14396.16,8.1,7.9,28,Low,Low,0
+GLB-4190,Europe,FR,19732.76,8.3,49.9,47,Medium,Medium,0
+GLB-4191,Africa,EG,52434.28,9.8,77.3,35,Low,Low,0
+GLB-4192,Europe,IT,72190.09,11.0,134.6,29,High,High,1
+GLB-4193,Europe,DE,30936.57,7.9,22.0,40,Medium,Low,0
+GLB-4194,Africa,EG,27714.44,6.1,5.6,8,High,High,1
+GLB-4195,Americas,CA,55680.87,18.1,44.9,26,High,High,1
+GLB-4196,Africa,DZ,14275.21,9.0,60.5,45,Low,High,1
+GLB-4197,Europe,DE,40823.17,25.0,41.1,45,Medium,Medium,1
+GLB-4198,Americas,CA,11660.13,12.0,195.2,37,Low,High,0
+GLB-4199,Americas,CA,20943.25,4.7,23.2,50,High,High,0
+GLB-4200,Africa,TN,61316.1,4.8,11.4,46,High,High,0
+GLB-4201,Africa,TN,14291.19,2.7,165.9,18,High,Medium,1
+GLB-4202,Africa,EG,17293.28,1.8,53.4,32,Medium,Medium,0
+GLB-4203,Africa,TN,9255.88,12.2,62.3,44,Very High,Medium,1
+GLB-4204,Africa,TN,6537.62,14.8,134.8,43,Very High,High,1
+GLB-4205,Europe,GB,43860.08,5.4,164.2,28,Low,Medium,1
+GLB-4206,Americas,CA,13798.56,15.3,46.2,43,Low,Medium,1
+GLB-4207,Africa,DZ,36142.75,11.6,58.3,33,Medium,High,1
+GLB-4208,Americas,US,19093.22,12.5,36.9,21,Medium,Medium,1
+GLB-4209,Africa,EG,14813.67,16.6,69.1,37,Medium,Medium,1
+GLB-4210,Europe,IT,61170.05,10.8,143.8,5,Medium,High,1
+GLB-4211,Africa,EG,12349.17,9.7,59.6,11,Very High,Medium,0
+GLB-4212,Americas,US,36364.9,6.5,,23,Medium,High,1
+GLB-4213,Americas,US,8340.01,12.1,142.3,8,High,Medium,0
+GLB-4214,Africa,DZ,21425.88,1.0,83.2,41,High,Medium,0
+GLB-4215,Americas,CA,26791.53,5.5,2.5,19,Low,Medium,1
+GLB-4216,Americas,US,57576.23,15.1,44.4,22,High,Low,0
+GLB-4217,Americas,US,22707.25,11.4,89.5,4,High,Low,0
+GLB-4218,Americas,US,25909.83,4.3,14.7,10,Medium,High,1
+GLB-4219,Africa,DZ,67669.45,2.9,76.6,48,Very High,High,1
+GLB-4220,Americas,US,17699.49,10.0,71.7,12,Medium,High,1
+GLB-4221,Africa,TN,55682.36,4.4,119.5,16,High,High,0
+GLB-4222,Africa,TN,76172.2,12.8,175.2,44,Medium,Medium,1
+GLB-4223,Africa,TN,39863.79,1.9,89.7,46,Medium,High,1
+GLB-4224,Americas,CA,31594.79,2.3,4.6,13,Low,Medium,1
+GLB-4225,Americas,CA,28118.1,10.5,40.9,49,High,Medium,1
+GLB-4226,Europe,DE,46972.16,8.6,53.4,47,High,High,1
+GLB-4227,Americas,CA,13917.14,15.4,251.0,34,Medium,High,1
+GLB-4228,Americas,US,13443.44,11.1,185.6,24,Medium,Medium,0
+GLB-4229,Europe,FR,10429.49,5.8,191.2,12,Medium,Low,0
+GLB-4230,Africa,TN,14318.5,6.5,78.8,36,Low,Low,0
+GLB-4231,Europe,DE,17500.87,2.9,71.3,17,Medium,High,0
+GLB-4232,Europe,DE,90455.16,3.2,10.4,29,High,High,0
+GLB-4233,Americas,CA,36306.72,17.7,10.0,28,High,Medium,1
+GLB-4234,Africa,MA,34528.82,3.6,143.3,51,Medium,High,1
+GLB-4235,Africa,EG,15134.3,12.0,13.9,23,Low,Medium,1
+GLB-4236,Africa,EG,52287.67,6.8,22.1,37,Medium,High,1
+GLB-4237,Americas,US,36648.65,5.6,193.0,52,Medium,High,0
+GLB-4238,Europe,GB,27214.27,11.1,,10,Low,Medium,1
+GLB-4239,Europe,GB,17538.21,16.3,68.4,7,Medium,High,1
+GLB-4240,Europe,DE,11357.64,2.6,99.3,21,Low,Medium,1
+GLB-4241,Africa,MA,29663.98,2.6,84.7,50,Medium,Medium,1
+GLB-4242,Africa,DZ,23593.18,9.5,1.2,39,High,Low,1
+GLB-4243,Africa,EG,12287.02,12.3,29.5,16,High,High,1
+GLB-4244,Americas,US,24797.21,10.4,32.1,31,High,Medium,1
+GLB-4245,Americas,US,21691.76,4.5,69.2,34,Medium,Medium,0
+GLB-4246,Africa,EG,48904.01,7.6,18.1,16,Medium,Medium,0
+GLB-4247,Americas,US,12737.39,1.6,6.3,39,High,High,1
+GLB-4248,Americas,US,16256.76,7.1,103.1,12,Medium,Medium,1
+GLB-4249,Europe,FR,14637.54,10.2,24.4,6,Medium,Medium,1
+GLB-4250,Africa,TN,34368.96,13.2,41.4,53,Medium,Medium,1
+GLB-4251,Americas,US,35214.62,7.5,8.4,32,Medium,Medium,1
+GLB-4252,Americas,US,9299.59,6.7,108.6,35,Low,High,1
+GLB-4253,Europe,GB,21405.44,15.1,17.5,6,Medium,Low,1
+GLB-4254,Africa,EG,18593.7,4.5,10.0,38,High,Medium,1
+GLB-4255,Africa,DZ,31004.7,7.4,19.4,18,High,Medium,0
+GLB-4256,Africa,DZ,11203.98,6.2,58.8,27,Low,High,1
+GLB-4257,Americas,CA,33139.14,3.0,5.0,12,High,High,0
+GLB-4258,Americas,US,32725.78,10.6,5.0,50,High,Low,1
+GLB-4259,Americas,CA,13150.24,8.5,24.2,52,High,Medium,1
+GLB-4260,Europe,FR,87658.74,17.3,159.7,5,High,High,0
+GLB-4261,Europe,DE,13264.04,12.6,53.1,38,Very High,Medium,1
+GLB-4262,Europe,ES,23058.9,6.8,80.2,39,High,Low,0
+GLB-4263,Americas,CA,41444.19,5.9,60.3,26,High,High,1
+GLB-4264,Americas,US,34642.29,8.8,69.7,18,Medium,Low,1
+GLB-4265,Americas,US,10185.01,12.0,6.5,53,Medium,Low,1
+GLB-4266,Europe,GB,26593.52,23.0,20.5,26,Medium,Medium,1
+GLB-4267,Africa,EG,10196.59,11.9,1.6,44,Medium,High,0
+GLB-4268,Africa,DZ,20684.03,14.6,2.9,9,High,High,1
+GLB-4269,Americas,US,8228.15,6.2,64.8,51,Medium,Low,0
+GLB-4270,Europe,GB,100537.57,5.5,227.5,12,Medium,High,0
+GLB-4271,Europe,GB,84368.05,4.7,125.8,16,Medium,High,1
+GLB-4272,Africa,TN,32272.88,19.2,192.4,20,Medium,Medium,0
+GLB-4273,Africa,TN,10670.19,17.5,13.3,41,Medium,Medium,1
+GLB-4274,Europe,DE,14644.46,12.5,90.5,35,Medium,Medium,1
+GLB-4275,Europe,DE,192013.42,9.4,82.4,38,Medium,Medium,0
+GLB-4276,Europe,ES,19101.38,14.5,72.9,43,Medium,Medium,1
+GLB-4277,Americas,CA,15962.8,6.7,197.6,7,Medium,Medium,0
+GLB-4278,Africa,EG,63098.15,4.9,154.9,25,High,Medium,0
+GLB-4279,Americas,CA,6841.58,10.9,46.7,41,Medium,High,1
+GLB-4280,Africa,MA,5007.74,7.1,43.1,20,Medium,Medium,0
+GLB-4281,Europe,ES,40052.55,7.7,55.8,29,Very High,Medium,1
+GLB-4282,Europe,FR,7531.98,3.7,35.8,54,Medium,High,1
+GLB-4283,Africa,DZ,33825.32,6.9,103.1,46,High,High,0
+GLB-4284,Americas,US,54903.53,8.5,251.0,26,High,Medium,0
+GLB-4285,Europe,DE,19667.77,8.9,3.0,40,Low,Low,1
+GLB-4286,Africa,TN,81002.48,20.7,49.3,4,Low,Low,1
+GLB-4287,Africa,DZ,14471.05,15.8,38.1,47,Very High,Low,1
+GLB-4288,Europe,ES,8788.32,3.9,54.3,35,Medium,High,0
+GLB-4289,Americas,US,21553.93,10.2,50.4,12,High,High,1
+GLB-4290,Americas,US,25156.26,2.8,246.4,29,Medium,Low,0
+GLB-4291,Africa,DZ,11939.25,6.6,74.2,5,Very High,High,0
+GLB-4292,Europe,GB,57616.83,8.1,4.9,19,High,Medium,0
+GLB-4293,Africa,DZ,8502.78,2.4,27.7,54,High,High,1
+GLB-4294,Europe,ES,30404.98,5.5,77.4,37,High,High,1
+GLB-4295,Africa,TN,94357.1,12.8,11.6,53,High,Low,1
+GLB-4296,Africa,TN,56559.3,2.8,27.4,34,Low,High,1
+GLB-4297,Americas,US,68688.04,7.4,5.0,52,High,High,1
+GLB-4298,Americas,CA,65964.1,2.6,56.5,7,Low,High,1
+GLB-4299,Africa,EG,36219.05,10.0,98.0,15,Low,Low,1
+GLB-4300,Europe,GB,49862.75,9.4,51.7,31,Medium,Medium,1
+GLB-4301,Europe,IT,26617.44,5.6,34.0,7,Low,Medium,1
+GLB-4302,Europe,FR,4000.0,13.9,201.0,9,High,Low,0
+GLB-4303,Europe,ES,27897.58,13.6,27.2,5,High,Low,0
+GLB-4304,Europe,IT,4000.0,12.6,225.6,8,Very High,Medium,1
+GLB-4305,Europe,FR,7061.08,7.2,19.1,43,Low,Medium,1
+GLB-4306,Europe,IT,22636.2,7.3,206.4,46,Low,Medium,1
+GLB-4307,Europe,FR,53023.85,6.2,98.9,12,Very High,High,0
+GLB-4308,Africa,EG,8439.43,11.2,23.6,12,Medium,Low,1
+GLB-4309,Africa,TN,4189.77,12.0,76.6,52,Medium,Medium,1
+GLB-4310,Africa,TN,9565.23,10.0,84.6,33,Low,Low,1
+GLB-4311,Americas,CA,6881.11,11.1,105.1,45,Very High,Medium,0
+GLB-4312,Americas,CA,26801.39,1.1,197.7,36,Very High,Medium,0
+GLB-4313,Europe,IT,7167.81,7.4,52.0,35,Medium,High,1
+GLB-4314,Africa,TN,29157.8,19.3,13.2,11,High,High,0
+GLB-4315,Americas,US,58611.69,7.2,92.0,33,Low,High,1
+GLB-4316,Europe,FR,30660.58,13.2,130.2,9,Medium,Medium,0
+GLB-4317,Africa,TN,24188.45,9.1,192.4,32,Low,Medium,0
+GLB-4318,Europe,IT,66732.49,12.9,45.6,13,Medium,Low,1
+GLB-4319,Africa,TN,33548.43,7.0,14.3,41,Medium,Medium,1
+GLB-4320,Europe,ES,37650.82,14.1,15.9,24,Very High,Low,0
+GLB-4321,Americas,CA,34521.7,3.2,172.5,32,High,High,0
+GLB-4322,Africa,DZ,4000.0,9.9,144.8,5,Very High,Medium,1
+GLB-4323,Europe,FR,13659.48,3.4,64.2,37,Very High,Medium,0
+GLB-4324,Europe,IT,79391.83,1.3,32.0,4,Very High,Low,0
+GLB-4325,Europe,ES,11628.68,1.2,0.7,32,High,Medium,0
+GLB-4326,Europe,FR,41653.37,17.6,18.4,18,Medium,High,1
+GLB-4327,Europe,FR,14909.92,9.4,12.4,15,Medium,High,1
+GLB-4328,Europe,DE,25260.82,4.7,1.3,18,Medium,High,1
+GLB-4329,Americas,US,6887.87,10.6,284.0,38,High,Medium,0
+GLB-4330,Africa,DZ,10635.98,10.1,33.1,7,Medium,High,1
+GLB-4331,Europe,DE,23908.93,14.6,178.1,42,High,Medium,1
+GLB-4332,Europe,ES,28012.0,14.4,67.6,12,High,High,1
+GLB-4333,Europe,DE,8705.33,5.3,59.4,47,High,Medium,0
+GLB-4334,Africa,TN,6369.66,14.8,62.3,20,Very High,Medium,1
+GLB-4335,Americas,US,40739.5,9.5,75.2,36,High,High,0
+GLB-4336,Americas,US,39636.67,4.5,200.4,7,Medium,Medium,1
+GLB-4337,Africa,EG,42180.63,15.0,239.7,40,High,Medium,1
+GLB-4338,Europe,GB,77021.82,6.1,29.6,45,Very High,Medium,1
+GLB-4339,Africa,DZ,56368.98,3.1,3.4,48,Medium,Medium,0
+GLB-4340,Americas,US,42408.43,5.3,61.8,13,Medium,High,1
+GLB-4341,Europe,FR,44433.33,7.5,147.8,4,Very High,Medium,0
+GLB-4342,Europe,ES,24652.5,6.6,95.1,31,Low,High,1
+GLB-4343,Americas,CA,25556.59,4.5,126.1,32,Medium,High,1
+GLB-4344,Americas,US,38979.84,4.8,15.6,11,Medium,Medium,1
+GLB-4345,Europe,IT,50120.37,6.0,23.7,6,Medium,Low,0
+GLB-4346,Americas,CA,102492.87,11.2,435.6,29,Low,Medium,1
+GLB-4347,Africa,MA,33768.39,6.6,1.2,27,Low,Low,1
+GLB-4348,Africa,DZ,38551.69,7.1,117.1,21,Medium,Medium,0
+GLB-4349,Africa,TN,62252.43,5.7,89.5,30,Medium,High,1
+GLB-4350,Europe,DE,30776.54,6.3,158.8,8,Medium,Low,0
+GLB-4351,Americas,CA,14973.27,6.1,5.5,42,Medium,Medium,0
+GLB-4352,Europe,GB,22187.87,7.3,82.5,13,High,Low,0
+GLB-4353,Africa,EG,24580.51,6.7,75.6,36,Low,Medium,0
+GLB-4354,Africa,EG,16934.47,12.0,7.2,54,Low,Medium,1
+GLB-4355,Europe,IT,12248.19,10.6,130.4,50,High,Low,0
+GLB-4356,Europe,GB,54136.19,19.1,111.0,47,Medium,High,1
+GLB-4357,Americas,US,77193.14,11.1,214.3,51,Medium,Low,1
+GLB-4358,Americas,US,12494.22,10.4,96.8,23,High,High,0
+GLB-4359,Americas,US,116671.53,3.1,38.2,48,Medium,Low,1
+GLB-4360,Europe,FR,7734.78,11.7,2.5,51,Medium,Medium,1
+GLB-4361,Americas,US,36034.22,4.6,60.6,38,Medium,Medium,1
+GLB-4362,Americas,US,35955.4,1.1,59.9,9,Medium,Medium,0
+GLB-4363,Americas,CA,13449.57,6.6,99.6,48,Very High,Medium,0
+GLB-4364,Americas,CA,60679.33,7.6,33.0,50,Medium,Low,0
+GLB-4365,Europe,GB,23983.23,6.8,25.8,29,Low,Low,1
+GLB-4366,Americas,CA,25845.49,21.6,120.0,17,High,Medium,1
+GLB-4367,Europe,IT,11004.19,4.2,14.3,36,Medium,Medium,1
+GLB-4368,Africa,EG,4680.95,4.3,25.4,15,Low,High,1
+GLB-4369,Africa,MA,10515.39,17.9,285.3,50,High,High,0
+GLB-4370,Americas,CA,56837.51,9.4,82.7,44,Medium,High,1
+GLB-4371,Europe,IT,7220.21,5.8,5.2,45,High,Medium,0
+GLB-4372,Europe,GB,15444.2,6.1,54.4,35,Medium,High,1
+GLB-4373,Africa,DZ,15967.87,3.6,91.5,39,High,High,1
+GLB-4374,Europe,ES,8501.22,10.7,42.3,53,Medium,Low,0
+GLB-4375,Americas,CA,20887.73,13.3,127.3,47,Medium,Medium,1
+GLB-4376,Americas,CA,25806.87,3.5,69.0,10,Very High,High,0
+GLB-4377,Africa,TN,25309.08,6.1,33.4,36,High,Medium,0
+GLB-4378,Americas,US,49918.8,6.8,193.7,24,Medium,High,0
+GLB-4379,Americas,US,35175.31,5.1,16.1,15,Very High,High,1
+GLB-4380,Africa,MA,115214.39,4.8,118.2,42,Medium,High,1
+GLB-4381,Europe,FR,80557.77,4.3,89.6,40,Very High,Medium,1
+GLB-4382,Europe,IT,30452.33,6.9,5.9,25,Medium,Low,0
+GLB-4383,Africa,DZ,32220.57,3.2,25.4,13,Low,Medium,0
+GLB-4384,Europe,GB,23186.5,4.6,59.4,27,Low,Medium,1
+GLB-4385,Americas,US,40588.63,16.6,12.0,21,Medium,High,0
+GLB-4386,Americas,US,18775.04,9.7,12.9,33,Medium,High,1
+GLB-4387,Europe,ES,28607.8,9.9,12.1,41,Medium,High,1
+GLB-4388,Americas,US,54103.52,2.0,31.0,19,High,Medium,1
+GLB-4389,Africa,DZ,65221.86,8.0,36.5,27,Very High,Low,0
+GLB-4390,Africa,MA,52642.87,7.3,72.1,42,High,Low,0
+GLB-4391,Africa,MA,20031.65,3.5,111.2,24,High,High,0
+GLB-4392,Americas,CA,28349.11,0.7,272.3,18,Low,Medium,1
+GLB-4393,Africa,TN,9652.99,7.3,48.2,15,Medium,Medium,0
+GLB-4394,Europe,GB,6152.93,7.6,43.6,28,Medium,Medium,0
+GLB-4395,Africa,TN,27507.51,7.9,296.6,27,High,Medium,0
+GLB-4396,Europe,FR,82695.71,11.3,54.8,27,High,Medium,1
+GLB-4397,Americas,CA,4000.0,10.5,128.4,40,Very High,Medium,1
+GLB-4398,Americas,US,10768.29,5.1,12.7,23,Very High,High,1
+GLB-4399,Europe,ES,55996.93,3.2,19.6,24,Medium,Medium,1
+GLB-4400,Africa,EG,38270.85,7.0,57.0,31,Low,Low,0
+GLB-4401,Europe,GB,35318.37,14.4,70.9,44,High,High,1
+GLB-4402,Americas,CA,30229.78,7.5,88.6,21,Medium,Low,1
+GLB-4403,Europe,GB,74561.83,6.6,77.3,15,Low,High,1
+GLB-4404,Europe,FR,19473.41,2.7,53.3,14,Medium,Low,0
+GLB-4405,Americas,CA,23629.83,3.7,59.2,29,Low,High,0
+GLB-4406,Americas,US,16205.91,11.7,37.2,10,Very High,High,1
+GLB-4407,Europe,FR,9970.69,11.9,134.7,12,Medium,Medium,1
+GLB-4408,Americas,CA,120099.89,5.7,0.3,22,Medium,Medium,1
+GLB-4409,Europe,FR,15443.42,13.3,88.4,7,Medium,High,1
+GLB-4410,Africa,MA,7546.17,7.4,29.1,8,Very High,High,1
+GLB-4411,Americas,US,39955.39,4.9,399.8,23,Low,Low,0
+GLB-4412,Africa,EG,4529.2,12.9,4.2,50,Medium,High,1
+GLB-4413,Africa,TN,27881.2,8.8,24.0,33,Medium,High,1
+GLB-4414,Americas,US,6117.87,6.1,75.0,43,Low,Medium,1
+GLB-4415,Europe,GB,22469.41,17.5,75.6,12,High,Medium,0
+GLB-4416,Europe,GB,28025.21,17.0,67.2,8,Very High,Low,0
+GLB-4417,Americas,US,7367.37,8.3,32.3,25,Medium,Medium,1
+GLB-4418,Europe,ES,38581.15,22.2,1.1,51,High,Medium,1
+GLB-4419,Europe,ES,44369.75,5.0,37.6,19,Very High,Medium,1
+GLB-4420,Europe,DE,35472.32,3.9,41.1,4,Medium,Medium,0
+GLB-4421,Africa,MA,8290.68,6.4,118.7,28,Medium,High,1
+GLB-4422,Americas,US,78339.25,8.8,51.4,9,Medium,Medium,1
+GLB-4423,Europe,ES,22726.87,9.3,38.4,51,Very High,Medium,1
+GLB-4424,Europe,ES,79123.53,6.3,23.6,47,Very High,Medium,0
+GLB-4425,Americas,CA,30849.56,16.4,76.8,31,Medium,High,1
+GLB-4426,Europe,DE,74103.41,10.1,42.9,38,Medium,Medium,1
+GLB-4427,Americas,US,44047.57,2.9,20.4,22,High,High,1
+GLB-4428,Europe,GB,11818.9,5.7,20.7,35,Very High,Low,0
+GLB-4429,Americas,CA,62254.79,3.7,36.9,51,Medium,Medium,1
+GLB-4430,Americas,CA,15214.59,11.1,58.7,10,High,Medium,0
+GLB-4431,Africa,MA,14526.72,11.1,230.4,9,Low,Low,1
+GLB-4432,Americas,CA,10645.2,18.7,1.9,43,Medium,Medium,1
+GLB-4433,Europe,ES,35785.06,11.9,7.1,36,High,High,1
+GLB-4434,Africa,MA,31879.76,9.4,166.4,5,High,High,0
+GLB-4435,Americas,CA,31078.96,4.3,,41,High,High,1
+GLB-4436,Americas,US,5501.06,6.5,129.8,43,Low,Medium,1
+GLB-4437,Europe,DE,111676.76,19.3,67.6,25,Very High,High,0
+GLB-4438,Americas,CA,39142.91,5.3,107.3,30,Very High,High,1
+GLB-4439,Americas,US,33067.75,2.3,4.5,19,High,High,1
+GLB-4440,Africa,MA,24592.36,4.5,35.3,5,Medium,High,1
+GLB-4441,Africa,MA,18415.54,11.9,,11,Medium,Medium,1
+GLB-4442,Americas,CA,35269.02,3.1,14.5,27,Medium,Low,1
+GLB-4443,Europe,IT,71836.56,11.2,21.6,32,Medium,High,1
+GLB-4444,Americas,CA,9145.66,15.3,10.9,46,High,High,1
+GLB-4445,Europe,IT,32298.05,5.3,29.0,16,Medium,Medium,1
+GLB-4446,Europe,GB,20852.8,5.1,54.7,27,Medium,Medium,1
+GLB-4447,Africa,DZ,34718.44,7.9,9.8,40,Medium,High,0
+GLB-4448,Americas,US,9143.56,3.1,28.2,13,Very High,High,0
+GLB-4449,Americas,CA,22050.56,8.3,27.4,31,Medium,High,1
+GLB-4450,Europe,GB,41752.13,8.2,26.5,29,High,Medium,0
+GLB-4451,Americas,CA,75868.11,2.9,3.0,17,High,High,0
+GLB-4452,Europe,ES,31947.37,12.0,1.7,33,Medium,Medium,1
+GLB-4453,Africa,EG,94556.38,9.4,5.0,32,Medium,Medium,1
+GLB-4454,Americas,CA,23406.78,11.7,225.6,19,Medium,Low,1
+GLB-4455,Africa,TN,34362.13,6.5,26.7,5,Very High,High,1
+GLB-4456,Africa,TN,10404.93,4.3,52.7,51,Low,High,0
+GLB-4457,Africa,MA,36309.68,7.3,5.2,52,High,Medium,0
+GLB-4458,Europe,ES,16151.19,6.8,141.7,42,Medium,Medium,0
+GLB-4459,Americas,US,59598.43,4.5,132.1,53,Medium,Low,0
+GLB-4460,Europe,GB,7444.86,3.7,32.3,26,Medium,High,1
+GLB-4461,Americas,CA,4507.7,4.5,23.4,9,Medium,Medium,1
+GLB-4462,Americas,US,5777.67,5.9,50.9,48,High,Low,0
+GLB-4463,Africa,TN,53618.07,25.0,51.0,19,High,Medium,1
+GLB-4464,Americas,CA,19115.01,17.7,19.6,44,High,Medium,0
+GLB-4465,Africa,EG,27674.6,6.2,319.7,34,Medium,Medium,0
+GLB-4466,Americas,CA,21652.47,2.7,176.2,37,Low,High,1
+GLB-4467,Americas,US,55141.97,2.8,39.9,52,High,Medium,0
+GLB-4468,Americas,US,8374.12,7.4,33.5,45,Low,Medium,1
+GLB-4469,Africa,EG,13788.26,6.3,16.4,44,High,High,1
+GLB-4470,Africa,EG,20678.78,9.5,93.8,32,High,Medium,0
+GLB-4471,Europe,IT,45897.94,7.2,32.6,11,Low,High,1
+GLB-4472,Africa,MA,17285.32,3.1,28.2,16,Medium,Medium,1
+GLB-4473,Europe,FR,33252.07,7.0,99.9,31,Medium,Medium,0
+GLB-4474,Europe,FR,49896.9,12.7,24.9,43,High,Medium,1
+GLB-4475,Americas,US,29829.54,3.4,67.5,51,Medium,Medium,1
+GLB-4476,Americas,CA,19027.06,14.7,0.9,37,Low,Medium,1
+GLB-4477,Africa,EG,33976.39,4.9,155.9,41,Medium,High,0
+GLB-4478,Europe,DE,21138.35,4.4,69.2,6,Very High,High,0
+GLB-4479,Africa,TN,9181.65,7.6,46.4,51,Low,Medium,1
+GLB-4480,Americas,CA,18175.83,3.8,19.6,28,Very High,Low,0
+GLB-4481,Africa,TN,9515.23,8.4,95.6,7,Medium,Low,0
+GLB-4482,Europe,GB,58886.08,4.7,178.0,7,Medium,High,0
+GLB-4483,Africa,MA,16957.86,13.2,15.6,34,High,High,1
+GLB-4484,Europe,DE,5506.33,7.5,118.8,47,Medium,Low,1
+GLB-4485,Europe,ES,34213.12,3.0,16.1,23,Medium,Low,0
+GLB-4486,Americas,CA,91666.47,2.8,2.8,15,Medium,Low,0
+GLB-4487,Americas,US,11543.55,4.3,6.8,28,Medium,Medium,1
+GLB-4488,Americas,US,42212.88,22.7,144.0,20,Low,High,1
+GLB-4489,Africa,DZ,7220.77,4.8,206.9,45,High,High,1
+GLB-4490,Europe,FR,17886.67,8.6,11.1,16,Very High,Low,0
+GLB-4491,Americas,US,23275.83,12.8,65.2,22,Very High,High,1
+GLB-4492,Americas,CA,22681.28,3.9,5.8,40,Low,Medium,1
+GLB-4493,Africa,EG,41326.51,8.3,28.3,39,Low,High,1
+GLB-4494,Europe,ES,34318.95,10.0,45.6,17,Medium,High,1
+GLB-4495,Africa,TN,51141.96,8.1,28.3,25,High,Medium,0
+GLB-4496,Americas,CA,43108.97,8.8,156.7,46,Medium,Medium,1
+GLB-4497,Americas,US,40458.26,25.0,44.3,17,Medium,Medium,1
+GLB-4498,Americas,US,15078.14,5.7,44.6,26,Very High,Medium,1
+GLB-4499,Europe,FR,18161.63,16.5,326.1,21,Medium,Medium,1

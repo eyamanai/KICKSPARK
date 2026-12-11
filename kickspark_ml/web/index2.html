@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KICKSPARK — Diagnostic Global de Projet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+  <div class="viewport-bg" aria-hidden="true">
+    <div class="bg-shape shape-top-left-coral"></div>
+    <div class="bg-shape shape-mid-left-cream"></div>
+    <div class="bg-shape shape-mid-left-mint"></div>
+    <div class="bg-shape shape-bottom-left-mint"></div>
+    <div class="bg-shape shape-top-right-mint"></div>
+    <div class="bg-shape shape-mid-right-yellow"></div>
+    <div class="bg-shape shape-bottom-right-coral"></div>
+    <div class="bg-shape shape-bottom-center-yellow"></div>
+  </div>
+
+  <div class="app-shell">
+    <header class="app-header">
+      <a href="index.html" class="brand-logo" aria-label="Kickspark Accueil">
+        <svg class="brand-icon" viewBox="0 0 44 44" fill="none">
+          <line x1="22" y1="3" x2="22" y2="9" stroke="#4515D1" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="22" y1="35" x2="22" y2="41" stroke="#4515D1" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="5" y1="22" x2="11" y2="22" stroke="#F55536" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="33" y1="22" x2="39" y2="22" stroke="#F55536" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="10" y1="10" x2="14.5" y2="14.5" stroke="#F55536" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="29.5" y1="29.5" x2="34" y2="34" stroke="#F55536" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="34" y1="10" x2="29.5" y2="14.5" stroke="#4515D1" stroke-width="2.4" stroke-linecap="round" />
+          <line x1="14.5" y1="29.5" x2="10" y2="34" stroke="#4515D1" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M24.5 9L14 23.5H21.5L19.5 35L30 20.5H22.5L24.5 9Z" fill="#FACC15" stroke="#4515D1" stroke-width="1.6" stroke-linejoin="round" />
+        </svg>
+        <span class="brand-name">
+          <span class="brand-kick">KICK</span><span class="brand-spark">SPARK</span>
+        </span>
+      </a>
+      <button type="button" class="user-menu-btn" aria-label="Menu utilisateur">
+        <span class="user-avatar">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="20" fill="#DCE3EC" />
+            <path d="M8 38C9.5 31.5 14 28.5 20 28.5C26 28.5 30.5 31.5 32 38" fill="#1E293B" />
+            <path d="M16.5 28.5L20 33L23.5 28.5" fill="#FFFFFF" />
+            <rect x="17.2" y="23.5" width="5.6" height="6" rx="2.5" fill="#E8B496" />
+            <ellipse cx="20" cy="17.5" rx="6.8" ry="8" fill="#F1C2A5" />
+            <path d="M13.2 16C13.2 11 16 8.5 20.2 8.5C24.5 8.5 26.8 11.2 26.8 16C26 13.5 24 12.2 20 12.2C16.2 12.2 14.2 13.5 13.2 16Z" fill="#27272A" />
+            <path d="M13.8 18.5C14.2 22.8 16.8 25.2 20 25.2C23.2 25.2 25.8 22.8 26.2 18.5C25.2 21 23 22 20 22C17 22 14.8 21 13.8 18.5Z" fill="#3F3F46" />
+            <path d="M18 21.2C19.2 22 20.8 22 22 21.2" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" />
+            <circle cx="17.5" cy="16.8" r="1" fill="#18181B" />
+            <circle cx="22.5" cy="16.8" r="1" fill="#18181B" />
+          </svg>
+        </span>
+        <svg class="chevron-icon" viewBox="0 0 16 16" fill="none">
+          <path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </header>
+
+    <main class="workspace">
+      <div class="workspace-confetti" aria-hidden="true">
+        <span class="confetti-pill pill-coral"></span>
+        <span class="confetti-pill pill-mint"></span>
+        <span class="confetti-pill pill-yellow-top"></span>
+        <span class="confetti-pill pill-yellow-bottom"></span>
+      </div>
+
+      <div class="workspace-intro">
+        <h1 class="workspace-title">Diagnostic Global de Projet</h1>
+        <p class="workspace-subtitle">Saisissez les données de risque, de coût et de géographie pour une analyse parfaite du succès.</p>
+      </div>
+
+      <form id="diagnosticForm" novalidate>
+        <div class="cards-grid">
+
+          <!-- COLONNE GAUCHE -->
+          <section class="form-card" aria-labelledby="cardGeneralTitle">
+            <div class="card-heading">
+              <span class="info-badge" aria-hidden="true">i</span>
+              <h2 id="cardGeneralTitle">Identité, Équipe &amp; Risques</h2>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="projectNameInput">Nom du Projet <span class="field-code">(name)</span></label>
+              <div class="goal-display-box">
+                <input type="text" id="projectNameInput" name="name" class="goal-value-input" style="text-align: left;" placeholder="Ex. EcoSense Smart Air Monitor" maxlength="120" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="projectDescriptionInput">Description Courte <span class="field-code">(description)</span></label>
+              <div class="goal-display-box" style="height: auto; padding: 10px 14px;">
+                <textarea id="projectDescriptionInput" name="description" class="goal-value-input" style="text-align: left; resize: vertical; min-height: 54px; line-height: 1.45;" placeholder="Présentez le produit..." maxlength="500"></textarea>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="mainCategoryBtn">Secteur d'Activité <span class="field-code">(main_category)</span></label>
+              <div class="custom-select" data-select="main_category">
+                <button type="button" id="mainCategoryBtn" class="select-trigger" aria-expanded="false" aria-haspopup="listbox">
+                  <span class="select-value">Technology</span>
+                  <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+                <ul class="select-dropdown scrollable-dropdown" role="listbox">
+                  <li role="option" data-value="Technology" data-label="Technology" aria-selected="true">Technology</li>
+                  <li role="option" data-value="Software" data-label="Software">Software</li>
+                  <li role="option" data-value="Hardware" data-label="Hardware">Hardware</li>
+                  <li role="option" data-value="Construction" data-label="Construction">Construction</li>
+                  <li role="option" data-value="Manufacturing" data-label="Manufacturing">Manufacturing</li>
+                  <li role="option" data-value="Marketing" data-label="Marketing">Marketing</li>
+                  <li role="option" data-value="Healthcare" data-label="Healthcare">Healthcare</li>
+                  <li role="option" data-value="Finance" data-label="Finance">Finance</li>
+                  <li role="option" data-value="Education" data-label="Education">Education</li>
+                  <li role="option" data-value="Agriculture" data-label="Agriculture">Agriculture</li>
+                  <li role="option" data-value="Energy" data-label="Energy">Energy</li>
+                  <li role="option" data-value="Real Estate" data-label="Real Estate">Real Estate</li>
+                  <li role="option" data-value="Tourism" data-label="Tourism">Tourism</li>
+                  <li role="option" data-value="Retail" data-label="Retail">Retail</li>
+                  <li role="option" data-value="Logistics" data-label="Logistics">Logistics</li>
+                  <li role="option" data-value="Food & Beverage" data-label="Food & Beverage">Food &amp; Beverage</li>
+                  <li role="option" data-value="Transportation" data-label="Transportation">Transportation</li>
+                  <li role="option" data-value="Entertainment" data-label="Entertainment">Entertainment</li>
+                  <li role="option" data-value="Sports" data-label="Sports">Sports</li>
+                  <li role="option" data-value="Fashion" data-label="Fashion">Fashion</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="methodologyBtn">Méthodologie de Gestion <span class="field-code">(Methodology)</span></label>
+              <div class="custom-select" data-select="methodology">
+                <button type="button" id="methodologyBtn" class="select-trigger" aria-expanded="false">
+                  <span class="select-value">Agile (Flexible)</span>
+                  <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+                <ul class="select-dropdown" role="listbox">
+                  <li role="option" data-value="Agile" data-label="Agile (Flexible)" aria-selected="true">Agile (Flexible)</li>
+                  <li role="option" data-value="Waterfall" data-label="Waterfall (Classique)">Waterfall (Classique)</li>
+                  <li role="option" data-value="Scrum" data-label="Scrum">Scrum</li>
+                  <li role="option" data-value="Kanban" data-label="Kanban">Kanban</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="locationInput">Emplacement (Bâtiment) <span class="field-code">(Location)</span></label>
+              <div class="goal-display-box">
+                <input type="text" id="locationInput" name="location" class="goal-value-input" style="text-align: left;" placeholder="Ex. Café, Restaurant, Entreprise..." maxlength="100" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="subCategoryBtn">Niveau de Complexité <span class="field-code">(complexity)</span></label>
+              <div class="custom-select" data-select="category">
+                <button type="button" id="subCategoryBtn" class="select-trigger" aria-expanded="false">
+                  <span class="select-value">Medium (Moyen)</span>
+                  <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+                <ul class="select-dropdown" role="listbox">
+                  <li role="option" data-value="Low" data-label="Low (Faible)">Low (Faible)</li>
+                  <li role="option" data-value="Medium" data-label="Medium (Moyen)" aria-selected="true">Medium (Moyen)</li>
+                  <li role="option" data-value="High" data-label="High (Élevé)">High (Élevé)</li>
+                  <li role="option" data-value="Very High" data-label="Very High (Critique)">Very High (Critique)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="resourceAvailabilityBtn">Disponibilité des Ressources <span class="field-code">(Resource_Availability)</span></label>
+              <div class="custom-select" data-select="resources">
+                <button type="button" id="resourceAvailabilityBtn" class="select-trigger" aria-expanded="false">
+                  <span class="select-value">Moyenne (Medium)</span>
+                  <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+                <ul class="select-dropdown" role="listbox">
+                  <li role="option" data-value="High" data-label="Haute (High)">Haute (High)</li>
+                  <li role="option" data-value="Medium" data-label="Moyenne (Medium)" aria-selected="true">Moyenne (Medium)</li>
+                  <li role="option" data-value="Low" data-label="Basse (Low)">Basse (Low)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="field-row-split">
+              <div class="field-group">
+                <label class="field-label" for="countryBtn">Pays / Région <span class="field-code">(country)</span></label>
+                <div class="custom-select" data-select="country">
+                  <button type="button" id="countryBtn" class="select-trigger" aria-expanded="false">
+                    <span class="select-value"><span id="countryLabel">Tunisie (TN)</span></span>
+                    <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </button>
+                  <ul class="select-dropdown scrollable-dropdown" role="listbox">
+                    <li role="option" data-value="TN" data-label="Tunisie (TN)" data-currency="TND" aria-selected="true">Tunisie (TN)</li>
+                    <li role="option" data-value="FR" data-label="France (FR)" data-currency="EUR">France (FR)</li>
+                    <li role="option" data-value="US" data-label="États-Unis (US)" data-currency="USD">États-Unis (US)</li>
+                    <li role="option" data-value="GB" data-label="Royaume-Uni (GB)" data-currency="GBP">Royaume-Uni (GB)</li>
+                    <li role="option" data-value="CA" data-label="Canada (CA)" data-currency="CAD">Canada (CA)</li>
+                    <li role="option" data-value="DE" data-label="Allemagne (DE)" data-currency="EUR">Allemagne (DE)</li>
+                    <li role="option" data-value="ES" data-label="Espagne (ES)" data-currency="EUR">Espagne (ES)</li>
+                    <li role="option" data-value="IT" data-label="Italie (IT)" data-currency="EUR">Italie (IT)</li>
+                    <li role="option" data-value="MA" data-label="Maroc (MA)" data-currency="MAD">Maroc (MA)</li>
+                    <li role="option" data-value="DZ" data-label="Algérie (DZ)" data-currency="DZD">Algérie (DZ)</li>
+                    <li role="option" data-value="EG" data-label="Égypte (EG)" data-currency="EGP">Égypte (EG)</li>
+                    <li role="option" data-value="SA" data-label="Arabie Saoudite (SA)" data-currency="SAR">Arabie Saoudite (SA)</li>
+                    <li role="option" data-value="AE" data-label="Émirats Arabes Unis (AE)" data-currency="AED">Émirats Arabes Unis (AE)</li>
+                    <li role="option" data-value="TR" data-label="Turquie (TR)" data-currency="TRY">Turquie (TR)</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="currencyBtn">Devise <span class="field-code">(currency)</span></label>
+                <div class="custom-select" data-select="currency">
+                  <button type="button" id="currencyBtn" class="select-trigger" aria-expanded="false">
+                    <span class="select-value"><span id="currencyText">TND (DT)</span></span>
+                    <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </button>
+                  <ul class="select-dropdown scrollable-dropdown" role="listbox">
+                    <li role="option" data-value="TND" data-label="TND (DT)" aria-selected="true">TND (DT)</li>
+                    <li role="option" data-value="EUR" data-label="EUR (€)">EUR (€)</li>
+                    <li role="option" data-value="USD" data-label="USD ($)">USD ($)</li>
+                    <li role="option" data-value="GBP" data-label="GBP (£)">GBP (£)</li>
+                    <li role="option" data-value="CAD" data-label="CAD ($)">CAD ($)</li>
+                    <li role="option" data-value="MAD" data-label="MAD (DH)">MAD (DH)</li>
+                    <li role="option" data-value="DZD" data-label="DZD (DA)">DZD (DA)</li>
+                    <li role="option" data-value="EGP" data-label="EGP (E£)">EGP (E£)</li>
+                    <li role="option" data-value="SAR" data-label="SAR (﷼)">SAR (﷼)</li>
+                    <li role="option" data-value="AED" data-label="AED (د.إ)">AED (د.إ)</li>
+                    <li role="option" data-value="TRY" data-label="TRY (₺)">TRY (₺)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- ALIGNEMENT PARFAIT : TAILLE DE L'ÉQUIPE & RESSOURCES HUMAINES -->
+            <div class="field-row-split aligned-split-row">
+              <div class="field-group aligned-col">
+                <label class="field-label" for="teamSizeInput">Taille de l'Équipe <span class="field-code">(Team_Size)</span></label>
+                <div class="goal-display-box">
+                  <input type="number" id="teamSizeInput" name="team_size" class="goal-value-input" style="text-align: left;" value="10" min="1" max="500" />
+                  <span class="goal-currency">pers.</span>
+                </div>
+              </div>
+
+              <div class="field-group aligned-col">
+                <label class="field-label" for="humanResourceBtn">Ressources Humaines <span class="field-code">(Human_Resources)</span></label>
+                <div class="custom-select" data-select="human">
+                  <button type="button" id="humanResourceBtn" class="select-trigger" aria-expanded="false">
+                    <span class="select-value">Équipe disponible et motivée</span>
+                    <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </button>
+                  <ul class="select-dropdown" role="listbox">
+                    <li role="option" data-value="High" data-label="Équipe disponible et motivée" aria-selected="true">Équipe disponible et motivée</li>
+                    <li role="option" data-value="Medium" data-label="Disponibilité moyenne">Disponibilité moyenne</li>
+                    <li role="option" data-value="Low" data-label="Manque de personnel / Surcharge">Manque de personnel / Surcharge</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="secondary-row" id="secondaryRow" role="button" tabindex="0">
+              <span>Changer la devise <span class="field-code">(currency)</span></span>
+              <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </div>
+          </section>
+
+          <!-- COLONNE DROITE -->
+          <section class="form-card" aria-labelledby="cardGoalsTitle">
+            <div class="card-heading">
+              <svg class="calendar-badge" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="4.5" width="18" height="16.5" rx="3" stroke="#F55536" stroke-width="2" />
+                <path d="M3 9.5H21" stroke="#F55536" stroke-width="2" />
+                <path d="M8 2.5V6" stroke="#F55536" stroke-width="2" stroke-linecap="round" />
+                <path d="M16 2.5V6" stroke="#F55536" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <h2 id="cardGoalsTitle">Budget, Marché &amp; Coûts</h2>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="goalInput">Budget Total Estimé <span class="field-code">(goal)</span></label>
+              <div class="goal-display-box">
+                <input type="text" id="goalInput" class="goal-value-input" value="25 000" inputmode="numeric" />
+                <span id="goalCurrencyCode" class="goal-currency">TND</span>
+              </div>
+              <div class="slider-wrapper">
+                <input type="range" id="goalSlider" class="styled-slider" min="1000" max="60000" step="500" value="25000" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="costVarianceBtn">Écart Budgétaire Prévu <span class="field-code">(Cost_Variance)</span></label>
+              <div class="custom-select" data-select="variance">
+                <button type="button" id="costVarianceBtn" class="select-trigger" aria-expanded="false">
+                  <span class="select-value">Neutre (0%)</span>
+                  <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+                <ul class="select-dropdown" role="listbox">
+                  <li role="option" data-value="Negative" data-label="Sous le budget (Négatif)">Sous le budget (Négatif)</li>
+                  <li role="option" data-value="Neutral" data-label="Neutre (0%)" aria-selected="true">Neutre (0%)</li>
+                  <li role="option" data-value="Slight" data-label="Léger dépassement (+5%)">Léger dépassement (+5%)</li>
+                  <li role="option" data-value="High" data-label="Fort dépassement (+15%)">Fort dépassement (+15%)</li>
+                  <li role="option" data-value="Critical" data-label="Critique (+30%)">Critique (+30%)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="efficiencyScoreBtn">Score d'Efficacité Équipe <span class="field-code">(Efficiency_Score)</span></label>
+              <div class="custom-select" data-select="efficiency">
+                <button type="button" id="efficiencyScoreBtn" class="select-trigger" aria-expanded="false">
+                  <span class="select-value">Moyen (50-70)</span>
+                  <svg class="select-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#1E2430" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+                <ul class="select-dropdown" role="listbox">
+                  <li role="option" data-value="High" data-label="Excellent (80-100)">Excellent (80-100)</li>
+                  <li role="option" data-value="Medium" data-label="Moyen (50-70)" aria-selected="true">Moyen (50-70)</li>
+                  <li role="option" data-value="Low" data-label="Faible (<50)">Faible (&lt;50)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="field-group" style="padding-top: 10px; border-top: 1px dashed #cbd5e1;">
+              <label class="field-label" style="color: var(--purple); font-weight: 700;">Ventilation des Coûts (Cost Monitoring)</label>
+              <div class="field-row-split" style="margin-top: 8px; gap: 10px;">
+                <div class="field-group">
+                  <label class="field-label" style="font-size: 0.8rem;" for="laborCostInput">Main d'œuvre (Labor)</label>
+                  <div class="goal-display-box">
+                    <input type="number" id="laborCostInput" class="goal-value-input" placeholder="Ex. 15000" min="0" style="text-align: right;" />
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" style="font-size: 0.8rem;" for="materialCostInput">Matériaux (Material)</label>
+                  <div class="goal-display-box">
+                    <input type="number" id="materialCostInput" class="goal-value-input" placeholder="Ex. 5000" min="0" style="text-align: right;" />
+                  </div>
+                </div>
+              </div>
+              <div class="field-row-split" style="margin-top: 6px; gap: 10px;">
+                <div class="field-group">
+                  <label class="field-label" style="font-size: 0.8rem;" for="equipmentCostInput">Équipements (Equipment)</label>
+                  <div class="goal-display-box">
+                    <input type="number" id="equipmentCostInput" class="goal-value-input" placeholder="Ex. 3000" min="0" style="text-align: right;" />
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" style="font-size: 0.8rem;" for="laborHoursInput">Heures de Travail (Est.)</label>
+                  <div class="goal-display-box">
+                    <input type="number" id="laborHoursInput" class="goal-value-input" placeholder="Ex. 400" min="0" style="text-align: right;" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-row-split" style="margin-top: 12px;">
+              <div class="field-group">
+                <label class="field-label" for="launchedDateInput">Date de Début <span class="field-code">(launched)</span></label>
+                <div class="goal-display-box" style="justify-content: flex-start;">
+                  <input type="date" id="launchedDateInput" name="launched" class="goal-value-input" style="text-align: left;" />
+                </div>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="deadlineDateInput">Date de Fin <span class="field-code">(deadline)</span></label>
+                <div class="goal-display-box" style="justify-content: flex-start;">
+                  <input type="date" id="deadlineDateInput" name="deadline" class="goal-value-input" style="text-align: left;" />
+                </div>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="durationSlider">Durée Estimée (jours) <span class="field-code">(deadline - launched)</span></label>
+              <div class="duration-row">
+                <div class="slider-wrapper">
+                  <input type="range" id="durationSlider" class="styled-slider" min="7" max="60" step="1" value="30" />
+                </div>
+                <span id="durationValue" class="duration-readout">30 jours</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label">Expérience de l'Équipe <span class="field-code">(Experience_Level)</span></label>
+              <div class="segmented-toggle" role="group">
+                <button type="button" class="segment-btn" data-period="month" aria-pressed="false">Junior (Débutant)</button>
+                <button type="button" class="segment-btn active" data-period="quarter" aria-pressed="true">Senior (Expert)</button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <p id="formStatusMsg" role="alert" hidden style="margin-top: 16px; text-align: center; font-size: 0.9rem; font-weight: 600; color: #b91c1c;"></p>
+
+        <div class="actions-bar">
+          <button type="submit" id="launchAnalysisBtn" class="btn-primary">
+            <svg class="btn-bolt" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M11.5 2L4.5 11.2H10L8.5 18L15.5 8.8H10L11.5 2Z" fill="#FACC15" /></svg>
+            <span id="launchBtnLabel">Lancer l’analyse parfaite</span>
+          </button>
+          <button type="button" id="resetBtn" class="btn-secondary">Réinitialiser</button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <style>
+    .scrollable-dropdown {
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    /* Alignement strict des deux champs côte à côte en bas de la colonne gauche */
+    .aligned-split-row {
+      align-items: stretch;
+    }
+
+    .aligned-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .aligned-col .field-label {
+      margin-bottom: 8px;
+    }
+  </style>
+
+  <script src="conf2.js"></script>
+</body>
+</html>

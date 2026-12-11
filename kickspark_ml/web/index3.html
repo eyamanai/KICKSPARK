@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KICKSPARK — Predicted Success Probability</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style3.css" />
+</head>
+<body>
+  <div class="dashboard-page">
+    <header class="top-navbar">
+      <a href="index.html" class="brand-logo" aria-label="Kickspark Home">
+        <svg class="brand-emblem" viewBox="0 0 42 36" fill="none" aria-hidden="true">
+          <line x1="6" y1="8" x2="12" y2="12" stroke="#F55B38" stroke-width="2.6" stroke-linecap="round" />
+          <line x1="3" y1="18" x2="10" y2="18" stroke="#F55B38" stroke-width="2.6" stroke-linecap="round" />
+          <line x1="6" y1="28" x2="12" y2="24" stroke="#F55B38" stroke-width="2.6" stroke-linecap="round" />
+          <path
+            d="M15 6.5C15 4.8 16.9 3.8 18.3 4.7L36.5 16.2C37.8 17 37.8 19 36.5 19.8L18.3 31.3C16.9 32.2 15 31.2 15 29.5V6.5Z"
+            fill="#7526E3"
+          />
+          <path
+            d="M19.5 12L28 18L19.5 24L22.2 18L19.5 12Z"
+            fill="#FFFFFF"
+          />
+        </svg>
+        <span class="brand-wordmark">
+          <span class="word-kick">KICK</span><span class="word-spark">SPARK</span>
+        </span>
+      </a>
+
+      <div class="user-menu-wrapper">
+        <button type="button" id="userMenuBtn" class="user-menu-trigger" aria-expanded="false" aria-label="User menu">
+          <span class="avatar-circle">
+            <svg viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="20" fill="#DCE3EC" />
+              <path d="M8 38C9.5 31.5 14 28.5 20 28.5C26 28.5 30.5 31.5 32 38" fill="#1E293B" />
+              <path d="M16.5 28.5L20 33L23.5 28.5" fill="#FFFFFF" />
+              <rect x="17.2" y="23.5" width="5.6" height="6" rx="2.5" fill="#E8B496" />
+              <ellipse cx="20" cy="17.5" rx="6.8" ry="8" fill="#F1C2A5" />
+              <path
+                d="M13.2 16C13.2 11 16 8.5 20.2 8.5C24.5 8.5 26.8 11.2 26.8 16C26 13.5 24 12.2 20 12.2C16.2 12.2 14.2 13.5 13.2 16Z"
+                fill="#27272A"
+              />
+              <path
+                d="M13.8 18.5C14.2 22.8 16.8 25.2 20 25.2C23.2 25.2 25.8 22.8 26.2 18.5C25.2 21 23 22 20 22C17 22 14.8 21 13.8 18.5Z"
+                fill="#3F3F46"
+              />
+              <path d="M18 21.2C19.2 22 20.8 22 22 21.2" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" />
+              <circle cx="17.5" cy="16.8" r="1" fill="#18181B" />
+              <circle cx="22.5" cy="16.8" r="1" fill="#18181B" />
+            </svg>
+          </span>
+          <svg class="chevron-down" viewBox="0 0 16 16" fill="none">
+            <path d="M4 6L8 10L12 6" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <div id="userDropdown" class="user-dropdown" hidden>
+          <a href="index2.html" class="dropdown-item">New Diagnostic</a>
+          <button type="button" id="resetSimBtn" class="dropdown-item">Reset to Baseline</button>
+          <button type="button" id="printReportBtn" class="dropdown-item">Print / Save Report</button>
+          <a href="/download/kickspark_ml.zip" download="kickspark_ml.zip" id="downloadZipLink" class="dropdown-item" hidden>Télécharger Projet (.zip)</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <div class="dashboard-column">
+        <section class="card probability-card" aria-labelledby="probTitle">
+          <h2 id="probTitle" class="card-title">Predicted Success Probability</h2>
+
+          <div class="probability-body">
+            <div class="gauge-container">
+              <svg class="donut-svg" viewBox="0 0 180 180" aria-hidden="true">
+                <defs>
+                  <linearGradient id="gaugeGradient" x1="15%" y1="10%" x2="85%" y2="90%">
+                    <stop offset="0%" stop-color="#8B2CF5" />
+                    <stop offset="50%" stop-color="#C8469B" />
+                    <stop offset="100%" stop-color="#F5623E" />
+                  </linearGradient>
+                </defs>
+                <circle
+                  cx="90"
+                  cy="90"
+                  r="74"
+                  fill="none"
+                  stroke="#EAE3F8"
+                  stroke-width="16"
+                />
+                <circle
+                  id="gaugeArc"
+                  cx="90"
+                  cy="90"
+                  r="74"
+                  fill="none"
+                  stroke="url(#gaugeGradient)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                  stroke-dasharray="464.96"
+                  stroke-dashoffset="74.4"
+                  transform="rotate(-90 90 90)"
+                />
+              </svg>
+              <div class="gauge-center-text">
+                <span id="gaugePercent" class="gauge-number">84%</span>
+                <span id="gaugeStatus" class="gauge-label">High Success<br />Potential</span>
+              </div>
+            </div>
+
+            <div class="probability-copy">
+              <h3 id="outlookHeading" class="outlook-heading">Project Success Outlook</h3>
+              <p id="outlookDescription" class="outlook-description">
+                Analyse ML basée sur les caractéristiques de votre projet, le budget converti en USD,
+                la ventilation des coûts et la disponibilité des ressources.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card impact-card" aria-labelledby="impactTitle">
+          <h2 id="impactTitle" class="card-title">Key Variable Impact</h2>
+          <p class="card-subtitle">How project feature affect prediction</p>
+
+          <div id="impactChart" class="diverging-chart" role="list">
+            <div class="diverging-row" role="listitem">
+              <span class="var-name">Team Size</span>
+              <div class="var-track">
+                <div class="var-neg-zone"></div>
+                <div class="var-axis"></div>
+                <div class="var-pos-zone">
+                  <div class="var-bar bar-mint" style="width: 78%"></div>
+                </div>
+              </div>
+              <span class="var-delta">+18%</span>
+            </div>
+
+            <div class="diverging-row" role="listitem">
+              <span class="var-name">Market Readiness</span>
+              <div class="var-track">
+                <div class="var-neg-zone"></div>
+                <div class="var-axis"></div>
+                <div class="var-pos-zone">
+                  <div class="var-bar bar-yellow" style="width: 63%"></div>
+                </div>
+              </div>
+              <span class="var-delta">+14%</span>
+            </div>
+
+            <div class="diverging-row" role="listitem">
+              <span class="var-name">Budget</span>
+              <div class="var-track">
+                <div class="var-neg-zone"></div>
+                <div class="var-axis"></div>
+                <div class="var-pos-zone">
+                  <div class="var-bar bar-coral" style="width: 48%"></div>
+                </div>
+              </div>
+              <span class="var-delta">+10%</span>
+            </div>
+
+            <div class="diverging-row" role="listitem">
+              <span class="var-name">Launch Month</span>
+              <div class="var-track">
+                <div class="var-neg-zone">
+                  <div class="var-bar bar-purple" style="width: 74%"></div>
+                </div>
+                <div class="var-axis"></div>
+                <div class="var-pos-zone"></div>
+              </div>
+              <span class="var-delta">-8%</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card strengths-card" aria-labelledby="strengthsTitle">
+          <h2 id="strengthsTitle" class="card-title">Point Fort de Projet</h2>
+
+          <div id="strengthsGrid" class="strengths-grid">
+            <div class="strength-item">
+              <div class="strength-icon-circle bg-mint-soft">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 3L5 6V11.5C5 16.2 8 20.4 12 21.8C16 20.4 19 16.2 19 11.5V6L12 3Z"
+                    fill="#16A34A"
+                  />
+                  <path
+                    d="M9.2 11.5L12 14.3L14.8 11.5"
+                    stroke="#FFFFFF"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="strength-heading">Équipe Expérimentée</h3>
+              <p class="strength-text">Strong team with proven track record</p>
+            </div>
+
+            <div class="strength-item">
+              <div class="strength-icon-circle bg-purple-soft">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M14.5 4.5C17.2 4.2 19.5 4.8 19.5 4.8C19.5 4.8 20.1 7.1 19.8 9.8C19.4 12.6 17.5 14.8 15.2 16.4L11.8 18.8L9.6 16.6L6.6 17.4L7.4 14.4L5.2 12.2L7.6 8.8C9.2 6.5 11.4 4.8 14.5 4.5Z"
+                    fill="#7526E3"
+                  />
+                  <circle cx="14.5" cy="9.5" r="1.6" fill="#FFFFFF" />
+                  <path d="M5.5 18.5L8 16" stroke="#7526E3" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="strength-heading">Concept Innovant</h3>
+              <p class="strength-text">Unique value proposition with high potential</p>
+            </div>
+
+            <div class="strength-item">
+              <div class="strength-icon-circle bg-peach-soft">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M4 15.5L9.5 10L13 13.5L19.5 7"
+                    stroke="#F55B38"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M15 7H19.5V11.5"
+                    stroke="#F55B38"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M4 18.5H20" stroke="#F55B38" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="strength-heading">Demande du Marché</h3>
+              <p class="strength-text">Strong market demand and growing interest</p>
+            </div>
+
+            <div class="strength-item">
+              <div class="strength-icon-circle bg-yellow-soft">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8.5" fill="#FACC15" />
+                  <text
+                    x="12"
+                    y="15.5"
+                    text-anchor="middle"
+                    fill="#FFFFFF"
+                    font-size="11"
+                    font-weight="800"
+                    font-family="Plus Jakarta Sans, sans-serif"
+                  >
+                    $
+                  </text>
+                </svg>
+              </div>
+              <h3 class="strength-heading">Budget Optimisé</h3>
+              <p class="strength-text">Efficient budget allocation and cost control</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="dashboard-column">
+        <section class="card metrics-card" aria-labelledby="metricsTitle">
+          <h2 id="metricsTitle" class="card-title">Model Classification Metrics</h2>
+          <p id="metricsSubtitle" class="card-subtitle">ML model performance using for Kickstarter.</p>
+
+          <div class="kpi-grid">
+            <div class="kpi-tile tile-mint">
+              <div class="kpi-top">
+                <span class="kpi-name">Accuracy</span>
+              </div>
+              <div class="kpi-bottom">
+                <span id="metricAccuracy" class="kpi-value">83%</span>
+                <svg class="kpi-sparkline" viewBox="0 0 36 22" fill="none" aria-hidden="true">
+                  <path
+                    d="M3 18L11 12L17 15L27 6L33 9"
+                    stroke="#22C55E"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M2 20H34" stroke="#A7F3D0" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="kpi-tile tile-purple">
+              <div class="kpi-top">
+                <span class="kpi-name">Precision</span>
+                <svg class="kpi-pie" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                  <circle cx="11" cy="11" r="9" fill="#7526E3" />
+                  <path d="M11 11V2A9 9 0 0 1 19.5 14L11 11Z" fill="#A855F7" stroke="#EDE5FC" stroke-width="1.2" />
+                </svg>
+              </div>
+              <div class="kpi-bottom">
+                <span id="metricPrecision" class="kpi-value">86%</span>
+                <svg class="kpi-sparkline" viewBox="0 0 36 22" fill="none" aria-hidden="true">
+                  <path
+                    d="M3 18L11 13L18 16L27 7L33 10"
+                    stroke="#7526E3"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M2 20H34" stroke="#DDD6FE" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="kpi-tile tile-peach">
+              <div class="kpi-top">
+                <span class="kpi-name">Recall</span>
+                <svg class="kpi-pie" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                  <circle cx="11" cy="11" r="9" fill="#F55B38" />
+                  <path d="M11 11V2A9 9 0 0 1 19.5 14L11 11Z" fill="#FB923C" stroke="#FDE4DD" stroke-width="1.2" />
+                </svg>
+              </div>
+              <div class="kpi-bottom">
+                <span id="metricRecall" class="kpi-value">92%</span>
+                <svg class="kpi-sparkline" viewBox="0 0 36 22" fill="none" aria-hidden="true">
+                  <path
+                    d="M3 18L11 12L18 15L27 6L33 9"
+                    stroke="#F55B38"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M2 20H34" stroke="#FED7AA" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="kpi-tile tile-yellow">
+              <div class="kpi-top">
+                <span class="kpi-name">F1-score</span>
+                <svg class="kpi-pie" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                  <circle cx="11" cy="11" r="9" fill="#F7CA44" />
+                  <path d="M11 11V2A9 9 0 0 1 19.5 14L11 11Z" fill="#FDE047" stroke="#FEF4D2" stroke-width="1.2" />
+                </svg>
+              </div>
+              <div class="kpi-bottom">
+                <span id="metricF1" class="kpi-value">89%</span>
+                <svg class="kpi-sparkline" viewBox="0 0 36 22" fill="none" aria-hidden="true">
+                  <path
+                    d="M3 18L11 13L18 15L27 7L33 10"
+                    stroke="#EAB308"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M2 20H34" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card risks-card" aria-labelledby="risksTitle">
+          <h2 id="risksTitle" class="card-title">Risk Factors &amp; Challenges</h2>
+
+          <div class="risks-body">
+            <div id="riskBarsChart" class="risk-bars-chart" aria-hidden="true">
+              <div class="risk-bar bar-coral" style="height: 112px" title="Budget Constraints: 24%"></div>
+              <div class="risk-bar bar-purple" style="height: 76px" title="Launch Season Timing: 18%"></div>
+              <div class="risk-bar bar-yellow" style="height: 54px" title="Market Volatility: 12%"></div>
+            </div>
+
+            <div class="risk-list-box">
+              <h3 class="risk-list-heading">Top Risks</h3>
+              <ul id="riskList" class="risk-list">
+                <li>
+                  <span>Budget Constraints</span>
+                  <strong>(24%)</strong>
+                </li>
+                <li>
+                  <span>Launch Season Timing</span>
+                  <strong>(18%)</strong>
+                </li>
+                <li>
+                  <span>Market Volatility</span>
+                  <strong>(12%)</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="card optimization-card" aria-labelledby="optTitle">
+          <h2 id="optTitle" class="card-title">Optimization Suggestions</h2>
+
+          <ul id="suggestionsList" class="suggestions-list">
+            <li class="suggestion-row" data-boost="5" role="button" tabindex="0" aria-pressed="false">
+              <div class="suggestion-left">
+                <span class="suggestion-icon bg-peach-soft">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="3" y="4.5" width="14" height="11" rx="2" stroke="#F55B38" stroke-width="1.6" />
+                    <path d="M6.5 11.5L9 9L11 11L13.8 8.2" stroke="#F55B38" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="suggestion-text">Secure additional funding +$50k</span>
+              </div>
+              <span class="impact-badge badge-high">High Impact</span>
+            </li>
+
+            <li class="suggestion-row" data-boost="3" role="button" tabindex="0" aria-pressed="false">
+              <div class="suggestion-left">
+                <span class="suggestion-icon bg-purple-soft">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path
+                      d="M10 3L4.5 5.3V9.6C4.5 13.3 6.8 16.6 10 17.7C13.2 16.6 15.5 13.3 15.5 9.6V5.3L10 3Z"
+                      stroke="#7526E3"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path d="M8 9.8L10 11.8L12 9.8" stroke="#7526E3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="suggestion-text">Reschedule launch for optimal Q2/Q3 season</span>
+              </div>
+              <span class="impact-badge badge-medium">Medium Impact</span>
+            </li>
+
+            <li class="suggestion-row" data-boost="2" role="button" tabindex="0" aria-pressed="false">
+              <div class="suggestion-left">
+                <span class="suggestion-icon bg-mint-soft">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="8" y="3.5" width="4" height="3.5" rx="0.8" stroke="#16A34A" stroke-width="1.5" />
+                    <rect x="4" y="13" width="4" height="3.5" rx="0.8" stroke="#16A34A" stroke-width="1.5" />
+                    <rect x="12" y="13" width="4" height="3.5" rx="0.8" stroke="#16A34A" stroke-width="1.5" />
+                    <path d="M10 7V10M6 13V10H14V13" stroke="#16A34A" stroke-width="1.5" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="suggestion-text">Optimize campaign duration to 30 days</span>
+              </div>
+              <span class="impact-badge badge-low">Low Impact</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <section class="extended-sections" aria-label="Analyse financière, Business Model Canvas et Plan d'amélioration">
+      <!-- 1. COÛT TOTAL & ANALYSE FINANCIÈRE -->
+      <section id="costSummaryCard" class="card" aria-labelledby="costTotalTitle">
+        <div class="section-header-row">
+          <div>
+            <h2 id="costTotalTitle" class="card-title">Coût Total &amp; Analyse Financière (Cost Monitoring)</h2>
+            <p id="costTotalSubtitle" class="card-subtitle">Synthèse exacte des coûts ventilés, écart budgétaire et prédiction ML du coût final.</p>
+          </div>
+          <span id="costStatusPill" class="status-tag tag-mint">Budget sous contrôle</span>
+        </div>
+
+        <div class="cost-kpi-grid">
+          <div class="kpi-tile tile-purple">
+            <span class="kpi-name">Coût Total Saisi</span>
+            <span id="totalCostValue" class="kpi-value">23 750 TND</span>
+            <span id="totalCostSub" class="kpi-sub">Équiv. 7 600 USD</span>
+          </div>
+          <div class="kpi-tile tile-mint">
+            <span class="kpi-name">Budget Total Prévu (goal)</span>
+            <span id="budgetGoalValue" class="kpi-value">25 000 TND</span>
+            <span id="budgetGoalSub" class="kpi-sub">Équiv. 8 000 USD</span>
+          </div>
+          <div class="kpi-tile tile-peach">
+            <span class="kpi-name">Coût Final Prédit (ML)</span>
+            <span id="predictedCostValue" class="kpi-value">25 674 TND</span>
+            <span id="predictedOverrunSub" class="kpi-sub">Écart : +2.7%</span>
+          </div>
+          <div class="kpi-tile tile-yellow">
+            <span class="kpi-name">Retard &amp; Charge Horaire</span>
+            <span id="predictedDelayValue" class="kpi-value">4.2 jours</span>
+            <span id="laborHoursSub" class="kpi-sub">400 h de travail est.</span>
+          </div>
+        </div>
+
+        <div class="cost-breakdown-box">
+          <div class="breakdown-legend" id="costBreakdownLegend">
+            <span class="legend-item"><i class="dot dot-purple"></i>Main d'œuvre : 12 000 TND (50.5%)</span>
+            <span class="legend-item"><i class="dot dot-coral"></i>Matériaux : 6 750 TND (28.4%)</span>
+            <span class="legend-item"><i class="dot dot-mint"></i>Équipements : 5 000 TND (21.1%)</span>
+          </div>
+          <div class="cost-stacked-bar" aria-hidden="true">
+            <div id="barLabor" class="stack-seg seg-purple" style="width: 50.5%"></div>
+            <div id="barMaterial" class="stack-seg seg-coral" style="width: 28.4%"></div>
+            <div id="barEquipment" class="stack-seg seg-mint" style="width: 21.1%"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. BUSINESS MODEL CANVAS (BMC EXACT) -->
+      <section id="bmcCard" class="card" aria-labelledby="bmcTitle">
+        <div class="section-header-row">
+          <div>
+            <h2 id="bmcTitle" class="card-title">Business Model Canvas (BMC Exact du Projet)</h2>
+            <p id="bmcSubtitle" class="card-subtitle">Modèle économique structuré automatiquement à partir de votre diagnostic et de vos coûts réels.</p>
+          </div>
+        </div>
+
+        <div id="bmcGrid" class="bmc-canvas-grid" role="region" aria-label="Grille Business Model Canvas en 9 blocs">
+          <!-- Hydraté dynamiquement par conf3.js -->
+        </div>
+      </section>
+
+      <!-- 3. ANALYSES & PLAN D'AMÉLIORATION -->
+      <section id="improvementCard" class="card" aria-labelledby="improvementTitle">
+        <div class="section-header-row">
+          <div>
+            <h2 id="improvementTitle" class="card-title">Analyses Approfondies &amp; Plan d'Amélioration du Projet</h2>
+            <p class="card-subtitle">Indicateurs opérationnels et actions concrètes pour maximiser la probabilité de succès et réduire les risques.</p>
+          </div>
+          <div class="score-projection-pill">
+            <span>Score actuel : <strong id="impCurrentScore">84%</strong></span>
+            <span aria-hidden="true">→</span>
+            <span>Potentiel optimisé : <strong id="impProjectedScore" class="text-emerald">92%</strong></span>
+          </div>
+        </div>
+
+        <div class="improvement-metrics-strip">
+          <div class="imp-mini-stat">
+            <span class="imp-mini-label">Burn Rate Journalier</span>
+            <strong id="burnRateValue" class="imp-mini-val">855 TND/jour</strong>
+          </div>
+          <div class="imp-mini-stat">
+            <span class="imp-mini-label">Coût Horaire Moyen MO</span>
+            <strong id="hourlyCostValue" class="imp-mini-val">35.0 TND/h</strong>
+          </div>
+          <div class="imp-mini-stat">
+            <span class="imp-mini-label">Marge de Sécurité Conseillée</span>
+            <strong id="contingencyValue" class="imp-mini-val">2 500 TND (10%)</strong>
+          </div>
+        </div>
+
+        <div id="improvementGrid" class="improvement-grid">
+          <!-- Hydraté dynamiquement par conf3.js -->
+        </div>
+      </section>
+    </section>
+  </div>
+
+  <script src="conf3.js"></script>
+</body>
+</html>
